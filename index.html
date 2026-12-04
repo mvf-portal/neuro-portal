@@ -2404,62 +2404,53 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "3. Dez. 2026, 05:02 Uhr";
+const SNAP_DATE = "4. Dez. 2026, 05:02 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Neurology", year:"2026", pmid:"43125586",
-    author:"Joundi RA et al.", pubdate:"02.12.2026",
+    journal:"Neurol Neuroimmunol Neuroinflamm", year:"2026", pmid:"43125580",
+    author:"Tosi M et al.", pubdate:"02.12.2026",
     added:"02.12.2026",
-    title:"Schlaganfall erhöht Demenzrisiko dauerhaft um 37 bis 129 Prozent",
-    sum:"Bevölkerungsstudie aus Ontario mit 153.415 Schlaganfallpatienten und Kontrollen (2002–2020) zur zeitlichen Entwicklung des Post-Schlaganfall-Demenz-Risikos.",
-    result:"5-Jahres-Demenzinzidenz sank von 4,04 auf 3,17 pro 100 Personenjahre (−21,5 %, p &lt; 0,001), aber das Excess Risk (Hazard Ratio nach Schlaganfall vs. Kontrollen) blieb konstant: 1-Jahr-Follow-up HR 2,29, 5-Jahre HR 1,37. Die sinkende absolute Inzidenz betraf beide Gruppen gleich – das erhöhte Schlaganfallrisiko für Demenz persistiert trotz verbesserter Schlaganfallbehandlung.",
-    transfer:"Kanadische Kohortendaten, Versicherungsregistrierung; Muster übertragbar auf deutsche Stroke Units"
+    title:"Veränderte Darmflora bei pädiatrischer MS – Fall-Kontroll-Studie aus Italien",
+    sum:"Fall-Kontroll-Studie mit 109 Kindern und Jugendlichen mit MS und 64 gesunden Kontrollen aus dem italienischen PEDIGREE-Kohort: 16S-rRNA-Sequenzierung der Stuhlfloра zur Analyse von Microbiom-Unterschieden.",
+    result:"Signifikant geringere α-Diversität bei Kindern mit MS (Shannon p=0,025, Simpson p=0,011); β-Diversität unterschied sich zwischen Patienten und Kontrollen (p=0,008) und über Behandlungsgruppen hinweg (p=0,001). Fünf Genera assoziiert mit Erkrankungsstatus: Clostridium innocuum, Faecalitalea und Ruminococcus gnavus in MS erhöht; Eubacterium ventriosum und Gemmiger in Kontrollen und behandelten Patienten erhöht (Hinweis auf therapieinduzierte Wiederherstellung).",
+    transfer:"Italienische multizentrische Pädiatrie-Kohort, aber Mechanismus-Validierung für Klinik ausstehend."
   },
   {
-    journal:"Sci Transl Med", year:"2026", pmid:"43124246",
-    author:"Ferreira-Atuesta C et al.", pubdate:"02.12.2026",
+    journal:"Brain Behav", year:"2026", pmid:"43127896",
+    author:"Vassallo P et al.", pubdate:"Dez. 2026",
+    added:"03.12.2026",
+    title:"Levetiracetam bevorzugt bei älteren Anfallskranken – niederländische Versicherungsdaten",
+    sum:"Retrospektive Auswertung der niederländischen Versicherungsdatenbank (Vektis) zur Häufigkeit und Auswahl von Antiepileptika bei 8728 Patienten über 50 Jahren mit neudiagnostiziertem Anfallsleiden.",
+    result:"Von 3583 Patienten mit monotherapeutischer Behandlung erhielten 53% Levetiracetam und 30% Valproinsäure; die Gruppe war zu 42,5% weiblich und im Median 70 Jahre alt. Frauen hatten kürzere Abstände zwischen Verordnungen als Männer, Patienten ab 70 Jahren erhielten niedrigere Tagesdosen. Enzymmodulatoren wurden trotz kardiovaskulärer Komorbiditäten häufig verordnet; kein signifikanter Zusammenhang zwischen enzymmodulierenden Antiepileptika und nachfolgender Lipidsenker-Verordnung.",
+    transfer:"Niederländische Versicherungsdaten, vergleichbare Dokumentationspflichten und Verordnungssysteme."
+  },
+  {
+    journal:"Front Neurol", year:"2026", pmid:"43128625",
+    author:"Hassan MA et al.", pubdate:"18.11.2026",
+    added:"03.12.2026",
+    title:"Adaptive Tiefenhirnstimulation bei Parkinson besser als konventionell – Meta-Analyse",
+    sum:"Systematische Übersichtsarbeit und Meta-Analyse von 7 Studien (5 für Meta-Analyse) zum Vergleich von adaptiver (aDBS) versus konventioneller (cDBS) Subthalamus-Stimulation bei Morbus Parkinson.",
+    result:"aDBS war mit statistisch signifikant besseren motorischen Scores assoziiert (mittlere Differenz -2,74 UPDRS-III-Punkte, 95%-KI -5,20 bis -0,29; p=0,03), heterogenitätsbereinigt (I²=63%). Sensitivitätsanalyse der 4 Crossover-Studien zeigte ähnliche Richtung, war aber nicht statistisch signifikant (MD -3,07; p=0,06). Einzelstudien berichteten über niedrigere Stimulationsenergien bei aDBS; Sicherheitsvergleich unklar.",
+    transfer:"Internationale Evidenz mit heterogenen Designs; größere randomisierte Studien nötig."
+  },
+  {
+    journal:"Front Neurol", year:"2026", pmid:"43121444",
+    author:"An X", pubdate:"17.11.2026",
     added:"02.12.2026",
-    title:"Natriumkanalblocker senken Demenzrisiko bei später Epilepsie um 27 Prozent",
-    sum:"Zielversuchssimulation (Target Trial Emulation) mit globalen Real-World-Daten von über 75 Millionen Erwachsenen ≥55 Jahre zur Bewertung des Demenzrisikos unter verschiedenen Anfallsmedikamenten bei später ungeklärter Epilepsie.",
-    result:"Natriumkanalblocker zeigten gegenüber Levetiracetam/Brivaracetam HR 0,73 (95%-KI 0,61–0,88, p = 0,001) für alle Demenzen und HR 0,66 (95%-KI 0,49–0,88, p = 0,005) für Alzheimer-Demenz. Effekt repliziert in treatment-naiver Gruppe, Down-Syndrom-Kohorte und externem NACC-Datensatz. Einzelne Wirkstoffe (Phenytoin, Carbamazepin, Lamotrigin) zeigten divergente Profile.",
-    transfer:"USA, aber Sicherheitsbefund (Anfallsmedikament → Demenzprävention) unabhängig vom System übertragbar"
+    title:"Tai Chi und Liu Zi Jue: wirksam nach Schlaganfall bei unterschiedlichen Outcomes",
+    sum:"Netzwerk-Meta-Analyse von 18 randomisierten kontrollierten Studien mit 1188 Schlaganfall-Patienten zu vier Körper-Geist-Übungen (Tai Chi, Yoga, Liu Zi Jue, Ba Duan Jin) versus Kontrolle oder konventionelle Rehabilitation.",
+    result:"Tai Chi rangierte höchst für Unterschenkel-Funktion (Hedges g=-0,63, 95%-KI [-1,37; 0,11]) und Aktivitäten des täglichen Lebens (g=-1,13, 95%-KI [-1,69; -0,56]). Liu Zi Jue rangierte höchst für kognitive Funktion (g=-4,10, 95%-KI [-7,34; -0,87]). Exploratorische Dosis-Wirkungsanalysen deuteten auf nonlineare Assoziationen hin: optimale Sitzungsdauer ca. 45 Min für Unterschenkel-Funktion, 28 Min für kognitiv, 44 Min für ADL.",
+    transfer:"Internationale Studien, überwiegend aus China; Übertragbarkeit auf deutsche Neurorehabilitation beschränkt."
   },
   {
-    journal:"Neurol Sci", year:"2026", pmid:"43120143",
-    author:"Hosli S et al.", pubdate:"02.12.2026",
-    added:"01.12.2026",
-    title:"Tandemstand und 360°-Drehung diagnostizieren Sturzrisiko-Subtyp bei Parkinson zuverlässig",
-    sum:"Querschnittsstudie mit 45 Parkinson-Patienten: Validierung einfacher klinischer Balance-Tests zur Unterscheidung der Postural-Instability-Gait-Disorder-(PIGD)-Subtype vom Tremor-Dominant-Typ, letzterer mit höherem Sturzrisiko.",
-    result:"Längere Tandemstand-Dauer (&lt; 20 s) zeigte OR 0,87 pro Sekunde für PIGD (p = 0,016); längere 360°-Drehzeit (&gt; 6,5 s) OR 2,02 pro Sekunde für PIGD (p &lt; 0,01). AUC für Tandemstand 86,6 %, für 360°-Drehung 88,0 %, kombiniert 91,4 %. Test identifiziert Patienten mit hohem Sturzrisiko für gezielte Therapie.",
-    transfer:"UK-Daten, validierter klinischer Assessment; Methode sprachenunabhängig in Deutschland anwendbar"
-  },
-  {
-    journal:"Front Neurol", year:"2026", pmid:"43121300",
-    author:"Wang C et al.", pubdate:"17.11.2026",
+    journal:"BMC Neurol", year:"2026", pmid:"43127333",
+    author:"Li X et al.", pubdate:"14.09.2026",
     added:"02.12.2026",
-    title:"Milde Hypothermie bei Thrombektomie senkt Verschlechterung in 90 Tagen um 68 Prozent",
-    sum:"Randomisierte Studie mit 73 Patienten (MCA-M1-Verschluss): Milde Schädelhypothermie + kalte Kochsalz-Infusion während Thrombektomie vs. Standard-EVT, gemessen an NIHSS, mRS und neurologischer Verschlechterung.",
-    result:"Tag-4-NIHSS-Score 9,65 ± 6,03 (Hypothermie) vs. 13,06 ± 6,88 (Kontrolle, p = 0,027). Effektive Behandlung Tag 4: 81,1 % vs. 47,2 % (p = 0,002). Neurologische Verschlechterung 90-Tage: 8,3 % vs. 27,8 % (p = 0,028). mRS-Score Tag 90 ähnlich (p = 0,651). Keine signifikanten Unterschiede in S100β/NSE, keine zusätzlichen Komplikationen.",
-    transfer:"China, aber Ischämie-Reperfusions-Schutz-Prinzip unabhängig vom System; Generalisierbarkeit durch fehlende Sham-Kontrolle begrenzt"
-  },
-  {
-    journal:"Appl Nurs Res", year:"2026", pmid:"43119496",
-    author:"Chen NC et al.", pubdate:"21.10.2026",
-    added:"01.12.2026",
-    title:"24-Stunden-Modell prognostiziert Beatmungs- oder Institutionalisierungsbedarf nach Hirnblutung",
-    sum:"Retrospektive Entwicklung und interne Validierung eines Screening-Modells aus 1.166 überlebenden Patienten mit Hirnblutung auf ICU zur frühen Erkennung komplexer Entlassungsübergänge innerhalb 24 h nach Aufnahme.",
-    result:"Composite Outcome (Beatmung oder Institutionalisierung) 17,2 %. Random-Forest-Modell: AUC 0,754 (95%-KI 0,694–0,806), Brier-Score 0,131. Sensitivität 85 %, Spezifität 59,7 % beim explorativen Schwellenwert 0,183. Modell identifizierte 168 Patienten als Risiko (117 falsch-positiv, 9 Fälle übersehen). Externe und prospektive Validierung erforderlich.",
-    transfer:"Taiwan, aber klinische Schweregrad-Daten und Pflegeübergang-Prognose auch auf deutsche Stroke Units übertragbar"
-  },
-  {
-    journal:"Nutr J", year:"2026", pmid:"43114463",
-    author:"Jiang S et al.", pubdate:"09.09.2026",
-    added:"01.12.2026",
-    title:"Fettquellen-Verhältnis 0,9 (Tier:Pflanze) minimiert Demenzrisiko, besonders bei APOE-ε4",
-    sum:"Prospektive Kohortenstudie mit 97.765 UK-Biobank-Teilnehmern zur nicht-linearen Assoziation von Fettkomposition und Demenzinzidenz, integriert genetische Anfälligkeit und Metabolit-Profile.",
-    result:"Fett-Verhältnis Tier:Pflanze zeigte U-förmige Kurve (p_FDR = 0,011), Minimum bei Ratio 0,9. APOE-ε4-Träger im untersten Quartil (Ratio &lt; 0,74): HR 3,88 (95%-KI 3,00–5,00). Very-Low-Density-Lipoprotein-Metabolite identifiziert als Mediatoren. Präzisions-Ernährung je nach Genotyp empfohlen.",
-    transfer:"UK Biobank, vergleichbare Kohortenstudienstruktur; Fettquellen-Fokus relevant für deutsche Ernährungsberatung"
+    title:"Frühe Rehabilitation nach Schlaganfall: Rollenübergang unterstützt Erfolg",
+    sum:"Qualitative Studie mit 26 Schlaganfall-Patienten (Admission &lt;2 Wochen post-Insult) in China; Face-to-Face-Interviews, phänomenologische Analyse nach Colaizzi zur Erkundung von Erfahrungen und Erwartungen bei früher Rehabilitation.",
+    result:"Vier distinkte rollengebundene Zustände identifiziert: (1) ineffektive Rollentransformation, (2) verzögerte Rollentransformation, (3) Rollenadaptation, (4) Rollenintegration. Kernerkenntnis: Frühe, gezielte Unterstützung der Rollentransformation kann glatte Einleitung früher Rehabilitation, erhöhte Effizienz und reduzierte Behinderungsraten ermöglichen.",
+    transfer:"China; Rollenkonzept und frühe Mobilisierung sind international relevant."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2484,10 +2475,10 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "03.12.2026";
+const NEWS_STAND = "04.12.2026";
 const NEWS = [
+  {titel:"Gangfokussierte Physiotherapie bei Parkinson: FAU legt Studie vor", datum:"2026-12-03", url:"https://www.monitor-versorgungsforschung.de/news/gangfokussierte-physiotherapie-bei-parkinson-fau-legt-studie-vor/"},
   {titel:"Publikationspreise für sechs Alzheimer-Forschende: Breuer-Stiftung", datum:"2026-11-19", url:"https://www.monitor-versorgungsforschung.de/news/publikationspreise-fuer-sechs-alzheimer-forschende-breuer-stiftung/"},
-  {titel:"Patientenlotsen im Gesundheitssystem: neues Fachbuch der Schlaganfall-Hilfe", datum:"2026-10-05", url:"https://www.monitor-versorgungsforschung.de/news/patientenlotsen-im-gesundheitssystem-neues-fachbuch-der-schlaganfall-hilfe/"},
 ];
 // === NEWS-BLOCK-ENDE ===
 
