@@ -2404,17 +2404,17 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "4. Dez. 2026, 05:02 Uhr";
+const SNAP_DATE = "4. Dez. 2026, 05:27 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Neurol Neuroimmunol Neuroinflamm", year:"2026", pmid:"43125580",
-    author:"Tosi M et al.", pubdate:"02.12.2026",
-    added:"02.12.2026",
-    title:"Veränderte Darmflora bei pädiatrischer MS – Fall-Kontroll-Studie aus Italien",
-    sum:"Fall-Kontroll-Studie mit 109 Kindern und Jugendlichen mit MS und 64 gesunden Kontrollen aus dem italienischen PEDIGREE-Kohort: 16S-rRNA-Sequenzierung der Stuhlfloра zur Analyse von Microbiom-Unterschieden.",
-    result:"Signifikant geringere α-Diversität bei Kindern mit MS (Shannon p=0,025, Simpson p=0,011); β-Diversität unterschied sich zwischen Patienten und Kontrollen (p=0,008) und über Behandlungsgruppen hinweg (p=0,001). Fünf Genera assoziiert mit Erkrankungsstatus: Clostridium innocuum, Faecalitalea und Ruminococcus gnavus in MS erhöht; Eubacterium ventriosum und Gemmiger in Kontrollen und behandelten Patienten erhöht (Hinweis auf therapieinduzierte Wiederherstellung).",
-    transfer:"Italienische multizentrische Pädiatrie-Kohort, aber Mechanismus-Validierung für Klinik ausstehend."
+    journal:"Front Neurol", year:"2026", pmid:"43128625",
+    author:"Hassan MA et al.", pubdate:"18.11.2026",
+    added:"03.12.2026",
+    title:"Adaptive Tiefenhirnstimulation bei Parkinson besser als konventionell – Meta-Analyse",
+    sum:"Systematische Übersichtsarbeit und Meta-Analyse von 7 Studien (5 für Meta-Analyse) zum Vergleich von adaptiver (aDBS) versus konventioneller (cDBS) Subthalamus-Stimulation bei Morbus Parkinson.",
+    result:"aDBS war mit statistisch signifikant besseren motorischen Scores assoziiert (mittlere Differenz -2,74 UPDRS-III-Punkte, 95%-KI -5,20 bis -0,29; p=0,03), heterogenitätsbereinigt (I²=63%). Sensitivitätsanalyse der 4 Crossover-Studien zeigte ähnliche Richtung, war aber nicht statistisch signifikant (MD -3,07; p=0,06). Einzelstudien berichteten über niedrigere Stimulationsenergien bei aDBS; Sicherheitsvergleich unklar.",
+    transfer:"Internationale Evidenz mit heterogenen Designs; größere randomisierte Studien nötig."
   },
   {
     journal:"Brain Behav", year:"2026", pmid:"43127896",
@@ -2426,13 +2426,22 @@ const STUDIES = [
     transfer:"Niederländische Versicherungsdaten, vergleichbare Dokumentationspflichten und Verordnungssysteme."
   },
   {
-    journal:"Front Neurol", year:"2026", pmid:"43128625",
-    author:"Hassan MA et al.", pubdate:"18.11.2026",
-    added:"03.12.2026",
-    title:"Adaptive Tiefenhirnstimulation bei Parkinson besser als konventionell – Meta-Analyse",
-    sum:"Systematische Übersichtsarbeit und Meta-Analyse von 7 Studien (5 für Meta-Analyse) zum Vergleich von adaptiver (aDBS) versus konventioneller (cDBS) Subthalamus-Stimulation bei Morbus Parkinson.",
-    result:"aDBS war mit statistisch signifikant besseren motorischen Scores assoziiert (mittlere Differenz -2,74 UPDRS-III-Punkte, 95%-KI -5,20 bis -0,29; p=0,03), heterogenitätsbereinigt (I²=63%). Sensitivitätsanalyse der 4 Crossover-Studien zeigte ähnliche Richtung, war aber nicht statistisch signifikant (MD -3,07; p=0,06). Einzelstudien berichteten über niedrigere Stimulationsenergien bei aDBS; Sicherheitsvergleich unklar.",
-    transfer:"Internationale Evidenz mit heterogenen Designs; größere randomisierte Studien nötig."
+    journal:"BMC Neurol", year:"2026", pmid:"43127333",
+    author:"Li X et al.", pubdate:"14.09.2026",
+    added:"02.12.2026",
+    title:"Frühe Rehabilitation nach Schlaganfall: Rollenübergang unterstützt Erfolg",
+    sum:"Qualitative Studie mit 26 Schlaganfall-Patienten (Admission &lt;2 Wochen post-Insult) in China; Face-to-Face-Interviews, phänomenologische Analyse nach Colaizzi zur Erkundung von Erfahrungen und Erwartungen bei früher Rehabilitation.",
+    result:"Vier distinkte rollengebundene Zustände identifiziert: (1) ineffektive Rollentransformation, (2) verzögerte Rollentransformation, (3) Rollenadaptation, (4) Rollenintegration. Kernerkenntnis: Frühe, gezielte Unterstützung der Rollentransformation kann glatte Einleitung früher Rehabilitation, erhöhte Effizienz und reduzierte Behinderungsraten ermöglichen.",
+    transfer:"China; Rollenkonzept und frühe Mobilisierung sind international relevant."
+  },
+  {
+    journal:"Neurol Neuroimmunol Neuroinflamm", year:"2026", pmid:"43125580",
+    author:"Tosi M et al.", pubdate:"02.12.2026",
+    added:"02.12.2026",
+    title:"Veränderte Darmflora bei pädiatrischer MS – Fall-Kontroll-Studie aus Italien",
+    sum:"Fall-Kontroll-Studie mit 109 Kindern und Jugendlichen mit MS und 64 gesunden Kontrollen aus dem italienischen PEDIGREE-Kohort: 16S-rRNA-Sequenzierung der Stuhlfloра zur Analyse von Microbiom-Unterschieden.",
+    result:"Signifikant geringere α-Diversität bei Kindern mit MS (Shannon p=0,025, Simpson p=0,011); β-Diversität unterschied sich zwischen Patienten und Kontrollen (p=0,008) und über Behandlungsgruppen hinweg (p=0,001). Fünf Genera assoziiert mit Erkrankungsstatus: Clostridium innocuum, Faecalitalea und Ruminococcus gnavus in MS erhöht; Eubacterium ventriosum und Gemmiger in Kontrollen und behandelten Patienten erhöht (Hinweis auf therapieinduzierte Wiederherstellung).",
+    transfer:"Italienische multizentrische Pädiatrie-Kohort, aber Mechanismus-Validierung für Klinik ausstehend."
   },
   {
     journal:"Front Neurol", year:"2026", pmid:"43121444",
@@ -2444,13 +2453,13 @@ const STUDIES = [
     transfer:"Internationale Studien, überwiegend aus China; Übertragbarkeit auf deutsche Neurorehabilitation beschränkt."
   },
   {
-    journal:"BMC Neurol", year:"2026", pmid:"43127333",
-    author:"Li X et al.", pubdate:"14.09.2026",
-    added:"02.12.2026",
-    title:"Frühe Rehabilitation nach Schlaganfall: Rollenübergang unterstützt Erfolg",
-    sum:"Qualitative Studie mit 26 Schlaganfall-Patienten (Admission &lt;2 Wochen post-Insult) in China; Face-to-Face-Interviews, phänomenologische Analyse nach Colaizzi zur Erkundung von Erfahrungen und Erwartungen bei früher Rehabilitation.",
-    result:"Vier distinkte rollengebundene Zustände identifiziert: (1) ineffektive Rollentransformation, (2) verzögerte Rollentransformation, (3) Rollenadaptation, (4) Rollenintegration. Kernerkenntnis: Frühe, gezielte Unterstützung der Rollentransformation kann glatte Einleitung früher Rehabilitation, erhöhte Effizienz und reduzierte Behinderungsraten ermöglichen.",
-    transfer:"China; Rollenkonzept und frühe Mobilisierung sind international relevant."
+    journal:"Eur J Neurol", year:"2026", pmid:"43099935",
+    author:"Pini L et al.", pubdate:"Dez. 2026",
+    added:"27.11.2026",
+    title:"Netzwerk-Neurologie: Clinical Connectome aggregiert Daten von über 7000 Patienten",
+    sum:"Europäisches Forschungskonsortium (EBRAINS 2.0) entwickelt eine Plattform zur Integration von multimodaler Neuroimaging und klinischen Daten, um Stroke, Parkinson und Gliome als Netzwerkerkrankungen zu modellieren.",
+    result:"Über 7000 Patienten aus europäischen Institutionen mit harmonisierten Datenprotokollen erfasst (Delphi-Konsensus mit Europäischer Akademie für Neurologie). Platform für Human Imaging ermöglicht GDPR-konforme Datenverwaltung. Ziel: Grundlagen für netzwerkbasierte Präzisions-Neurologie.",
+    transfer:"Europäisches System mit GDPR-Compliance und standardisierten Protokollen; direkt auf deutsches Versorgungssystem übertragbar."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2465,7 +2474,7 @@ const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "03.12.2026";
+const ZUL_STAND = "04.12.2026";
 const ZUL_EIGENE = 0;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 0;
@@ -2485,8 +2494,8 @@ const NEWS = [
 // Fremde Pressemeldungen zum Thema — taeglich von scripts/newsfeed.py
 // === PRESSE-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
 const PRESSE = [
+  {titel:"Parkinson, Demenz, Schlaganfall: Wie Umweltgifte unser Gehirn gefährden", datum:"2026-12-03", url:"http://idw-online.de/de/news881977", quelle:"idw"},
   {titel:"Neue Vorsitzende der DPG will die Entwicklung früher Parkinsontherapien beschleunigen", datum:"2026-12-01", url:"http://idw-online.de/de/news881856", quelle:"idw"},
-  {titel:"Mit Wirkstoffen aus Bakterien und KI gegen Multiple Sklerose", datum:"2026-11-30", url:"http://idw-online.de/de/news881769", quelle:"idw"},
 ];
 // === PRESSE-BLOCK-ENDE ===
 
