@@ -1,35 +1,52 @@
 {
  "hub": "Knowledge-Hub Neurologie",
  "domain": "neuro.m-vf.de",
- "datum": "2026-12-04",
- "stand": "gestoppt",
- "titel": "MVF Neurologie-Newsletter 04.12.2026",
- "betreff": "Neueste Studien - Neurologie – 4. Dezember 2026",
- "anzahl": 5,
+ "datum": "2026-12-07",
+ "stand": "terminiert",
+ "titel": "MVF Neurologie-Newsletter 07.12.2026",
+ "betreff": "Neueste Studien - Neurologie – 4. Dezember 2026 bis 7. Dezember 2026",
+ "anzahl": 24,
  "pmids": [
+  "43133164",
+  "43132896",
+  "43131496",
+  "43131460",
+  "43131045",
+  "43127404",
+  "43128623",
+  "43127338",
+  "43126474",
+  "43118430",
+  "43118419",
+  "43084503",
+  "43129444",
+  "43123355",
+  "43121315",
+  "43120401",
+  "43120270",
+  "43114423",
   "43128625",
   "43127896",
   "43127333",
   "43125580",
-  "43121444"
+  "43121444",
+  "43099935"
  ],
- "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100368",
- "termin_utc": null,
- "empfaenger": 0,
- "listengroesse": 5840,
- "beanstandungen": [
-  "das Empfaengersegment ist leer - niemand wuerde die Ausgabe bekommen"
- ],
+ "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100411",
+ "termin_utc": "2026-12-07T09:00:00+00:00",
+ "empfaenger": 1,
+ "listengroesse": 5843,
+ "beanstandungen": [],
  "aussortiert": [],
  "pool": {
   "geholt": 220,
-  "bekannt": 61,
-  "pool": 50,
-  "gewaehlt": 5,
-  "neu": 5
+  "bekannt": 76,
+  "pool": 47,
+  "gewaehlt": 6,
+  "neu": 6
  },
  "rubriken": {
-  "news": "9c9c3a99e1ec4ea4",
+  "news": "0e92fed844c149e8",
   "radar": "ae83af3132197153"
  }
 }
