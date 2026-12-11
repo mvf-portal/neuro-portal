@@ -1,5 +1,57 @@
 [
  {
+  "pmid": "43165834",
+  "journal": "Neurology",
+  "year": "2026",
+  "author": "Shen YC et al.",
+  "pubdate": "10.12.2026",
+  "added": "10.12.2026",
+  "transfer": "Französische Kohortenstudie, europäisches System der neurologischen Langzeitbetreuung.",
+  "title": "DWI-positive Läsionen bei CADASIL vorhersagbar für kognitive Verschlechterung",
+  "sum": "Bei 536 CADASIL-Patienten wurden Baseline-MRI-Marker und kognitive Langzeitverläufe über 5–10 Jahre untersucht, um die prognostische Bedeutung okkulter DWI-positiver Läsionen zu bewerten.",
+  "result": "Nach 5 Jahren war der MMSE-Unterschied zwischen Patienten mit und ohne DWI-positive Läsionen −2,07 Punkte (p = 0,006), nach 10 Jahren −4,22 Punkte (p < 0,001). DWI-positive Läsionen waren nicht mit Schlaganfällen oder Behinderung assoziiert, aber mit schnellerer kognitiver Verschlechterung und höherer Rate der Lakunenakkumulation (IRR 1,51; p = 0,011).",
+  "aufgenommen": "2026-12-11"
+ },
+ {
+  "pmid": "43164179",
+  "journal": "Ideggyogy Sz",
+  "year": "2026",
+  "author": "Fekete E et al.",
+  "pubdate": "30.11.2026",
+  "added": "10.12.2026",
+  "transfer": "Deutschsprachige Fachzeitschrift, deutsche Klinik-Expertise zu Versorgung.",
+  "title": "Autonome Dysfunktionen bei Parkinson: Erkennung und individualisierte Behandlung",
+  "sum": "Narrativer Übersichtsartikel zu autonomen Störungen (kardiovaskulär, respiratorisch, gastrointestinal, urogenital, sexuell, thermoregulatorisch) bei Parkinson-Krankheit mit Fokus auf klinische Präsentation und therapeutische Ansätze.",
+  "result": "Autonome Dysfunktionen sind häufig übersehen und unterbehandelt, treten früh in der Krankheit auf und tragen wesentlich zur langfristigen Behinderung bei. Eine systematische Erfassung und individualisierte Therapie dieser Symptome ist für gutes klinisches Outcome notwendig.",
+  "aufgenommen": "2026-12-11"
+ },
+ {
+  "pmid": "43162771",
+  "journal": "Front Neurol",
+  "year": "2026",
+  "author": "Luo B et al.",
+  "pubdate": "25.11.2026",
+  "added": "10.12.2026",
+  "transfer": "Internationale Evidenzsynthese, Effektgrößen übertragbar auf deutsche Neurorehabilitation.",
+  "title": "Netzwerk-Metaanalyse: Aerobic-Training und Hydrotherapie verbessern Lebensqualität nach Schlaganfall am meisten",
+  "sum": "Netzwerk-Metaanalyse von 53 randomisierten Studien (2.639 Patienten) verglich 20 nicht-pharmakologische Therapien auf Verbesserung der Lebensqualität bei Schlaganfallpatienten.",
+  "result": "Hochintensives/mittelintensives aerobes Training zeigte größte Verbesserung auf SS-QOL-Skala (MD 42,61; 95% CrI 36,11–49,06), Neurostimulation auf SIS-Skala (MD 9,58; 95% CrI 4,59–14,57). Hydrotherapie war führend für körperliche Gesundheit und psychische Gesundheit; Kraft- und Ausdauertraining wirksam für ADL-Funktion.",
+  "aufgenommen": "2026-12-11"
+ },
+ {
+  "pmid": "43136300",
+  "journal": "Alzheimers Dement",
+  "year": "2026",
+  "author": "Liu Y et al.",
+  "pubdate": "Dez. 2026",
+  "added": "04.12.2026",
+  "transfer": "UK-Biobank-Daten, vergleichbare Kohortengröße zu deutschen Registern.",
+  "title": "Polygene Dementia-Risiko: Günstiges Modifizierbares Profil verzögert Erkrankungsbeginn um 3 Jahre",
+  "sum": "Bei 484.693 UK-Biobank-Teilnehmern wurde untersucht, ob ein günstiges Profil modifizierbarer Risikofaktoren den Effekt hoher genetischer Dementia-Disposition abschwächen kann.",
+  "result": "Patienten im obersten Perzentil genetischen Risikos entwickelten Demenz median mit 83 Jahren (95% KI 82,8–83,7), solche im untersten mit 99 Jahren (95% KI 96,8–100,7). Ein günstiges Profil (niedrige Scores für Diabetes, Rauchen, Adipositas, etc.) verzögerte Erkrankungsbeginn um 3 Jahre, selbst bei hohem genetischen Risiko.",
+  "aufgenommen": "2026-12-11"
+ },
+ {
   "pmid": "43158899",
   "journal": "J Neurol",
   "year": "2026",
