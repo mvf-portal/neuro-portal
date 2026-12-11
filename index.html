@@ -2404,62 +2404,62 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "11. Dez. 2026, 05:27 Uhr";
+const SNAP_DATE = "12. Dez. 2026, 00:24 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Neurology", year:"2026", pmid:"43165834",
-    author:"Shen YC et al.", pubdate:"10.12.2026",
+    journal:"Brain Topogr", year:"2026", pmid:"43147348",
+    author:"Fang X et al.", pubdate:"07.12.2026",
+    added:"07.12.2026",
+    title:"Dynamische fMRI-Konnektivität korreliert mit MS-Behinderungsgrad",
+    sum:"Längsschnitt-Kohortenstudie (n=33 MS-Patienten, n=26 Kontrollen) mit Resting-State Dynamic Functional Connectivity (dFC) mittels Sliding-Window-Analyse und k-means-Clustering, Assoziation mit EDSS und Brain Parenchymal Fraction.",
+    result:"log(ITI) positiv assoziiert mit EDSS (p=signifikant); log(MDT S) negativ assoziiert mit BPF. Zwischen-Subjekt-Unterschiede ausgeprägter als Innerhalb-Subjekt-Änderungen. Autoren fordern größere Kohorten zur Validierung; begrenzte Stichprobengröße und vorwiegend milde Behinderung.",
+    transfer:"Deutsche Universitätsklinik Dresden, direkt auf deutsches MS-Versorgungssystem übertragbar"
+  },
+  {
+    journal:"Front Neurol", year:"2026", pmid:"43162562",
+    author:"Hwang P et al.", pubdate:"25.11.2026",
     added:"10.12.2026",
-    title:"DWI-positive Läsionen bei CADASIL vorhersagbar für kognitive Verschlechterung",
-    sum:"Bei 536 CADASIL-Patienten wurden Baseline-MRI-Marker und kognitive Langzeitverläufe über 5–10 Jahre untersucht, um die prognostische Bedeutung okkulter DWI-positiver Läsionen zu bewerten.",
-    result:"Nach 5 Jahren war der MMSE-Unterschied zwischen Patienten mit und ohne DWI-positive Läsionen −2,07 Punkte (p = 0,006), nach 10 Jahren −4,22 Punkte (p &lt; 0,001). DWI-positive Läsionen waren nicht mit Schlaganfällen oder Behinderung assoziiert, aber mit schnellerer kognitiver Verschlechterung und höherer Rate der Lakunenakkumulation (IRR 1,51; p = 0,011).",
-    transfer:"Französische Kohortenstudie, europäisches System der neurologischen Langzeitbetreuung."
+    title:"Schlaganfall-Patienten: Kognitives Screening selten und lückenhaft",
+    sum:"Retrospektive EHR-Studie aus TriNetX-Netzwerk (n=102.226 erste ischämische Schlaganfälle) zu dokumentierten kognitiven Screenings und Demenzverlauf; inklusive vs. spezifische Kodierungen.",
+    result:"Inklusive Codes: 23,96% Screening dokumentiert; spezifische Codes nur 0,59%. Demenz häufiger nach Screening (inklusive: 1,78% vs. 0,81%; spezifisch: 5,69% vs. 1,03%). Mittlere Latenz Schlaganfall→Screening: 38,5 Tage (inklusive), 109,7 Tage (spezifisch). Demenz oft parallel oder nach Screening dokumentiert (29,6% bzw. 77,6%), nicht als Screening-Ergebnis.",
+    transfer:"USA-Daten, aber Screening-Lücke bei kognitiven Langzeitfolgen ist global relevant"
   },
   {
-    journal:"Ideggyogy Sz", year:"2026", pmid:"43164179",
-    author:"Fekete E et al.", pubdate:"30.11.2026",
+    journal:"BMC Public Health", year:"2026", pmid:"43167656",
+    author:"Craig S et al.", pubdate:"22.09.2026",
     added:"10.12.2026",
-    title:"Autonome Dysfunktionen bei Parkinson: Erkennung und individualisierte Behandlung",
-    sum:"Narrativer Übersichtsartikel zu autonomen Störungen (kardiovaskulär, respiratorisch, gastrointestinal, urogenital, sexuell, thermoregulatorisch) bei Parkinson-Krankheit mit Fokus auf klinische Präsentation und therapeutische Ansätze.",
-    result:"Autonome Dysfunktionen sind häufig übersehen und unterbehandelt, treten früh in der Krankheit auf und tragen wesentlich zur langfristigen Behinderung bei. Eine systematische Erfassung und individualisierte Therapie dieser Symptome ist für gutes klinisches Outcome notwendig.",
-    transfer:"Deutschsprachige Fachzeitschrift, deutsche Klinik-Expertise zu Versorgung."
+    title:"Chinesisches Dementia Game verbessert Verständnis und Empathie",
+    sum:"Mixed-Methods-Evaluation eines co-designten, mandarin-sprachigen Serious Games zur Demenzsensibilisierung in Singapur mit Pre-Post-Design (n=65 matched pairs) und Fokusgruppen (n=7).",
+    result:"Approaches to Dementia Questionnaire (ADQ): Median-Gesamtscore 66→73 (p&lt;0,001); Hope-Subscale 22→27 (z=-5,41, p&lt;0,001); Recognition of Personhood 43→47 (z=-5,59, p&lt;0,001). Qualitativ: Game klärte Missverständnisse auf, förderte Reflexion und Empathie, obwohl Angst bei einigen Teilnehmenden bestehen blieb.",
+    transfer:"Singapur/Asien, aber Demenzbewusstsein und Stigmaabbau sind universell transferierbar"
   },
   {
-    journal:"Front Neurol", year:"2026", pmid:"43162771",
-    author:"Luo B et al.", pubdate:"25.11.2026",
-    added:"10.12.2026",
-    title:"Netzwerk-Metaanalyse: Aerobic-Training und Hydrotherapie verbessern Lebensqualität nach Schlaganfall am meisten",
-    sum:"Netzwerk-Metaanalyse von 53 randomisierten Studien (2.639 Patienten) verglich 20 nicht-pharmakologische Therapien auf Verbesserung der Lebensqualität bei Schlaganfallpatienten.",
-    result:"Hochintensives/mittelintensives aerobes Training zeigte größte Verbesserung auf SS-QOL-Skala (MD 42,61; 95% CrI 36,11–49,06), Neurostimulation auf SIS-Skala (MD 9,58; 95% CrI 4,59–14,57). Hydrotherapie war führend für körperliche Gesundheit und psychische Gesundheit; Kraft- und Ausdauertraining wirksam für ADL-Funktion.",
-    transfer:"Internationale Evidenzsynthese, Effektgrößen übertragbar auf deutsche Neurorehabilitation."
+    journal:"J Transl Med", year:"2026", pmid:"43167872",
+    author:"Li Y et al.", pubdate:"21.09.2026",
+    added:"11.12.2026",
+    title:"Schlaganfalltherapie: Integration von Bildgebung, Zytoprotektiv und Thrombektomie",
+    sum:"Narrativ-systematische Übersichtsarbeit (Reißverschlussmodell) zur Integration von Advanced Neuroimaging, predictiven Biomarkern, künstlicher Intelligenz, Zytoprotektiva und endovaskulären Strategien bei akutem Hirninfarkt; Fokus auf Erweiterung des therapeutischen Fensters und Verhinderung von No-Reflow.",
+    result:"Review identifiziert kritische Herausforderungen: enges therapeutisches Fenster, suboptimale Patientenselection, First-Pass-Versagen, No-Reflow, Reperfusionsverletzung, hämorrhagische Transformation, malignes Hirnödem. Cytoprotektiva könnten Energiestoffwechsel stabilisieren. Migrationen erfordern optimierte präklinische Modelle und präzisions-stratifiziertes Biomarker-Testing; klinische Übersetzung noch gehemmt durch Modellvereinfachung.",
+    transfer:"Internationale Synthese, aber mechanisms sind unabhängig von Versorgungssystem"
   },
   {
-    journal:"Alzheimers Dement", year:"2026", pmid:"43136300",
-    author:"Liu Y et al.", pubdate:"Dez. 2026",
-    added:"04.12.2026",
-    title:"Polygene Dementia-Risiko: Günstiges Modifizierbares Profil verzögert Erkrankungsbeginn um 3 Jahre",
-    sum:"Bei 484.693 UK-Biobank-Teilnehmern wurde untersucht, ob ein günstiges Profil modifizierbarer Risikofaktoren den Effekt hoher genetischer Dementia-Disposition abschwächen kann.",
-    result:"Patienten im obersten Perzentil genetischen Risikos entwickelten Demenz median mit 83 Jahren (95% KI 82,8–83,7), solche im untersten mit 99 Jahren (95% KI 96,8–100,7). Ein günstiges Profil (niedrige Scores für Diabetes, Rauchen, Adipositas, etc.) verzögerte Erkrankungsbeginn um 3 Jahre, selbst bei hohem genetischen Risiko.",
-    transfer:"UK-Biobank-Daten, vergleichbare Kohortengröße zu deutschen Registern."
-  },
-  {
-    journal:"Eur J Nutr", year:"2026", pmid:"43142415",
-    author:"Manou M et al.", pubdate:"05.12.2026",
-    added:"05.12.2026",
-    title:"Mittelmeerdiät reduziert Demenzrisiko durch Metabolite-Signatur um 11 %",
-    sum:"Prospektive Kohortenstudie mit 92.299 UK-Biobank-Teilnehmern, die NMR-Metabolomics und Ernährungsdaten verband, um die Verbindung zwischen Mittelmeerdiät und Demenz zu untersuchen.",
-    result:"Ein Metabolit-Profil aus 26 Metaboliten, das die Mittelmeerdiät widerspiegelt, zeigte inverse Assoziation mit Gesamtdemenz (HR 0,89 pro SD, 95%-KI 0,83–0,96) und Alzheimer-Demenz (HR 0,88, 95%-KI 0,78–0,996). Die Effektschätzung für vaskuläre Demenz war weniger präzise. Die Validierung in der griechischen Epirus-Gesundheitsstudie bestätigte die Signatur.",
-    transfer:"UK Biobank und externe Validierung, vergleichbare europäische Gesundheitssysteme"
-  },
-  {
-    journal:"Epidemiol Psychiatr Sci", year:"2026", pmid:"43130147",
-    author:"Rydberg Sterner T et al.", pubdate:"03.12.2026",
+    journal:"BMC Geriatr", year:"2026", pmid:"43133243",
+    author:"Flisar A et al.", pubdate:"11.09.2026",
     added:"03.12.2026",
-    title:"Depression und Demenz erhöhen Sterblichkeit bei Frauen stärker als bei Männern",
-    sum:"Schwedische Bevölkerungskohortenstudie mit 3.205 Personen (65 % Frauen), die über 15 Jahre der Frage nachging, wie Depression und Demenz getrennt und kombiniert die Mortalität nach Geschlecht beeinflussen.",
-    result:"Baseline-Depression war mit erhöhtem Demenzrisiko nur bei Männern assoziiert (HR 2,99, 95%-KI 1,58–5,67), nicht bei Frauen (HR 1,45). Beide Geschlechter zeigten erhöhte Sterblichkeit durch Depression (Männer HR 1,59, Frauen HR 1,55) und Demenz (Männer HR 1,36, Frauen HR 1,32). Frauen mit beiden Erkrankungen hatten höchste Mortalität (HR 1,61, 95%-KI 1,18–2,21).",
-    transfer:"Schwedische Registerdaten, europäischer Kontext mit vergleichbarem Versicherungssystem"
+    title:"Nächtliche Unruhe bei Demenz: Pflegeerfahrungen und Versorgungslücken",
+    sum:"Qualitative Studie mit reflexiver thematischer Analyse von 15 Angehörigenpflegepersonen in Slowenien zu nächtlicher Agitation bei Demenz; Datengrundlage Tiefeninterviews und iterative Sättigung.",
+    result:"Zwei übergeordnete Themen (Pflegeerfahrungen und Reaktionen) mit je 7–8 Subthemen: \"Schlafen mit einem Auge offen\", emotionale Belastung, Medikation als letzter Ausweg, Sicherheitsmanagement, Lernprozesse; Themen waren überwiegend dyadisch (Pflegebedürftiger–Pflegeperson). Aktuelle nichtpharmakologische Interventionen adressieren identifizierte Bedürfnisse nicht ausreichend.",
+    transfer:"Belgien/Slowenien, vergleichbare europäische Pflegekontexte"
+  },
+  {
+    journal:"BMC Neurol", year:"2026", pmid:"43167673",
+    author:"Zhao LH et al.", pubdate:"26.08.2026",
+    added:"11.12.2026",
+    title:"rTMS verbessert motorische Funktion bei älteren Schlaganfallpatienten",
+    sum:"Retrospektive Kohortenstudie zu sequenziellem Dual-Target rTMS (motorischer Kortex und dorsolateraler präfrontaler Kortex) plus Standardreha versus Standardreha allein bei hospitalisierten Schlaganfallpatienten ≥65 Jahren über 4 Wochen.",
+    result:"Nach Behandlung (T1): rTMS-Gruppe zeigte größere Verbesserung Fugl-Meyer-Score (Δ 14,2±8,8 vs. 10,1±8,6; p&lt;0,001), adjustierte Differenz 3,74 Punkte (95%-CI 1,89–5,59). Abbreviated Mental Test Score (AMTS) verbesserte sich in der rTMS-Gruppe um 0,49 Punkte mehr (p&lt;0,001). Effekte blieben bei 3-Monats-Follow-up bestehen, keine Anfälle.",
+    transfer:"China-Studie, aber motorische und kognitive Outcomes sind universell relevant"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2486,8 +2486,8 @@ const ZUL_DIGA = 0;
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
 const NEWS_STAND = "11.12.2026";
 const NEWS = [
+  {titel:"Demenzregister digiDEM Bayern bis 2029 durch Freistaat gesichert", datum:"2026-12-11", url:"https://www.monitor-versorgungsforschung.de/news/demenzregister-digidem-bayern-bis-2029-durch-freistaat-gesichert/"},
   {titel:"Parkinson-Pflege zuhause: 82 Prozent der Angehörigen überfordert", datum:"2026-12-10", url:"https://www.monitor-versorgungsforschung.de/news/parkinson-pflege-zuhause-82-prozent-der-angehoerigen-ueberfordert/"},
-  {titel:"Schlaganfallversorgung: Zugang gut, Sterblichkeit stagniert – Zi-Versorgungsatlas", datum:"2026-12-07", url:"https://www.monitor-versorgungsforschung.de/news/schlaganfallversorgung-zugang-gut-sterblichkeit-stagniert-zi-versorgungsatlas/"},
 ];
 // === NEWS-BLOCK-ENDE ===
 
