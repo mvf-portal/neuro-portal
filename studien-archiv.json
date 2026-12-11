@@ -39,6 +39,19 @@
   "aufgenommen": "2026-12-11"
  },
  {
+  "pmid": "43142415",
+  "journal": "Eur J Nutr",
+  "year": "2026",
+  "author": "Manou M et al.",
+  "pubdate": "05.12.2026",
+  "added": "05.12.2026",
+  "transfer": "UK Biobank und externe Validierung, vergleichbare europäische Gesundheitssysteme",
+  "title": "Mittelmeerdiät reduziert Demenzrisiko durch Metabolite-Signatur um 11 %",
+  "sum": "Prospektive Kohortenstudie mit 92.299 UK-Biobank-Teilnehmern, die NMR-Metabolomics und Ernährungsdaten verband, um die Verbindung zwischen Mittelmeerdiät und Demenz zu untersuchen.",
+  "result": "Ein Metabolit-Profil aus 26 Metaboliten, das die Mittelmeerdiät widerspiegelt, zeigte inverse Assoziation mit Gesamtdemenz (HR 0,89 pro SD, 95%-KI 0,83–0,96) und Alzheimer-Demenz (HR 0,88, 95%-KI 0,78–0,996). Die Effektschätzung für vaskuläre Demenz war weniger präzise. Die Validierung in der griechischen Epirus-Gesundheitsstudie bestätigte die Signatur.",
+  "aufgenommen": "2026-12-11"
+ },
+ {
   "pmid": "43136300",
   "journal": "Alzheimers Dement",
   "year": "2026",
@@ -49,6 +62,19 @@
   "title": "Polygene Dementia-Risiko: Günstiges Modifizierbares Profil verzögert Erkrankungsbeginn um 3 Jahre",
   "sum": "Bei 484.693 UK-Biobank-Teilnehmern wurde untersucht, ob ein günstiges Profil modifizierbarer Risikofaktoren den Effekt hoher genetischer Dementia-Disposition abschwächen kann.",
   "result": "Patienten im obersten Perzentil genetischen Risikos entwickelten Demenz median mit 83 Jahren (95% KI 82,8–83,7), solche im untersten mit 99 Jahren (95% KI 96,8–100,7). Ein günstiges Profil (niedrige Scores für Diabetes, Rauchen, Adipositas, etc.) verzögerte Erkrankungsbeginn um 3 Jahre, selbst bei hohem genetischen Risiko.",
+  "aufgenommen": "2026-12-11"
+ },
+ {
+  "pmid": "43130147",
+  "journal": "Epidemiol Psychiatr Sci",
+  "year": "2026",
+  "author": "Rydberg Sterner T et al.",
+  "pubdate": "03.12.2026",
+  "added": "03.12.2026",
+  "transfer": "Schwedische Registerdaten, europäischer Kontext mit vergleichbarem Versicherungssystem",
+  "title": "Depression und Demenz erhöhen Sterblichkeit bei Frauen stärker als bei Männern",
+  "sum": "Schwedische Bevölkerungskohortenstudie mit 3.205 Personen (65 % Frauen), die über 15 Jahre der Frage nachging, wie Depression und Demenz getrennt und kombiniert die Mortalität nach Geschlecht beeinflussen.",
+  "result": "Baseline-Depression war mit erhöhtem Demenzrisiko nur bei Männern assoziiert (HR 2,99, 95%-KI 1,58–5,67), nicht bei Frauen (HR 1,45). Beide Geschlechter zeigten erhöhte Sterblichkeit durch Depression (Männer HR 1,59, Frauen HR 1,55) und Demenz (Männer HR 1,36, Frauen HR 1,32). Frauen mit beiden Erkrankungen hatten höchste Mortalität (HR 1,61, 95%-KI 1,18–2,21).",
   "aufgenommen": "2026-12-11"
  },
  {

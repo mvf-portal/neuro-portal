@@ -2404,7 +2404,7 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "11. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "11. Dez. 2026, 05:27 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
@@ -2415,15 +2415,6 @@ const STUDIES = [
     sum:"Bei 536 CADASIL-Patienten wurden Baseline-MRI-Marker und kognitive Langzeitverläufe über 5–10 Jahre untersucht, um die prognostische Bedeutung okkulter DWI-positiver Läsionen zu bewerten.",
     result:"Nach 5 Jahren war der MMSE-Unterschied zwischen Patienten mit und ohne DWI-positive Läsionen −2,07 Punkte (p = 0,006), nach 10 Jahren −4,22 Punkte (p &lt; 0,001). DWI-positive Läsionen waren nicht mit Schlaganfällen oder Behinderung assoziiert, aber mit schnellerer kognitiver Verschlechterung und höherer Rate der Lakunenakkumulation (IRR 1,51; p = 0,011).",
     transfer:"Französische Kohortenstudie, europäisches System der neurologischen Langzeitbetreuung."
-  },
-  {
-    journal:"Alzheimers Dement", year:"2026", pmid:"43136300",
-    author:"Liu Y et al.", pubdate:"Dez. 2026",
-    added:"04.12.2026",
-    title:"Polygene Dementia-Risiko: Günstiges Modifizierbares Profil verzögert Erkrankungsbeginn um 3 Jahre",
-    sum:"Bei 484.693 UK-Biobank-Teilnehmern wurde untersucht, ob ein günstiges Profil modifizierbarer Risikofaktoren den Effekt hoher genetischer Dementia-Disposition abschwächen kann.",
-    result:"Patienten im obersten Perzentil genetischen Risikos entwickelten Demenz median mit 83 Jahren (95% KI 82,8–83,7), solche im untersten mit 99 Jahren (95% KI 96,8–100,7). Ein günstiges Profil (niedrige Scores für Diabetes, Rauchen, Adipositas, etc.) verzögerte Erkrankungsbeginn um 3 Jahre, selbst bei hohem genetischen Risiko.",
-    transfer:"UK-Biobank-Daten, vergleichbare Kohortengröße zu deutschen Registern."
   },
   {
     journal:"Ideggyogy Sz", year:"2026", pmid:"43164179",
@@ -2443,6 +2434,33 @@ const STUDIES = [
     result:"Hochintensives/mittelintensives aerobes Training zeigte größte Verbesserung auf SS-QOL-Skala (MD 42,61; 95% CrI 36,11–49,06), Neurostimulation auf SIS-Skala (MD 9,58; 95% CrI 4,59–14,57). Hydrotherapie war führend für körperliche Gesundheit und psychische Gesundheit; Kraft- und Ausdauertraining wirksam für ADL-Funktion.",
     transfer:"Internationale Evidenzsynthese, Effektgrößen übertragbar auf deutsche Neurorehabilitation."
   },
+  {
+    journal:"Alzheimers Dement", year:"2026", pmid:"43136300",
+    author:"Liu Y et al.", pubdate:"Dez. 2026",
+    added:"04.12.2026",
+    title:"Polygene Dementia-Risiko: Günstiges Modifizierbares Profil verzögert Erkrankungsbeginn um 3 Jahre",
+    sum:"Bei 484.693 UK-Biobank-Teilnehmern wurde untersucht, ob ein günstiges Profil modifizierbarer Risikofaktoren den Effekt hoher genetischer Dementia-Disposition abschwächen kann.",
+    result:"Patienten im obersten Perzentil genetischen Risikos entwickelten Demenz median mit 83 Jahren (95% KI 82,8–83,7), solche im untersten mit 99 Jahren (95% KI 96,8–100,7). Ein günstiges Profil (niedrige Scores für Diabetes, Rauchen, Adipositas, etc.) verzögerte Erkrankungsbeginn um 3 Jahre, selbst bei hohem genetischen Risiko.",
+    transfer:"UK-Biobank-Daten, vergleichbare Kohortengröße zu deutschen Registern."
+  },
+  {
+    journal:"Eur J Nutr", year:"2026", pmid:"43142415",
+    author:"Manou M et al.", pubdate:"05.12.2026",
+    added:"05.12.2026",
+    title:"Mittelmeerdiät reduziert Demenzrisiko durch Metabolite-Signatur um 11 %",
+    sum:"Prospektive Kohortenstudie mit 92.299 UK-Biobank-Teilnehmern, die NMR-Metabolomics und Ernährungsdaten verband, um die Verbindung zwischen Mittelmeerdiät und Demenz zu untersuchen.",
+    result:"Ein Metabolit-Profil aus 26 Metaboliten, das die Mittelmeerdiät widerspiegelt, zeigte inverse Assoziation mit Gesamtdemenz (HR 0,89 pro SD, 95%-KI 0,83–0,96) und Alzheimer-Demenz (HR 0,88, 95%-KI 0,78–0,996). Die Effektschätzung für vaskuläre Demenz war weniger präzise. Die Validierung in der griechischen Epirus-Gesundheitsstudie bestätigte die Signatur.",
+    transfer:"UK Biobank und externe Validierung, vergleichbare europäische Gesundheitssysteme"
+  },
+  {
+    journal:"Epidemiol Psychiatr Sci", year:"2026", pmid:"43130147",
+    author:"Rydberg Sterner T et al.", pubdate:"03.12.2026",
+    added:"03.12.2026",
+    title:"Depression und Demenz erhöhen Sterblichkeit bei Frauen stärker als bei Männern",
+    sum:"Schwedische Bevölkerungskohortenstudie mit 3.205 Personen (65 % Frauen), die über 15 Jahre der Frage nachging, wie Depression und Demenz getrennt und kombiniert die Mortalität nach Geschlecht beeinflussen.",
+    result:"Baseline-Depression war mit erhöhtem Demenzrisiko nur bei Männern assoziiert (HR 2,99, 95%-KI 1,58–5,67), nicht bei Frauen (HR 1,45). Beide Geschlechter zeigten erhöhte Sterblichkeit durch Depression (Männer HR 1,59, Frauen HR 1,55) und Demenz (Männer HR 1,36, Frauen HR 1,32). Frauen mit beiden Erkrankungen hatten höchste Mortalität (HR 1,61, 95%-KI 1,18–2,21).",
+    transfer:"Schwedische Registerdaten, europäischer Kontext mit vergleichbarem Versicherungssystem"
+  },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
@@ -2456,7 +2474,7 @@ const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-1
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "10.12.2026";
+const ZUL_STAND = "11.12.2026";
 const ZUL_EIGENE = 0;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 0;
