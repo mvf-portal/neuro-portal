@@ -2404,62 +2404,62 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "14. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "15. Dez. 2026, 02:32 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"BMJ Open", year:"2026", pmid:"43172755",
-    author:"Langlo SR et al.", pubdate:"11.12.2026",
+    journal:"BMJ Open", year:"2026", pmid:"43172750",
+    author:"Li S et al.", pubdate:"10.12.2026",
     added:"11.12.2026",
-    title:"Langzeitbetreuung nach Schlaganfall: Koordinierte Versorgung ändert weder Kosten noch Pflegerlast",
-    sum:"Die norwegische RCT LAST-long untersuchte, ob ein 18-monatiges Koordinationsprogramm mit Schlaganfall-Koordinatoren Gesundheitskosten, deren Verteilung zwischen Primär- und Sekundärversorgung sowie Belastung von Angehörigen reduziert.",
-    result:"Mittlere Gesamtkosten über 18 Monate: 28.663 EUR (Intervention) vs. 25.191 EUR (Kontrolle), p=0,47 (nicht signifikant). Mittlere wöchentliche Betreuungszeit: 5,7 h (95% CI 4,5–6,8) vs. 4,1 h (95% CI 2,9–5,4), p=0,082. Stress-Scores (RSS) ohne signifikante Differenz (Differenz 0,75, p=0,52). Strukturierte Koordination senkte weder Kosten noch Angehörigenlast.",
-    transfer:"Norwegen, vergleichbares Versicherungssystem mit dezentralen Strukturen wie Deutschland"
+    title:"Harnwegsinfekt und Schlaganfallrisiko: Kultur-negative Infekte sind nicht riskanter",
+    sum:"Retrospektive Kohortenstudie aus Wales (89.130 bestätigte Harnwegsinfekte, 69.480 Kulturnegative) zum Risiko von Myokardinfarkt oder Schlaganfall innerhalb 90 Tagen nach Diagnose.",
+    result:"Bestätigte Harnwegsinfekte waren nicht mit erhöhtem Risiko für Schlaganfall (adjustierte HR 1,06; 95%-KI 0,87–1,29) oder Herzinfarkt (aHR 1,15; 95%-KI 0,91–1,45) assoziiert. Absolute Risiken waren in beiden Gruppen niedrig. Das klinische Syndrom, nicht das Kulturergebnis, scheint für das kardiovaskuläre Risiko relevant.",
+    transfer:"Großbritannien, elektronische Gesundheitsdaten mit Verknüpfung zu Labordaten, Methodik übertragbar auf deutsche Routineregister."
   },
   {
-    journal:"PLoS One", year:"2026", pmid:"43171425",
-    author:"Myeong HS et al.", pubdate:"11.12.2026",
+    journal:"PeerJ", year:"2026", pmid:"43169945",
+    author:"Ashcroft SK et al.", pubdate:"07.12.2026",
     added:"11.12.2026",
-    title:"Hirnkavernome: Hemosiderin-Rand-Bestrahlung bessert Anfallskontrolle nachhaltig",
-    sum:"Retrospektive Auswertung von 33 Patienten mit symptomatischen supratentoriellen Kavernomen, die Gamma-Knife-Radiochirurgie erhielten; untersucht wurde, ob Bestrahlung des Hemosiderin-Randes neben dem Nidus die Anfallskontrolle verbessert.",
-    result:"Nachbeobachtung Median 9,9 Jahre (1,8–23,1). Dauerhafte Engel-Klasse-I: 21,2% über gesamten Zeitraum; aktuelle Raten 60,6% (1 Jahr), 28,0% (3–5 Jahre), 14,0% (10 Jahre). Unabhängig prädiktiv: D98% (Hemosiderin+Nidus) ≥12 Gy (HR 0,911, 95% CI 0,832–0,997, p=0,043). 10-Jahres-Anfallsfreiheit: 38,6% (≥12 Gy) vs. 0% (&lt;12 Gy), log-rank p=0,004. Ausreichende Hemosiderin-Bestrahlung korreliert mit sustaining seizure freedom.",
-    transfer:"Seoul; mikrochirurgische Erkenntnisse bestätigt durch Strahlentherapie, Prinzip auf Deutschland übertragbar"
+    title:"Hochintensives Ausdauer- oder Krafttraining bessert Kognition nach Schlaganfall und Demenz",
+    sum:"Systematische Übersicht und Metaanalyse von 40 Studien (3.240 Teilnehmer, davon 24 aerob, 10 Krafttraining, 6 kombiniert; 15 mit Schlaganfallpatienten) zum Effekt hochintensiven Trainings auf kognitive Funktion.",
+    result:"Elf Studien zu globaler Kognition in Metaanalyse: positiver Effekt (Hedges g = 0,53; 95%-KI 0,27–0,80; p &lt; 0,001). Hochintensives Ausdauertraining &gt;86–95% HFmax zeigte konsistenteste Verbesserungen; Krafttraining vergleichbar. Subgruppenanalyse: größere Effekte bei leichter kognitiver Beeinträchtigung (g = 0,97) als Demenz (g = 0,22). Trainingstyp und Dauer waren keine Moderatoren (p &gt; 0,05).",
+    transfer:"Internationale Studienpool, Methodik standardisiert, Trainingseffekte auf Kognition auch für deutschsprachige Rehabilitation verwertbar."
   },
   {
-    journal:"Sci Adv", year:"2026", pmid:"43171483",
-    author:"Dai Y et al.", pubdate:"11.12.2026",
-    added:"11.12.2026",
-    title:"Digitale Avatare aus Sensor-Daten prognostizieren Gang nach Schlaganfall zuverlässig",
-    sum:"Hybrid-Studie mit 11 Schlaganfall-Patienten und 21-teiliger RCT-Pilotstudie: ein KI-Framework nutzt tragbare Sensoren (IMU), um aus einer einfachen 20-m-Gehstrecke personalisierte digitale Avatare zu erstellen und komplexe Bewegungen (Steigungen, Treppen) mit Physiologie-Validierung vorherzusagen; Auswirkung auf Rehabilitation wurde gemessen.",
-    result:"Vorhergesagte Haltungen erreichten ~95% praktische Genauigkeit bei Steigungsaufstieg und 80% bei Treppenklettern. In der RCT (n=21, 28 Tage): Gruppe mit avatargestützter Aufgabenauswahl und Schwierigkeitsanpassung zeigte größere Gewinne in Fugl-Meyer-Lower-Extremity-Scores (6,0 vs. 3,7 Punkte, p&lt;0,05). Tragbare Sensoren + generative Modelle ermöglichen dynamisch personalisierte Rehabilitationsplanung.",
-    transfer:"China/UK-Koautoren; Technologie-Demo mit klinischem Piloten; Validierung in größeren dt. Kohorten ausstehend"
+    journal:"JMIR Res Protoc", year:"2026", pmid:"43138624",
+    author:"Sáez Larrosa ÁJ et al.", pubdate:"04.12.2026",
+    added:"04.12.2026",
+    title:"CAREPATH: digitale Plattform zur integrierten Versorgung multimorbider älterer Patienten mit leichter kognitiver Störung oder Demenz",
+    sum:"Prospektives randomisiertes Protokoll einer multizentrischen Studie in 4 europäischen Ländern (Spanien, Rumänien, UK, Deutschland) mit 208 Patienten zur Validierung eines digitalen eHealth-Systems für integrierte Demenz-Versorgung mit Vergleich zu Standardversorgung.",
+    result:"Datenerfassung September 2024–Juni 2026 abgeschlossen, Datenanalyse ausstehend. Primärer Endpunkt: gesundheitsbezogene Lebensqualität. Sekundäre Endpunkte: ungeplante/geplante Arzttermine, Polypharmazie, Kosteneffizienz. Intervention: Plattform mit Telemonitoring, Patientenschulung, adaptierter Behandlungsplan für multidisziplinäres Team.",
+    transfer:"Mehrländerstudie Mitteleuropa, deutsche Zentren beteiligt, Versorgungsmodell deutsch anpassbar."
   },
   {
-    journal:"Eur J Neurol", year:"2026", pmid:"43170428",
-    author:"Zaitseva K et al.", pubdate:"Dez. 2026",
+    journal:"Dev Neurosci", year:"2026", pmid:"43171165",
+    author:"Binaafar S et al.", pubdate:"02.12.2026",
     added:"11.12.2026",
-    title:"Cenobamat verbessert Anfallskontrolle bei Thalamus-Tiefenhirnstimulation deutlich",
-    sum:"Finnische Kohorten-Studie an 44 Patienten mit therapieresistentem Anfallsleiden, die Anteriore-Thalamus-DBS erhielten; Effekt der adjuvanten Gabe von Cenobamat (CNB) auf Anfallsfreiheit wurde untersucht.",
-    result:"Vor CNB: 61% Responder (≥50% Anfallsreduktion), 7% anfallsfrei. Nach CNB: 27% anfallsfrei (p=0,004), 75% Responder (p=0,031). In der CNB-Subgruppe (n=27): Responder-Rate 63%→85% (p=0,070), Anfallsfreiheit 0%→33% (p&lt;0,001). Unter initialen Respondern: 47% (8/17) wurden anfallsfrei. Adjuvantes Cenobamat assoziiert mit vierfach erhöhter Anfallsfreiheitsrate.",
-    transfer:"Tampere/Finnland, europäisches Versicherungssystem; kombinierte Strategien bei DRE übertragbar"
+    title:"KCTD7-Gen: drei neue Mutationen bei arzneimittelresistenter Epilepsie im Kindesalter",
+    sum:"Exomsequenzierung bei 134 iranischen Kindern mit arzneimittelresistenter Epilepsie; Identifikation und Charakterisierung von Mutationen im KCTD7-Gen.",
+    result:"Drei neuartige homozygote Varianten identifiziert: c.14C&gt;T, c.840delC, c.746T&gt;G. Von 72 bislang berichteten KCTD7-Patienten aus 55 Familien: 88,9% Anfallsbeginn vor Alter 2 Jahren, aber hohe klinische Heterogenität. 45 Patienten mit Behandlungsdaten: Valproat, Levetiracetam, Clonazepam häufig verordnet, aber Anfallskontrolle inkonsistent. Zwei heterozygote Väter mit Subfertilität beobachtet – unerwarteter Befund.",
+    transfer:"Iran, Fallserie aus spezialisiertem Zentrum, genetische Mechanismen grundlagennah, diagnostischer Mehrwert für arzneimittelresistente Epilepsien."
   },
   {
-    journal:"Eur J Neurol", year:"2026", pmid:"43170479",
-    author:"Ramirez AD et al.", pubdate:"Dez. 2026",
+    journal:"J Headache Pain", year:"2026", pmid:"43173355",
+    author:"Bailly L et al.", pubdate:"07.10.2026",
     added:"11.12.2026",
-    title:"Multiple Sklerose: Früherkennung und Prävention durch neue diagnostische Kriterien möglich",
-    sum:"Narrative Übersichtsarbeit zu Pathologie, Prodromal-Zeichen, klinischer Präsentation und Behandlung der MS mit Fokus auf Epidemiologie, diagnostische Kriterien (auch präsymptomatisch) und verlaufsmodifizierende Therapien.",
-    result:"Genetische Prädisposition, niedriger Vitamin D, Rauchen, Lösungsmittel, Luftverschmutzung und Adipositas im Kindesalter tragen zur MS-Entwicklung bei; EBV ist notwendig, aber nicht hinreichend. Neue Diagnosekriterien erlauben Früherkennung ohne erforderliche Dissemination in der Zeit. Multikomponenten-Therapien zeigen verbesserte Outcomes. Primäres Ziel: keine Entzündungsaktivität und Prävention von Organschäden.",
-    transfer:"UK/Blizard Institut; europäische Perspektive auf MS-Management, Prävention und Früherkennung"
+    title:"Clusterkopfschmerz: saisonales Muster und Therapiefortsetzung in Frankreich",
+    sum:"Registeranalyse aller Patienten mit Clusterkopfschmerz in der französischen Krankenversicherung von 2021 bis 2025 (69.113 Behandelte, 39.788 mit Sumatriptan).",
+    result:"Sumatriptinabgabe erreichte Spitzenwerte im Hochsommer (11,12 Packungen im August), Behandlungsaktivität blieb von Juli bis Oktober erhöht. Fünf-Jahres-Persistenz betrug 17,9% für Sumatriptan allein, 43,1% für Sumatriptan + Sauerstoff + Verapamil. Behandlungsfreie Quartale nahmen von 60,1% auf 12,6% ab. Die Studie bestätigt ausgeprägte zirkannuale Muster und Unterschiede nach Behandlungskombination.",
+    transfer:"Frankreich, Routinedaten der Sozialversicherung mit vollständiger Fallerfassung, vergleichbar deutscher Versorgungsstruktur."
   },
   {
-    journal:"Res Pract Thromb Haemost", year:"2026", pmid:"43168931",
-    author:"Wang R et al.", pubdate:"16.11.2026",
-    added:"11.12.2026",
-    title:"Nierenfunktion und DOAC-Spiegel: Gemessene Kreatinin-Clearance überwacht richtig",
-    sum:"Deutsche Studie an 224 Patienten mit akutem Hirninfarkt und Vorhofflimmern, die DOAC erhielten; es wurde untersucht, wie geschätzte vs. gemessene Kreatinin-Clearance (mCrCl aus 24-h-Urinsammlung) mit Medikamenten-Spiegeln korreliert.",
-    result:"mCrCl war in 67% höher als geschätzte Clearance (Differenz 10,9±2,0 mL/min). Beide Parameter korrelierten negativ mit DOAC-Spiegeln (eCrCl: ρ=–0,311, p&lt;0,001; mCrCl: ρ=–0,258, p&lt;0,001). Höhere mCrCl war unabhängig mit extrem niedrigen DOAC-Spiegeln verbunden (aOR 1,111 pro 10 mL/min, 95% CI 1,010–1,231). mCrCl ermöglicht bessere Identifikation von Patienten mit subtherapeutischen Spiegeln.",
-    transfer:"Erlangen, deutsche Universitätsklinik; Unterschätzer-Problem mit Cockcroft-Gault gilt auch deutschlandweit"
+    journal:"Zh Nevrol Psikhiatr Im S S Korsakova", year:"2026", pmid:"43147185",
+    author:"Tomenko TR et al.", pubdate:"2026",
+    added:"07.12.2026",
+    title:"EpiTrack Junior: russische Normwerte für kognitives Screening bei Kindern mit Epilepsie",
+    sum:"Standardisierungsstudie mit 248 russischen Kindern (7–18 Jahre) zur Normierung der kognitiven Screening-Methode EpiTrack Junior für Anfallsleiden.",
+    result:"Vier Altersgruppen identifiziert (7; 8; 9–12; 13–17 Jahre). Neue Schwellenwerte für Gesamtscore etabliert: ≥36 = gut, 30–35 = mittel, 27–29 = mäßige Beeinträchtigung, ≤26 = erhebliche Beeinträchtigung. Altersgerechte Korrektionen erforderlich. Russische Version empfohlen für Routine-Screening kognitiver Defizite, Therapieüberwachung und Zuweisung zur Rehabilitation.",
+    transfer:"Russland, Standardisierungsstudie für klinische Praxis, Methode sprachunabhängig einsetzbar."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2470,7 +2470,7 @@ const RADAR_STAND = "14.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#neuro";
 const RADAR_EIGENES = 18;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], [], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11", "2027-01-07"], ["2027-03-10"], [], [], [], ["2026-12-14", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-02-10", "2027-03-05"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [], [], [], [], [], [], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-11", "2027-01-25", "2027-01-29", "2027-01-07"], ["2027-03-10", "2027-02-03", "2027-02-03"], [], [], [], ["2026-12-14", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
@@ -2484,7 +2484,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "14.12.2026";
+const NEWS_STAND = "15.12.2026";
 const NEWS = [
   {titel:"Demenzregister digiDEM Bayern bis 2029 durch Freistaat gesichert", datum:"2026-12-11", url:"https://www.monitor-versorgungsforschung.de/news/demenzregister-digidem-bayern-bis-2029-durch-freistaat-gesichert/"},
   {titel:"Parkinson-Pflege zuhause: 82 Prozent der Angehörigen überfordert", datum:"2026-12-10", url:"https://www.monitor-versorgungsforschung.de/news/parkinson-pflege-zuhause-82-prozent-der-angehoerigen-ueberfordert/"},
