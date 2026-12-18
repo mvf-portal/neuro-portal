@@ -1,5 +1,44 @@
 [
  {
+  "pmid": "43182853",
+  "journal": "Cephalalgia",
+  "year": "2026",
+  "author": "Cady R et al.",
+  "pubdate": "14.12.2026",
+  "added": "14.12.2026",
+  "transfer": "Internationale Studie, USA-Setting; Ergebnis (harte Endpunkte: Anfallsdauer, Patientenerlebnis) ist systemunabhängig.",
+  "title": "Eptinezumab reduziert schwere prolongierte Migräneanfälle bei therapierefraktärer Migräne",
+  "sum": "Post-hoc-Analyse der randomisierten DELIVER-Studie zu Eptinezumab (monoklonaler CGRP-Rezeptor-Antikörper) bei Patienten mit ≥2 fehlgeschlagenen Prophylaxe-Versuchen.",
+  "result": "Anteil mit ≥1 Migräneanfall >72 h mit schwerem Schmerz (Status-migrainosus-Proxy) fiel mit Eptinezumab von 9,5 % auf 4,8 % (Wo 1–4) und 5,2 % (Wo 21–24), unter Placebo konstant ~7–9 %. Patientenangabe \"viel/sehr viel besser\": 59,6 % (Eptinezumab) vs. 14,3 % (Placebo); Kopfschmerz-Impact-Test ≥5 Punkte Verbesserung: –9,0 vs. –2,8.",
+  "aufgenommen": "2026-12-18"
+ },
+ {
+  "pmid": "43182723",
+  "journal": "Med Lav",
+  "year": "2026",
+  "author": "Fiabane E et al.",
+  "pubdate": "14.12.2026",
+  "added": "14.12.2026",
+  "transfer": "Italien; qualitative Erkenntnisse für Versorgungsplanung und Rehabilitation übertragbar, aber Zahlen regional spezifisch.",
+  "title": "Multiple Sklerose: Frühe Berentung durch Behinderung, Kognitio, Fatigue und Persönlichkeit",
+  "sum": "Explorative Querschnittsstudie an 73 MS-Patienten (Mittelwert 52,4 J., 68,5 % Frauen) an italienischen Rehabzentren; Vergleich berufstätiger (n=43) vs. früh berenteter (n=30) Personen anhand klinischer, kognitiver, psychologischer und persönlichkeitsbezogener Faktoren.",
+  "result": "Früh berentete Personen älter, niedrigere Ausbildung, höherer EDSS (schwerer behindert), mehr progressive MS-Phänotypen. Höhere kognitive Beeinträchtigung, höhere Fatigue (FSS), niedrigere körperliche und mentale Lebensqualität, höhere Neurotizismus-Werte. Berufstätige berichten niedrig-moderate MS-Auswirkungen auf Produktivität, insgesamt hohe Jobzufriedenheit, einige mit Arbeitsplatzanpassungen. Multifaktorielles Interplay demografischer, klinischer, kognitiver, psychologischer und persönlichkeitsbezogener Faktoren bestimmt Erwerbsfähigkeit.",
+  "aufgenommen": "2026-12-18"
+ },
+ {
+  "pmid": "43182030",
+  "journal": "Cephalalgia",
+  "year": "2026",
+  "author": "Aamodt AH et al.",
+  "pubdate": "13.12.2026",
+  "added": "14.12.2026",
+  "transfer": "Europäische Autoren, vergleichbare Versorgungssysteme; Plädoyer für methodische Strenge vor Einführung invasiver Verfahren.",
+  "title": "Mittlere Hirnhautarterie als Migräne-Ziel: Plädoyer für kontrollierte Studien",
+  "sum": "Kritische Analyse der biologischen Rationale und bisherigen klinischen Evidenz für MMA-Interventionen bei therapierefraktärer Migräne sowie Roadmap für rigorose klinische Entwicklung.",
+  "result": "Kleine observative Studien und Fallserien deuten auf Besserung hin, aber es fehlt robuste, sham-kontrollierte Evidenz. Autoren fordern vor breiter klinischer Adoption: sham-kontrollierte Studien, Mechanismus- und Biomarker-Studien, Responder-Identifikation, Langzeitsicherheit und gesundheitsökonomische Bewertung.",
+  "aufgenommen": "2026-12-18"
+ },
+ {
   "pmid": "43177906",
   "journal": "Int J Public Health",
   "year": "2026",
