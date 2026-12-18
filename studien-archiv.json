@@ -10,7 +10,13 @@
   "title": "Eptinezumab reduziert schwere prolongierte Migräneanfälle bei therapierefraktärer Migräne",
   "sum": "Post-hoc-Analyse der randomisierten DELIVER-Studie zu Eptinezumab (monoklonaler CGRP-Rezeptor-Antikörper) bei Patienten mit ≥2 fehlgeschlagenen Prophylaxe-Versuchen.",
   "result": "Anteil mit ≥1 Migräneanfall >72 h mit schwerem Schmerz (Status-migrainosus-Proxy) fiel mit Eptinezumab von 9,5 % auf 4,8 % (Wo 1–4) und 5,2 % (Wo 21–24), unter Placebo konstant ~7–9 %. Patientenangabe \"viel/sehr viel besser\": 59,6 % (Eptinezumab) vs. 14,3 % (Placebo); Kopfschmerz-Impact-Test ≥5 Punkte Verbesserung: –9,0 vs. –2,8.",
-  "aufgenommen": "2026-12-18"
+  "aufgenommen": "2026-12-18",
+  "doi": "10.1177/03331024261508446",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": []
  },
  {
   "pmid": "43182723",
@@ -23,7 +29,14 @@
   "title": "Multiple Sklerose: Frühe Berentung durch Behinderung, Kognitio, Fatigue und Persönlichkeit",
   "sum": "Explorative Querschnittsstudie an 73 MS-Patienten (Mittelwert 52,4 J., 68,5 % Frauen) an italienischen Rehabzentren; Vergleich berufstätiger (n=43) vs. früh berenteter (n=30) Personen anhand klinischer, kognitiver, psychologischer und persönlichkeitsbezogener Faktoren.",
   "result": "Früh berentete Personen älter, niedrigere Ausbildung, höherer EDSS (schwerer behindert), mehr progressive MS-Phänotypen. Höhere kognitive Beeinträchtigung, höhere Fatigue (FSS), niedrigere körperliche und mentale Lebensqualität, höhere Neurotizismus-Werte. Berufstätige berichten niedrig-moderate MS-Auswirkungen auf Produktivität, insgesamt hohe Jobzufriedenheit, einige mit Arbeitsplatzanpassungen. Multifaktorielles Interplay demografischer, klinischer, kognitiver, psychologischer und persönlichkeitsbezogener Faktoren bestimmt Erwerbsfähigkeit.",
-  "aufgenommen": "2026-12-18"
+  "aufgenommen": "2026-12-18",
+  "doi": "10.23749/mdl.2026.19080",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study",
+   "Comparative Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43182030",
@@ -36,7 +49,13 @@
   "title": "Mittlere Hirnhautarterie als Migräne-Ziel: Plädoyer für kontrollierte Studien",
   "sum": "Kritische Analyse der biologischen Rationale und bisherigen klinischen Evidenz für MMA-Interventionen bei therapierefraktärer Migräne sowie Roadmap für rigorose klinische Entwicklung.",
   "result": "Kleine observative Studien und Fallserien deuten auf Besserung hin, aber es fehlt robuste, sham-kontrollierte Evidenz. Autoren fordern vor breiter klinischer Adoption: sham-kontrollierte Studien, Mechanismus- und Biomarker-Studien, Responder-Identifikation, Langzeitsicherheit und gesundheitsökonomische Bewertung.",
-  "aufgenommen": "2026-12-18"
+  "aufgenommen": "2026-12-18",
+  "doi": "10.1177/03331024261509614",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": []
  },
  {
   "pmid": "43178970",
@@ -49,7 +68,14 @@
   "title": "Insulinresistenz erhöht Schlaganfallrisiko auch bei Normoglykämie",
   "sum": "Longitudinale Kohortenstudie mit 5.303 Teilnehmern aus China über 105 Monate zur Assoziation zwischen kumulativer Insulinresistenz (METS-IR) und Schlaganfallrisiko stratifiziert nach Glukosestoffwechselstatus.",
   "result": "Bei 468 Schlaganfällen (8,8 %) über 105 Monate zeigte höhere kumulative METS-IR erhöhtes Schlaganfallrisiko in der Gesamtkohorte sowie bei Normoglykämie und Prädiabetes, nicht aber bei Diabetes. Kumulative C-reaktives Protein erklärte 6,67 % der Assoziation (95 % KI 1,58–18,00 %, p = 0,006).",
-  "aufgenommen": "2026-12-18"
+  "aufgenommen": "2026-12-18",
+  "doi": "10.5334/gh.1610",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study",
+   "Observational Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43178851",
@@ -62,7 +88,14 @@
   "title": "rTMS nach Schlaganfall: hochfrequent gleich wirksam wie niederfrequent",
   "sum": "Metaanalyse von 23 randomisierten Studien zum Vergleich hochfrequenter versus niederfrequenter repetitiver Magnetstimulation (rTMS) für die motorische Funktion der oberen Extremität nach Schlaganfall, mit Subgruppenanalyse nach Krankheitsstadium.",
   "result": "Direkter Vergleich hochfrequente vs. niederfrequente rTMS zeigte keinen signifikanten Unterschied in der Gesamtwirksamkeit (MD = 0,89, 95 % KI: –0,42 bis 2,20, p = 0,18). In der akuten Phase war hochfrequente rTMS statistisch signifikant, aber klinisch bescheiden überlegen (MD = 2,76, 95 % KI 0,74–4,77, p = 0,007); der Test auf Subgruppenunterschiede war jedoch nicht statistisch signifikant (p = 0,05). Subakute und chronische Stadien zeigten keine signifikanten Unterschiede.",
-  "aufgenommen": "2026-12-18"
+  "aufgenommen": "2026-12-18",
+  "doi": "10.3389/fneur.2026.1889607",
+  "pubtype": [
+   "Journal Article",
+   "Meta-Analysis",
+   "Review"
+  ],
+  "errata": []
  },
  {
   "pmid": "43117009",
@@ -75,7 +108,12 @@
   "title": "Kopfschmerz bei Jugendlichen: Migräne steigt in China, stabil in USA und Deutschland",
   "sum": "Die Studie analysierte Trends der Migräne- und Spannungskopfschmerz-Inzidenz, -Prävalenz und Behinderungslast bei Jugendlichen (10–19 Jahre) in China, USA und Deutschland von 1990 bis 2021 anhand der Global Burden of Disease Study 2021.",
   "result": "China hatte die höchsten absoluten Fallzahlen, aber die niedrigsten altersstandardisierten Raten (Migräne: 0,27 % durchschnittliche jährliche Prozentänderung; Spannungskopfschmerz: 0,31 %). Mädchen trugen eine substanziell höhere Last als Jungen in allen drei Ländern. USA und Deutschland zeigten höhere altersstandardisierte Raten mit stabilen oder rückläufigen Trends. Die Belastung durch Migräne konzentrierte sich zunehmend auf hochentwickelte Länder mit sich verschärfenden Ungleichheiten.",
-  "aufgenommen": "2026-12-18"
+  "aufgenommen": "2026-12-18",
+  "doi": "10.47102/annals-acadmedsg.2026253",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43177906",
@@ -88,7 +126,12 @@
   "title": "Anreize für Gesundheitsaktivisten senken Prehospital-Verzögerungen beim Schlaganfall",
   "sum": "Quasi-experimentelle Pilot-Studie in Indien zur Wirkung von Anreizen für Accredited Social Health Activists auf die Zeit bis zur Klinikaufnahme bei Schlaganfällen.",
   "result": "60% der Patienten in der Interventionsgruppe erreichten das Krankenhaus innerhalb von 3 Stunden versus 30,6% in der Kontrolle (p=0,01); adjustierte Odds Ratio 4,59 (95% KI 1,57–13,43) für Ankunft innerhalb 3 Stunden. Die Intervention verkürzte die Prehospital-Verzögerung signifikant.",
-  "aufgenommen": "2026-12-17"
+  "aufgenommen": "2026-12-17",
+  "doi": "10.3389/ijph.2026.1609669",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43177892",
@@ -101,7 +144,13 @@
   "title": "Fremanezumab wirkt über Graue- und Weiße-Substanz-Remodeling bei Migräne",
   "sum": "Prospektive offene Studie mit 77 Migräne-Patienten (54 chronische, 23 hochfrequent episodische), denen 12 Wochen Fremanezumab gegeben wurde; MRI vor und nach zur Erfassung struktureller Hirnveränderungen.",
   "result": "Responder (≥50% Reduktion Migräne-Tage) zeigten Reduktionen in Kortexdicke und -volumen in Paracentral-Lobulus und Hinterhauptslappen, bei Nicht-Respondern teils Dickenzunahmen. Unterschiedliche Weiße-Substanz-Muster zwischen chronischer und episodischer Migräne bei Respondern. Strukturelle Hirnveränderungen sind mit therapeutischem Ansprechen assoziiert.",
-  "aufgenommen": "2026-12-17"
+  "aufgenommen": "2026-12-17",
+  "doi": "10.1111/ene.70842",
+  "pubtype": [
+   "Clinical Trial, Phase IV",
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43174904",
@@ -114,7 +163,14 @@
   "title": "Omega-3-Fettsäuren reduzieren Migräne-Tage um 4–5 pro Monat – Metaanalyse mit niedriger Evidenzsicherheit",
   "sum": "Metaanalyse von 11 randomisierten Kontrollstudien (12 Berichte) zur Wirkung von Omega-3-Supplementation auf Migräne-Outcomes bei Teilnehmern ab 3 Jahren.",
   "result": "EPA-Supplementation reduzierte monatliche Migräne-Tage um 4,38 Tage (95% KI –5,93 bis –2,83, n=126, p<0,001, sehr niedrige Sicherheit). MIDAS-Scores verbesserten sich um 13,68 Punkte (95% KI –20,02 bis –7,34, n=252, p<0,001). HIT-6-Scores zeigten Vorteil für Omega-3 (–4,55 Punkte, p=0,04, aber hohe Heterogenität I²=90%). Attack-Frequenz, Schwere und Dauer zeigten keine signifikanten Unterschiede. GRADE-Sicherheit niedrig bis sehr niedrig.",
-  "aufgenommen": "2026-12-17"
+  "aufgenommen": "2026-12-17",
+  "doi": "10.3390/nu18233938",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "errata": []
  },
  {
   "pmid": "43173446",
@@ -127,7 +183,12 @@
   "title": "Zeit-to-Peak der Hirnhämodynamik als Marker für Motorik-Erholung nach Schlaganfall",
   "sum": "Vergleichende fNIRS-Studie mit 36 Schlaganfall-Patienten und 20 gesunden Kontrollen zur Erfassung kortikaler Reorganisation durch Messung von Oxyhämoglobin-Konzentrationen in Ruhe und unter Motorik-Aufgabe.",
   "result": "Schlaganfall-Patienten zeigten niedrigere Ruhe-HbO-Konzentrationen (p=0,024), erreichtem aber während Aufgabe vergleichbare Werte. Time-to-Peak war bei Patienten in Ruhe kürzer (p<0,05), unter Aufgabe signifikant verlängert (p<0,01). Signifikante Group×Task-Interaktionen für alle drei Metriken, TTP zeigte stärkste Effekte. Time-to-Peak könnte Neurovaskular-Kopplungseffizienz anzeigen.",
-  "aufgenommen": "2026-12-17"
+  "aufgenommen": "2026-12-17",
+  "doi": "10.1186/s12883-026-05466-4",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43169360",
@@ -140,7 +201,13 @@
   "title": "Ambulante EEG-Überwachung bei Epilepsie-Chirurgie könnte stationäre Phase-II-Tests ersetzen",
   "sum": "Narrativer Review von tragbaren und implantierbaren EEG-Systemen zur ambulanten Überwachung bei arzneimittelresistenter Epilepsie zur Lokalisation des epileptogenen Fokus vor geplanter Operation.",
   "result": "Aktuelle Geräte zeigen technische Limitationen in Elektrodenanzahl und Hirnabdeckung, anekdotische Evidenz unterstützt Einsatz in select cases stationär. Klinischer Bedarf und gesundheitsökonomische Vorteile für ambulante Überwachung sind erkannt; dedizierte Validierungsstudien zu Ultra-Langzeit-Aufzeichnungen sind erforderlich. Potenzial zur Reduktion von Patienten-Belastung und Systemkosten, aber Technologie-Reife noch nicht ausreichend für breite Implementierung.",
-  "aufgenommen": "2026-12-17"
+  "aufgenommen": "2026-12-17",
+  "doi": "10.3389/fneur.2026.1924336",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": []
  },
  {
   "pmid": "43168603",
@@ -153,7 +220,13 @@
   "title": "Thrombektomie bei Schlaganfall mit großem Infarkt-Kern bis 24 h – funktionelles Outcome am Entlassung",
   "sum": "Retrospektive Beobachtungsstudie bei 67 Patienten mit großflächiger Hirninfarzierung in Vietnam, davon 41 mit endovaskulärer Thrombektomie (EVT) und 26 mit medizinischer Behandlung.",
   "result": "Günstige Ergebnisse (mRS 0–3) bei 34,2% der EVT-Patienten versus 11,5% unter medizinischer Therapie (unadjustiert p=0,016). Mediane mRS bei Entlassung 4 vs. 5. Erfolgreiche Reperfusion (mTICI 2b–3) in 92,7% der EVT-Fälle, Komplikationsrate 7,2%.",
-  "aufgenommen": "2026-12-17"
+  "aufgenommen": "2026-12-17",
+  "doi": "10.3389/fneur.2026.1823114",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43172315",
@@ -166,7 +239,12 @@
   "title": "Ernährungs- und Entzündungsindex vorhersagen Langzeitsterblichkeit nach Schlaganfall",
   "sum": "Kohortenstudie mit 1706 Schlaganfallüberlebenden aus NHANES 1999–2018 über durchschnittlich mehrere Jahre: Kombination aus prognostischem Ernährungsindex (PNI) und systemischem Immunentzündungsindex (SII) zur Vorhersage von Mortalität.",
   "result": "Patienten in der Gruppe Low-PNI + High-SII zeigten höchstes Risiko für Gesamtmortalität (Hazard Ratio 1,59, 95%-KI 1,32–1,92; p<0,001) und Herz-/Hirnschlag-Mortalität (HR 1,63, 95%-KI 1,20–2,21; p=0,002). PNI-SII-Phänotyp verbesserte Modell-Diskrimination (C-Index von 0,709 auf 0,718), 5- und 10-Jahres-AUC von 0,726 auf 0,740 bzw. 0,777 auf 0,782.",
-  "aufgenommen": "2026-12-16"
+  "aufgenommen": "2026-12-16",
+  "doi": "10.1097/MD.0000000000052010",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43170269",
@@ -179,7 +257,13 @@
   "title": "Frühe Kardioversion bei Vorhofflimmern nach akutem Hirnschlag: Machbarkeit ohne erhöhtes Rezidivrisiko",
   "sum": "Retrospektive Kohorte von 139 Schlaganfallpatienten mit neuem Vorhofflimmern (<48h): 95 Patienten erhielten pharmakologische Kardioversion (überwiegend Amiodaron), 44 Ratecontrol. Primärer Endpunkt: Sinusrhythmuswiederherstellung; sekundär: Schlaganfall-Rezidive.",
   "result": "Sinusrhythmus wurde in 85,3% der Kardioversions- versus 63,6% der Ratecontrol-Gruppe wiederhergestellt (p=0,008). Ischämische Schlaganfallrezidive traten in 3,8% (3/79) nach Kardioversion und 7,5% (3/40) nach Ratecontrol auf (Risikodifferenz −3,7%, 95%-KI −16,3 bis +4,7). Keine überzeugende Erhöhung von Rezidivereignissen, aber nur 6 Ereignisse insgesamt.",
-  "aufgenommen": "2026-12-16"
+  "aufgenommen": "2026-12-16",
+  "doi": "10.1111/ene.70841",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43169418",
@@ -192,7 +276,14 @@
   "title": "Traditionelle chinesische Medizin reduziert Oxidationsstress nach Hirninfarkt",
   "sum": "Metaanalyse von 10 randomisierten kontrollierten Studien (1076 Patienten): Buyang Huanwu Decoction (BHD) kombiniert mit Standardtherapie versus Kontrolle auf Oxidationsstress-Marker und klinische Outcomes nach ischämischem Schlaganfall.",
   "result": "BHD senkte Malondialdehyd (MDA) um 1,76 μmol/L (95%-KI −2,17 bis −1,35, p<0,00001), erhöhte Superoxiddismutase (SOD; SMD 1,30, 95%-KI 0,90–1,70, p<0,00001) und Glutathion-Peroxidase (GSH-Px; SMD 1,73, 95%-KI 1,28–2,18, p<0,00001). NIHSS-Scores reduzierten sich um 2,84 Punkte (95%-KI −4,18 bis −1,51), effektive Ansprechrate OR 4,20 (95%-KI 2,62–6,72).",
-  "aufgenommen": "2026-12-16"
+  "aufgenommen": "2026-12-16",
+  "doi": "10.3389/fneur.2026.1963578",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "errata": []
  },
  {
   "pmid": "43169224",
@@ -205,7 +296,14 @@
   "title": "Patientenaktivierung nach Schlaganfall in China: Faktoren für Eigenverantwortung",
   "sum": "Systematische Übersicht und Metaanalyse von 16 chinesischen Querschnittsstudien mit insgesamt 5198 Schlaganfallüberlebenden: Pooled Patient-Activation-Measure (PAM)-Scores und assoziierte Faktoren.",
   "result": "Mittlerer PAM-13-Score 52,14 (95%-KI 48,19–56,09). Bildungsniveau (SMD 0,516, 95%-KI 0,402–0,629), Familienstand (0,261), Wohnregion (0,296), Monatseinkommen (0,424), Komplikationen (0,313) und funktionale Unabhängigkeit (0,584) zeigten statistisch signifikante Assoziationen mit Patientenaktivierung. Zwischen Studien hohe Heterogenität.",
-  "aufgenommen": "2026-12-16"
+  "aufgenommen": "2026-12-16",
+  "doi": "10.3389/fneur.2026.1937351",
+  "pubtype": [
+   "Journal Article",
+   "Meta-Analysis",
+   "Systematic Review"
+  ],
+  "errata": []
  },
  {
   "pmid": "43167854",
@@ -218,7 +316,12 @@
   "title": "Neurofeedback verbessert motorische Erholung durch Netzwerk-Umstrukturierung nach Schlaganfall",
   "sum": "Randomisierte Studie mit 30 chronischen Schlaganfallpatienten: Vergleich von Neurofeedback-Training (EEG-fMRT und EEG-only mit motorischem Feedback) versus motorische Imagination ohne Feedback auf funktionale Konnektivität in Motor- und Default-Mode-Netzwerken.",
   "result": "Neurofeedback-Gruppe zeigte signifikante Reduktion der Konnektivität innerhalb motorischer Netzwerke und des Default Mode Network, während die Kontrollgruppe keine signifikanten Effekte aufwies. Reduzierte Konnektivität im kontralateralen motorischen Netzwerk korrelierte signifikant mit motorischer Funktionsverbesserung. Keine Angaben zu absoluten Verbesserungen auf Skalen wie mRS.",
-  "aufgenommen": "2026-12-16"
+  "aufgenommen": "2026-12-16",
+  "doi": "10.1186/s12984-026-02067-7",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43130703",
@@ -231,7 +334,12 @@
   "title": "Akzeptanz integrierter Parkinson-Versorgung durch Fachpersonal: Anfängliche Hemmnisse erkannt",
   "sum": "Wiederholte Querschnittsstudie in Italien (Bergamo): Bewertung der Akzeptanz eines integrierten Versorgungsmodells für Parkinson-Patienten durch Gesundheitsfachleute mittels 13-Item-Fragebogen nach Theoretical Framework of Acceptability (TFA).",
   "result": "Gesamtakzeptanz signifikant niedriger nach 12 Monaten Implementierung als nach Schulung (79,7±9,5 vs. 72,9±12,8; p=0,0036; Cohen's d=0,63). Signifikante Rückgänge bei Interventionskoheränz (d=1,05), wahrgenommener Effektivität (d=0,94) und affektivem Zugang (d=0,64), während Selbstwirksamkeit stabil blieb. Domain-spezifische Analyse identifizierte Verbesserungspotenziale.",
-  "aufgenommen": "2026-12-16"
+  "aufgenommen": "2026-12-16",
+  "doi": "",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43173355",
@@ -244,7 +352,12 @@
   "title": "Clusterkopfschmerz: saisonales Muster und Therapiefortsetzung in Frankreich",
   "sum": "Registeranalyse aller Patienten mit Clusterkopfschmerz in der französischen Krankenversicherung von 2021 bis 2025 (69.113 Behandelte, 39.788 mit Sumatriptan).",
   "result": "Sumatriptinabgabe erreichte Spitzenwerte im Hochsommer (11,12 Packungen im August), Behandlungsaktivität blieb von Juli bis Oktober erhöht. Fünf-Jahres-Persistenz betrug 17,9% für Sumatriptan allein, 43,1% für Sumatriptan + Sauerstoff + Verapamil. Behandlungsfreie Quartale nahmen von 60,1% auf 12,6% ab. Die Studie bestätigt ausgeprägte zirkannuale Muster und Unterschiede nach Behandlungskombination.",
-  "aufgenommen": "2026-12-15"
+  "aufgenommen": "2026-12-15",
+  "doi": "10.1186/s10194-026-02530-9",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43172750",
@@ -257,7 +370,12 @@
   "title": "Harnwegsinfekt und Schlaganfallrisiko: Kultur-negative Infekte sind nicht riskanter",
   "sum": "Retrospektive Kohortenstudie aus Wales (89.130 bestätigte Harnwegsinfekte, 69.480 Kulturnegative) zum Risiko von Myokardinfarkt oder Schlaganfall innerhalb 90 Tagen nach Diagnose.",
   "result": "Bestätigte Harnwegsinfekte waren nicht mit erhöhtem Risiko für Schlaganfall (adjustierte HR 1,06; 95%-KI 0,87–1,29) oder Herzinfarkt (aHR 1,15; 95%-KI 0,91–1,45) assoziiert. Absolute Risiken waren in beiden Gruppen niedrig. Das klinische Syndrom, nicht das Kulturergebnis, scheint für das kardiovaskuläre Risiko relevant.",
-  "aufgenommen": "2026-12-15"
+  "aufgenommen": "2026-12-15",
+  "doi": "10.1136/bmjopen-2026-121375",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43171165",
@@ -270,7 +388,12 @@
   "title": "KCTD7-Gen: drei neue Mutationen bei arzneimittelresistenter Epilepsie im Kindesalter",
   "sum": "Exomsequenzierung bei 134 iranischen Kindern mit arzneimittelresistenter Epilepsie; Identifikation und Charakterisierung von Mutationen im KCTD7-Gen.",
   "result": "Drei neuartige homozygote Varianten identifiziert: c.14C>T, c.840delC, c.746T>G. Von 72 bislang berichteten KCTD7-Patienten aus 55 Familien: 88,9% Anfallsbeginn vor Alter 2 Jahren, aber hohe klinische Heterogenität. 45 Patienten mit Behandlungsdaten: Valproat, Levetiracetam, Clonazepam häufig verordnet, aber Anfallskontrolle inkonsistent. Zwei heterozygote Väter mit Subfertilität beobachtet – unerwarteter Befund.",
-  "aufgenommen": "2026-12-15"
+  "aufgenommen": "2026-12-15",
+  "doi": "10.1159/000548627",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43169945",
@@ -283,7 +406,14 @@
   "title": "Hochintensives Ausdauer- oder Krafttraining bessert Kognition nach Schlaganfall und Demenz",
   "sum": "Systematische Übersicht und Metaanalyse von 40 Studien (3.240 Teilnehmer, davon 24 aerob, 10 Krafttraining, 6 kombiniert; 15 mit Schlaganfallpatienten) zum Effekt hochintensiven Trainings auf kognitive Funktion.",
   "result": "Elf Studien zu globaler Kognition in Metaanalyse: positiver Effekt (Hedges g = 0,53; 95%-KI 0,27–0,80; p < 0,001). Hochintensives Ausdauertraining >86–95% HFmax zeigte konsistenteste Verbesserungen; Krafttraining vergleichbar. Subgruppenanalyse: größere Effekte bei leichter kognitiver Beeinträchtigung (g = 0,97) als Demenz (g = 0,22). Trainingstyp und Dauer waren keine Moderatoren (p > 0,05).",
-  "aufgenommen": "2026-12-15"
+  "aufgenommen": "2026-12-15",
+  "doi": "10.7717/peerj.21991",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "errata": []
  },
  {
   "pmid": "43147185",
@@ -296,7 +426,13 @@
   "title": "EpiTrack Junior: russische Normwerte für kognitives Screening bei Kindern mit Epilepsie",
   "sum": "Standardisierungsstudie mit 248 russischen Kindern (7–18 Jahre) zur Normierung der kognitiven Screening-Methode EpiTrack Junior für Anfallsleiden.",
   "result": "Vier Altersgruppen identifiziert (7; 8; 9–12; 13–17 Jahre). Neue Schwellenwerte für Gesamtscore etabliert: ≥36 = gut, 30–35 = mittel, 27–29 = mäßige Beeinträchtigung, ≤26 = erhebliche Beeinträchtigung. Altersgerechte Korrektionen erforderlich. Russische Version empfohlen für Routine-Screening kognitiver Defizite, Therapieüberwachung und Zuweisung zur Rehabilitation.",
-  "aufgenommen": "2026-12-15"
+  "aufgenommen": "2026-12-15",
+  "doi": "10.17116/jnevro2026126111156",
+  "pubtype": [
+   "English Abstract",
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43138624",
@@ -309,7 +445,13 @@
   "title": "CAREPATH: digitale Plattform zur integrierten Versorgung multimorbider älterer Patienten mit leichter kognitiver Störung oder Demenz",
   "sum": "Prospektives randomisiertes Protokoll einer multizentrischen Studie in 4 europäischen Ländern (Spanien, Rumänien, UK, Deutschland) mit 208 Patienten zur Validierung eines digitalen eHealth-Systems für integrierte Demenz-Versorgung mit Vergleich zu Standardversorgung.",
   "result": "Datenerfassung September 2024–Juni 2026 abgeschlossen, Datenanalyse ausstehend. Primärer Endpunkt: gesundheitsbezogene Lebensqualität. Sekundäre Endpunkte: ungeplante/geplante Arzttermine, Polypharmazie, Kosteneffizienz. Intervention: Plattform mit Telemonitoring, Patientenschulung, adaptierter Behandlungsplan für multidisziplinäres Team.",
-  "aufgenommen": "2026-12-15"
+  "aufgenommen": "2026-12-15",
+  "doi": "10.2196/82534",
+  "pubtype": [
+   "Clinical Trial Protocol",
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43172755",
@@ -322,7 +464,14 @@
   "title": "Langzeitbetreuung nach Schlaganfall: Koordinierte Versorgung ändert weder Kosten noch Pflegerlast",
   "sum": "Die norwegische RCT LAST-long untersuchte, ob ein 18-monatiges Koordinationsprogramm mit Schlaganfall-Koordinatoren Gesundheitskosten, deren Verteilung zwischen Primär- und Sekundärversorgung sowie Belastung von Angehörigen reduziert.",
   "result": "Mittlere Gesamtkosten über 18 Monate: 28.663 EUR (Intervention) vs. 25.191 EUR (Kontrolle), p=0,47 (nicht signifikant). Mittlere wöchentliche Betreuungszeit: 5,7 h (95% CI 4,5–6,8) vs. 4,1 h (95% CI 2,9–5,4), p=0,082. Stress-Scores (RSS) ohne signifikante Differenz (Differenz 0,75, p=0,52). Strukturierte Koordination senkte weder Kosten noch Angehörigenlast.",
-  "aufgenommen": "2026-12-14"
+  "aufgenommen": "2026-12-14",
+  "doi": "10.1136/bmjopen-2026-127151",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Multicenter Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43171483",
@@ -335,7 +484,13 @@
   "title": "Digitale Avatare aus Sensor-Daten prognostizieren Gang nach Schlaganfall zuverlässig",
   "sum": "Hybrid-Studie mit 11 Schlaganfall-Patienten und 21-teiliger RCT-Pilotstudie: ein KI-Framework nutzt tragbare Sensoren (IMU), um aus einer einfachen 20-m-Gehstrecke personalisierte digitale Avatare zu erstellen und komplexe Bewegungen (Steigungen, Treppen) mit Physiologie-Validierung vorherzusagen; Auswirkung auf Rehabilitation wurde gemessen.",
   "result": "Vorhergesagte Haltungen erreichten ~95% praktische Genauigkeit bei Steigungsaufstieg und 80% bei Treppenklettern. In der RCT (n=21, 28 Tage): Gruppe mit avatargestützter Aufgabenauswahl und Schwierigkeitsanpassung zeigte größere Gewinne in Fugl-Meyer-Lower-Extremity-Scores (6,0 vs. 3,7 Punkte, p<0,05). Tragbare Sensoren + generative Modelle ermöglichen dynamisch personalisierte Rehabilitationsplanung.",
-  "aufgenommen": "2026-12-14"
+  "aufgenommen": "2026-12-14",
+  "doi": "10.1126/sciadv.aeh3739",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43171425",
@@ -348,7 +503,12 @@
   "title": "Hirnkavernome: Hemosiderin-Rand-Bestrahlung bessert Anfallskontrolle nachhaltig",
   "sum": "Retrospektive Auswertung von 33 Patienten mit symptomatischen supratentoriellen Kavernomen, die Gamma-Knife-Radiochirurgie erhielten; untersucht wurde, ob Bestrahlung des Hemosiderin-Randes neben dem Nidus die Anfallskontrolle verbessert.",
   "result": "Nachbeobachtung Median 9,9 Jahre (1,8–23,1). Dauerhafte Engel-Klasse-I: 21,2% über gesamten Zeitraum; aktuelle Raten 60,6% (1 Jahr), 28,0% (3–5 Jahre), 14,0% (10 Jahre). Unabhängig prädiktiv: D98% (Hemosiderin+Nidus) ≥12 Gy (HR 0,911, 95% CI 0,832–0,997, p=0,043). 10-Jahres-Anfallsfreiheit: 38,6% (≥12 Gy) vs. 0% (<12 Gy), log-rank p=0,004. Ausreichende Hemosiderin-Bestrahlung korreliert mit sustaining seizure freedom.",
-  "aufgenommen": "2026-12-14"
+  "aufgenommen": "2026-12-14",
+  "doi": "10.1371/journal.pone.0364466",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43170479",
@@ -361,7 +521,13 @@
   "title": "Multiple Sklerose: Früherkennung und Prävention durch neue diagnostische Kriterien möglich",
   "sum": "Narrative Übersichtsarbeit zu Pathologie, Prodromal-Zeichen, klinischer Präsentation und Behandlung der MS mit Fokus auf Epidemiologie, diagnostische Kriterien (auch präsymptomatisch) und verlaufsmodifizierende Therapien.",
   "result": "Genetische Prädisposition, niedriger Vitamin D, Rauchen, Lösungsmittel, Luftverschmutzung und Adipositas im Kindesalter tragen zur MS-Entwicklung bei; EBV ist notwendig, aber nicht hinreichend. Neue Diagnosekriterien erlauben Früherkennung ohne erforderliche Dissemination in der Zeit. Multikomponenten-Therapien zeigen verbesserte Outcomes. Primäres Ziel: keine Entzündungsaktivität und Prävention von Organschäden.",
-  "aufgenommen": "2026-12-14"
+  "aufgenommen": "2026-12-14",
+  "doi": "10.1111/ene.70770",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": []
  },
  {
   "pmid": "43170428",
@@ -374,7 +540,12 @@
   "title": "Cenobamat verbessert Anfallskontrolle bei Thalamus-Tiefenhirnstimulation deutlich",
   "sum": "Finnische Kohorten-Studie an 44 Patienten mit therapieresistentem Anfallsleiden, die Anteriore-Thalamus-DBS erhielten; Effekt der adjuvanten Gabe von Cenobamat (CNB) auf Anfallsfreiheit wurde untersucht.",
   "result": "Vor CNB: 61% Responder (≥50% Anfallsreduktion), 7% anfallsfrei. Nach CNB: 27% anfallsfrei (p=0,004), 75% Responder (p=0,031). In der CNB-Subgruppe (n=27): Responder-Rate 63%→85% (p=0,070), Anfallsfreiheit 0%→33% (p<0,001). Unter initialen Respondern: 47% (8/17) wurden anfallsfrei. Adjuvantes Cenobamat assoziiert mit vierfach erhöhter Anfallsfreiheitsrate.",
-  "aufgenommen": "2026-12-14"
+  "aufgenommen": "2026-12-14",
+  "doi": "10.1111/ene.70834",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43168931",
@@ -387,7 +558,12 @@
   "title": "Nierenfunktion und DOAC-Spiegel: Gemessene Kreatinin-Clearance überwacht richtig",
   "sum": "Deutsche Studie an 224 Patienten mit akutem Hirninfarkt und Vorhofflimmern, die DOAC erhielten; es wurde untersucht, wie geschätzte vs. gemessene Kreatinin-Clearance (mCrCl aus 24-h-Urinsammlung) mit Medikamenten-Spiegeln korreliert.",
   "result": "mCrCl war in 67% höher als geschätzte Clearance (Differenz 10,9±2,0 mL/min). Beide Parameter korrelierten negativ mit DOAC-Spiegeln (eCrCl: ρ=–0,311, p<0,001; mCrCl: ρ=–0,258, p<0,001). Höhere mCrCl war unabhängig mit extrem niedrigen DOAC-Spiegeln verbunden (aOR 1,111 pro 10 mL/min, 95% CI 1,010–1,231). mCrCl ermöglicht bessere Identifikation von Patienten mit subtherapeutischen Spiegeln.",
-  "aufgenommen": "2026-12-14"
+  "aufgenommen": "2026-12-14",
+  "doi": "10.1016/j.rpth.2026.107066",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43167935",
@@ -400,7 +576,13 @@
   "title": "Neue oder verschlimmerte Verhaltenssymptome belasten Demenzbetreuer deutlich mehr",
   "sum": "Prospektive Kohortenstudie an 1008 Patienten mit Demenz im Taiwan National Dementia Registry über 12 Monate: Wie Art und Entwicklung neuropsychiatrischer Symptome (Entstehung, Remission, Persistenz, Verschlechterung) sich auf Betreuerbelastung (Zarit Burden Interview) und depressive Symptome der Betreuer (CES-D) auswirken.",
   "result": "Ersetzung eines stabilen durch ein neu aufgetretenes neuropsychiatrisches Symptom: ZBI +1,36 Punkte (95%-KI 0,87–1,86), CES-D +0,86 (95%-KI 0,49–1,22). Ersetzung eines stabilen durch ein sich verschlechterndes Symptom: ZBI +1,91 (95%-KI 0,95–2,88), CES-D +0,96 (95%-KI 0,19–1,73). Jede Verschlechterung der Gesamt-NPI-Schwere korrelierte mit höheren ZBI und CES-D-Werten.",
-  "aufgenommen": "2026-12-13"
+  "aufgenommen": "2026-12-13",
+  "doi": "10.1111/psyg.70255",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43167878",
@@ -413,7 +595,13 @@
   "title": "Kombinierte elektrische Stimulation und TMS verbessern Beinmotorik nach Schlaganfall",
   "sum": "Randomisierte Studie an 151 Schlaganfallpatienten in subakuter Phase (2 Wochen bis 6 Monate): Wirkung von plantarer Stimulation der kontralateralen Fußsohle kombiniert mit Magnetstimulation der kontralateralen hinteren Parietallappen auf Beinmotorik, Balance und Alltagsfunktion.",
   "result": "FMA-LE-Scores (Fugl-Meyer Assessment Lower Extremity): Kombinierte Intervention 25,6±2,8 Punkte vs. Kontrolle 19,4±3,2 Punkte, Differenz 6,2 Punkte (p<0,05), signifikante Interaktion (p=0,004). PASS, BBS und MBI verbesserten sich nur in Kombinationsgruppe messbar, 3D-Ganganalyse zeigte Verbesserungen bei Hüft-, Knie- und Sprunggelenksflexion.",
-  "aufgenommen": "2026-12-13"
+  "aufgenommen": "2026-12-13",
+  "doi": "10.1186/s12984-026-02110-7",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": []
  },
  {
   "pmid": "43167497",
@@ -426,7 +614,14 @@
   "title": "PROMIS-Fragebogensystem zuverlässig auch für MS-Patienten",
   "sum": "Beobachtungsstudie an 58 MS-Patienten in Ambulanz eines akademischen Zentrums (Niederlande): Test-Retest-Reliabilität von sieben PROMIS Computerized Adaptive Tests (Fatigue, Depression, Angst, physische Funktion, Schlafstörung, Partizipation, Schmerzinterferenz) innerhalb 28 Tagen.",
   "result": "Intraklassen-Korrelation (ICC) mit 95%-KI: Physische Funktion 0,86 (0,75–0,93), Schlafstörung 0,86 (0,77–0,92), Partizipation 0,86 (0,75–0,92), Fatigue 0,85 (0,75–0,91), Depression 0,78 (0,64–0,86), Angst 0,75 (0,60–0,85), Schmerzinterferenz 0,59 (0,31–0,79). Zuverlässigkeit ausreichend bis gut, außer Schmerzinterferenz (bedarf weiterer Untersuchung). Standard Error of Measurement und Smallest Detectable Change berichtet.",
-  "aufgenommen": "2026-12-13"
+  "aufgenommen": "2026-12-13",
+  "doi": "10.1186/s41687-026-01180-4",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study",
+   "Validation Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43165656",
@@ -439,7 +634,12 @@
   "title": "Anfallsleiden und Gedächtnisstörung trennen sich bei mTOR-Überaktivierung molecular auf",
   "sum": "Experimentelle und translationale Studie an Mäusen und menschlichen Neuronen mit DEPDC5-Defizienz (Ursache genetischer Anfallsleiden durch mTORC1-Überaktivierung): Suche nach gemeinsamen und unterschiedlichen molekularen Mechanismen von Anfällen vs. kognitiven Defiziten.",
   "result": "Anfälle und kogn itive Defizite entstehen durch unterschiedliche mTORC1-Folgepfade: Rapamycin verzögerte Anfallsbeginn, verbesserte aber nicht Gedächtnis; ISR-Inhibition rettete Gedächtnis ohne Anfallssuppression; genetische Raptor-Deletion behob beide. Antisense-Oligonukleotid gegen Raptor (ASO): reversibler Anfallsrückgang, Gedächtniswiederherstellung, Lebensspannenverlängerung.",
-  "aufgenommen": "2026-12-13"
+  "aufgenommen": "2026-12-13",
+  "doi": "10.1126/science.aej0828",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43165200",
@@ -452,7 +652,12 @@
   "title": "Wenige Schlaganfall-Medikamente kommen in Asien in der Praxis an",
   "sum": "Expertenbefragung aus 21 asiatischen Ländern und Regionen zu Verfügbarkeit, Verwendung und Leitlinienempfehlung von acht pharmakologischen Behandlungen mit Level-A- oder B-Evidenz für motorische Erholung nach Schlaganfall.",
   "result": "Nimodipin und SSRIs sind weit verfügbar (Nimodipin für Subarachnoidalblutung überall empfohlen, SSRIs für Post-stroke-Depression); Edaravon, MLC601/MLC901, Cerebrolysin und Panax notoginseng in etwa ein Drittel bis Hälfte der Länder; Cinepazid und Clomethiazol kaum verfügbar; Nutzung niedrig, wenn nicht in nationalen Leitlinien; Forscher fordern weitere Studien zu unterversorgten Präparaten.",
-  "aufgenommen": "2026-12-13"
+  "aufgenommen": "2026-12-13",
+  "doi": "10.1159/000553635",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43110712",
@@ -465,7 +670,13 @@
   "title": "Einheit für Gedächtnisuntersuchung per Hirnsonde in Frankreich etabliert",
   "sum": "Nationale Übersichtsumfrage und Expertenkonsens zu Verfahren der Gedächtnisuntersuchung mittels elektrischer Stimulation während stereotaktischer EEG bei voroperativer Evaluation von therapieresistenter Epilepsie in französischen Fachzentren.",
   "result": "Markante methodische Heterogenität in Stimulationsparametern, neuropsychologischen Materialien und Testparadigmen dokumentiert; Expertenpanel erarbeitete flexible, standardisierte Rahmenverfahren mit Kernprinzipien für hippocampale Gedächtnisuntersuchung, umzusetzen in allen Zentren; erste Harmonisierungsschritte für künftige Validierungsstudien eingeleitet.",
-  "aufgenommen": "2026-12-13"
+  "aufgenommen": "2026-12-13",
+  "doi": "10.1016/j.neucli.2026.103218",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": []
  },
  {
   "pmid": "43167872",
@@ -478,7 +689,13 @@
   "title": "Schlaganfalltherapie: Integration von Bildgebung, Zytoprotektiv und Thrombektomie",
   "sum": "Narrativ-systematische Übersichtsarbeit (Reißverschlussmodell) zur Integration von Advanced Neuroimaging, predictiven Biomarkern, künstlicher Intelligenz, Zytoprotektiva und endovaskulären Strategien bei akutem Hirninfarkt; Fokus auf Erweiterung des therapeutischen Fensters und Verhinderung von No-Reflow.",
   "result": "Review identifiziert kritische Herausforderungen: enges therapeutisches Fenster, suboptimale Patientenselection, First-Pass-Versagen, No-Reflow, Reperfusionsverletzung, hämorrhagische Transformation, malignes Hirnödem. Cytoprotektiva könnten Energiestoffwechsel stabilisieren. Migrationen erfordern optimierte präklinische Modelle und präzisions-stratifiziertes Biomarker-Testing; klinische Übersetzung noch gehemmt durch Modellvereinfachung.",
-  "aufgenommen": "2026-12-12"
+  "aufgenommen": "2026-12-12",
+  "doi": "10.1186/s12967-026-08981-7",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": []
  },
  {
   "pmid": "43167673",
@@ -491,7 +708,12 @@
   "title": "rTMS verbessert motorische Funktion bei älteren Schlaganfallpatienten",
   "sum": "Retrospektive Kohortenstudie zu sequenziellem Dual-Target rTMS (motorischer Kortex und dorsolateraler präfrontaler Kortex) plus Standardreha versus Standardreha allein bei hospitalisierten Schlaganfallpatienten ≥65 Jahren über 4 Wochen.",
   "result": "Nach Behandlung (T1): rTMS-Gruppe zeigte größere Verbesserung Fugl-Meyer-Score (Δ 14,2±8,8 vs. 10,1±8,6; p<0,001), adjustierte Differenz 3,74 Punkte (95%-CI 1,89–5,59). Abbreviated Mental Test Score (AMTS) verbesserte sich in der rTMS-Gruppe um 0,49 Punkte mehr (p<0,001). Effekte blieben bei 3-Monats-Follow-up bestehen, keine Anfälle.",
-  "aufgenommen": "2026-12-12"
+  "aufgenommen": "2026-12-12",
+  "doi": "10.1186/s12883-026-05303-8",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43167656",
@@ -504,7 +726,12 @@
   "title": "Chinesisches Dementia Game verbessert Verständnis und Empathie",
   "sum": "Mixed-Methods-Evaluation eines co-designten, mandarin-sprachigen Serious Games zur Demenzsensibilisierung in Singapur mit Pre-Post-Design (n=65 matched pairs) und Fokusgruppen (n=7).",
   "result": "Approaches to Dementia Questionnaire (ADQ): Median-Gesamtscore 66→73 (p<0,001); Hope-Subscale 22→27 (z=-5,41, p<0,001); Recognition of Personhood 43→47 (z=-5,59, p<0,001). Qualitativ: Game klärte Missverständnisse auf, förderte Reflexion und Empathie, obwohl Angst bei einigen Teilnehmenden bestehen blieb.",
-  "aufgenommen": "2026-12-12"
+  "aufgenommen": "2026-12-12",
+  "doi": "10.1186/s12889-026-29511-6",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43162562",
@@ -517,7 +744,12 @@
   "title": "Schlaganfall-Patienten: Kognitives Screening selten und lückenhaft",
   "sum": "Retrospektive EHR-Studie aus TriNetX-Netzwerk (n=102.226 erste ischämische Schlaganfälle) zu dokumentierten kognitiven Screenings und Demenzverlauf; inklusive vs. spezifische Kodierungen.",
   "result": "Inklusive Codes: 23,96% Screening dokumentiert; spezifische Codes nur 0,59%. Demenz häufiger nach Screening (inklusive: 1,78% vs. 0,81%; spezifisch: 5,69% vs. 1,03%). Mittlere Latenz Schlaganfall→Screening: 38,5 Tage (inklusive), 109,7 Tage (spezifisch). Demenz oft parallel oder nach Screening dokumentiert (29,6% bzw. 77,6%), nicht als Screening-Ergebnis.",
-  "aufgenommen": "2026-12-12"
+  "aufgenommen": "2026-12-12",
+  "doi": "10.3389/fneur.2026.1914084",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43147348",
@@ -530,7 +762,12 @@
   "title": "Dynamische fMRI-Konnektivität korreliert mit MS-Behinderungsgrad",
   "sum": "Längsschnitt-Kohortenstudie (n=33 MS-Patienten, n=26 Kontrollen) mit Resting-State Dynamic Functional Connectivity (dFC) mittels Sliding-Window-Analyse und k-means-Clustering, Assoziation mit EDSS und Brain Parenchymal Fraction.",
   "result": "log(ITI) positiv assoziiert mit EDSS (p=signifikant); log(MDT S) negativ assoziiert mit BPF. Zwischen-Subjekt-Unterschiede ausgeprägter als Innerhalb-Subjekt-Änderungen. Autoren fordern größere Kohorten zur Validierung; begrenzte Stichprobengröße und vorwiegend milde Behinderung.",
-  "aufgenommen": "2026-12-12"
+  "aufgenommen": "2026-12-12",
+  "doi": "10.1007/s10548-026-01259-7",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43133243",
@@ -543,7 +780,12 @@
   "title": "Nächtliche Unruhe bei Demenz: Pflegeerfahrungen und Versorgungslücken",
   "sum": "Qualitative Studie mit reflexiver thematischer Analyse von 15 Angehörigenpflegepersonen in Slowenien zu nächtlicher Agitation bei Demenz; Datengrundlage Tiefeninterviews und iterative Sättigung.",
   "result": "Zwei übergeordnete Themen (Pflegeerfahrungen und Reaktionen) mit je 7–8 Subthemen: \"Schlafen mit einem Auge offen\", emotionale Belastung, Medikation als letzter Ausweg, Sicherheitsmanagement, Lernprozesse; Themen waren überwiegend dyadisch (Pflegebedürftiger–Pflegeperson). Aktuelle nichtpharmakologische Interventionen adressieren identifizierte Bedürfnisse nicht ausreichend.",
-  "aufgenommen": "2026-12-12"
+  "aufgenommen": "2026-12-12",
+  "doi": "10.1186/s12877-026-08150-x",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43165834",
@@ -556,7 +798,12 @@
   "title": "DWI-positive Läsionen bei CADASIL vorhersagbar für kognitive Verschlechterung",
   "sum": "Bei 536 CADASIL-Patienten wurden Baseline-MRI-Marker und kognitive Langzeitverläufe über 5–10 Jahre untersucht, um die prognostische Bedeutung okkulter DWI-positiver Läsionen zu bewerten.",
   "result": "Nach 5 Jahren war der MMSE-Unterschied zwischen Patienten mit und ohne DWI-positive Läsionen −2,07 Punkte (p = 0,006), nach 10 Jahren −4,22 Punkte (p < 0,001). DWI-positive Läsionen waren nicht mit Schlaganfällen oder Behinderung assoziiert, aber mit schnellerer kognitiver Verschlechterung und höherer Rate der Lakunenakkumulation (IRR 1,51; p = 0,011).",
-  "aufgenommen": "2026-12-11"
+  "aufgenommen": "2026-12-11",
+  "doi": "10.1212/WNL.0000000000218857",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43164179",
@@ -569,7 +816,13 @@
   "title": "Autonome Dysfunktionen bei Parkinson: Erkennung und individualisierte Behandlung",
   "sum": "Narrativer Übersichtsartikel zu autonomen Störungen (kardiovaskulär, respiratorisch, gastrointestinal, urogenital, sexuell, thermoregulatorisch) bei Parkinson-Krankheit mit Fokus auf klinische Präsentation und therapeutische Ansätze.",
   "result": "Autonome Dysfunktionen sind häufig übersehen und unterbehandelt, treten früh in der Krankheit auf und tragen wesentlich zur langfristigen Behinderung bei. Eine systematische Erfassung und individualisierte Therapie dieser Symptome ist für gutes klinisches Outcome notwendig.",
-  "aufgenommen": "2026-12-11"
+  "aufgenommen": "2026-12-11",
+  "doi": "10.18071/isz.79.0367",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": []
  },
  {
   "pmid": "43162771",
@@ -582,7 +835,15 @@
   "title": "Netzwerk-Metaanalyse: Aerobic-Training und Hydrotherapie verbessern Lebensqualität nach Schlaganfall am meisten",
   "sum": "Netzwerk-Metaanalyse von 53 randomisierten Studien (2.639 Patienten) verglich 20 nicht-pharmakologische Therapien auf Verbesserung der Lebensqualität bei Schlaganfallpatienten.",
   "result": "Hochintensives/mittelintensives aerobes Training zeigte größte Verbesserung auf SS-QOL-Skala (MD 42,61; 95% CrI 36,11–49,06), Neurostimulation auf SIS-Skala (MD 9,58; 95% CrI 4,59–14,57). Hydrotherapie war führend für körperliche Gesundheit und psychische Gesundheit; Kraft- und Ausdauertraining wirksam für ADL-Funktion.",
-  "aufgenommen": "2026-12-11"
+  "aufgenommen": "2026-12-11",
+  "doi": "10.3389/fneur.2026.1875126",
+  "pubtype": [
+   "Journal Article",
+   "Network Meta-Analysis",
+   "Systematic Review",
+   "Comparative Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43142415",
@@ -595,7 +856,12 @@
   "title": "Mittelmeerdiät reduziert Demenzrisiko durch Metabolite-Signatur um 11 %",
   "sum": "Prospektive Kohortenstudie mit 92.299 UK-Biobank-Teilnehmern, die NMR-Metabolomics und Ernährungsdaten verband, um die Verbindung zwischen Mittelmeerdiät und Demenz zu untersuchen.",
   "result": "Ein Metabolit-Profil aus 26 Metaboliten, das die Mittelmeerdiät widerspiegelt, zeigte inverse Assoziation mit Gesamtdemenz (HR 0,89 pro SD, 95%-KI 0,83–0,96) und Alzheimer-Demenz (HR 0,88, 95%-KI 0,78–0,996). Die Effektschätzung für vaskuläre Demenz war weniger präzise. Die Validierung in der griechischen Epirus-Gesundheitsstudie bestätigte die Signatur.",
-  "aufgenommen": "2026-12-11"
+  "aufgenommen": "2026-12-11",
+  "doi": "10.1007/s00394-026-04162-w",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43136300",
@@ -621,7 +887,12 @@
   "title": "Depression und Demenz erhöhen Sterblichkeit bei Frauen stärker als bei Männern",
   "sum": "Schwedische Bevölkerungskohortenstudie mit 3.205 Personen (65 % Frauen), die über 15 Jahre der Frage nachging, wie Depression und Demenz getrennt und kombiniert die Mortalität nach Geschlecht beeinflussen.",
   "result": "Baseline-Depression war mit erhöhtem Demenzrisiko nur bei Männern assoziiert (HR 2,99, 95%-KI 1,58–5,67), nicht bei Frauen (HR 1,45). Beide Geschlechter zeigten erhöhte Sterblichkeit durch Depression (Männer HR 1,59, Frauen HR 1,55) und Demenz (Männer HR 1,36, Frauen HR 1,32). Frauen mit beiden Erkrankungen hatten höchste Mortalität (HR 1,61, 95%-KI 1,18–2,21).",
-  "aufgenommen": "2026-12-11"
+  "aufgenommen": "2026-12-11",
+  "doi": "10.1017/S2045796026101140",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43158899",
@@ -634,7 +905,12 @@
   "title": "Serum-Neurofilament als Prognosemarker bei primär-progressiver MS",
   "sum": "Prospektive niederländische MS-Kohorte (169 Patienten mit 1- und 2-Jahres-Follow-up) zur Assoziation von Baseline-sNfL und sGFAP mit EDSS-Progression.",
   "result": "Höhere Baseline-sNfL korreliert mit EDSS (ρ = 0,24, p = 0,001) und ARMSS-Score (ρ = 0,23, p = 0,002). Pro SD sNfL-Erhöhung: OR 1,51 (95%-KI 1,04–2,25, p = 0,028) für 2-Jahres-EDSS-Progression; bei EDSS ≤ 5,5 stärker (OR 1,81, 95%-KI 1,07–3,31, p = 0,027). sGFAP nicht mit Progression assoziiert. sNfL ist Marker für Neuro-Axon-Schaden bei progressiver MS.",
-  "aufgenommen": "2026-12-10"
+  "aufgenommen": "2026-12-10",
+  "doi": "10.1007/s00415-026-14311-0",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43158883",
@@ -647,7 +923,13 @@
   "title": "CGRP-Therapien in Italien: Versorgungsbarrieren bei der Migräneprophylaxe",
   "sum": "Multicenter-Umfrage in 44 italienischen Kopfschmerzzentren zur Verfügbarkeit und Verordnung von Anti-CGRP-Antikörpern und Gepanten sowie zu Barrieren und Abbruchgründen.",
   "result": "26,2 % der Patienten erhalten Anti-CGRP-Antikörper, 8,5 % Gepanten. Hauptbarrieren sind regulatorische Restriktionen (31,0 %), administrative Hürden (28,6 %) und Kapazitätsprobleme (21,4 %). Fehlende Wirksamkeit führt in 76,2 % zu Therapiewechsel, Nebenwirkungen in 50,0 %. Die Verschreibungswege sind heterogen.",
-  "aufgenommen": "2026-12-10"
+  "aufgenommen": "2026-12-10",
+  "doi": "10.1007/s10072-026-09599-9",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43158588",
@@ -660,7 +942,12 @@
   "title": "Migräne-Unterdiagnose bei US-Medicaid: Rolle von Sprache und soziodemografischen Faktoren",
   "sum": "Retrospektive Kohortenanalyse von 617.026 Medicaid-Versicherten (2018–2023) zur Identifikation von Faktoren, die eine Migränediagnose versus nichtspezifische/Spannungskopfschmerzen vorhersagen.",
   "result": "Englische Muttersprache assoziiert mit höherer Migränerate versus unspezifische Kopfschmerzen (Pädiatrie OR 1,25, 95%-KI 1,18–1,32; Erwachsene OR 1,13, 95%-KI 1,08–1,18; p < 0,001). Männliches Geschlecht, Native-American-Herkunft und strukturelle Konflikte mit niedrigerer Migränerate assoziiert. Sprachliche und soziale Faktoren beeinflussen Diagnostik substantiell.",
-  "aufgenommen": "2026-12-10"
+  "aufgenommen": "2026-12-10",
+  "doi": "10.1212/WNL.0000000000218900",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43157177",
@@ -673,7 +960,12 @@
   "title": "Familiäre Bedürfnisse bei jungem Parkinsonbeginn: qualitative Analyse",
   "sum": "Thematische Analyse von Einzelinterviews mit 18 Patienten mit jungem Parkinsonsyndrom (< 50 Jahre), 15 Partnern und 15 Kindern zu ihren Bedürfnissen und Belastungen.",
   "result": "Alle Gruppen äußerten Bedarf nach: (1) Kontrolle über die Erkrankung, (2) Unterstützung, (3) verständliche Information, (4) psychisches Wohlbefinden. Patienten und Kinder suchten Kontrolle; Partner und Kinder wollten zugleich eigene Zeit. Patienten und Partner brauchten einen Ankerpunkt; nur Patienten nannten Suche nach neuem Lebenssinn.",
-  "aufgenommen": "2026-12-10"
+  "aufgenommen": "2026-12-10",
+  "doi": "10.3389/fneur.2026.1994781",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43150904",
@@ -686,7 +978,12 @@
   "title": "Prävention von Demenz in Afrika: Modifizierbare Risikofaktoren und Präventionspotenzial",
   "sum": "Metaanalytische Berechnung der bevölkerungsattributablen Fraktionen (PAF) für 14 modifizierbare Demenzrisikofaktoren auf Basis von WHO-Surveydaten aus 16 Sub-Sahara-Ländern.",
   "result": "Gepoolte PAF von 67,5 % (95%-KI 66,5–69,8 %). Führende Faktoren: niedrige Schulbildung (15,8 %), Hörverlust (9,7 %), hohes LDL-Cholesterin (7,1 %), soziale Isolation (5,9 %), Depression (5,5 %). Bei 5–15 % Risikoreduktion könnten 105.961–305.487 von 2,54 Millionen projizierter Fälle bis 2050 verhindert werden.",
-  "aufgenommen": "2026-12-10"
+  "aufgenommen": "2026-12-10",
+  "doi": "10.1002/alz.72060",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43142532",
@@ -699,7 +996,12 @@
   "title": "Elektrische Quellenlokalisation bei fokaler kortikaler Dysplasie: Rolle der Elektrodendichte",
   "sum": "Retrospektive Analyse von 22 Patienten mit fokaler kortikaler Dysplasie zur Bestimmung von Faktoren, die die Genauigkeit der Quellenlokalisation aus Routine-Langzeit-EEG beeinflussen.",
   "result": "Gezielte Elektrodendichte über dem Negativitätsmaximum war stärkster Prädiktor für Genauigkeit (β = -9,44 mm, p < 0,001) mit erhöhter Wahrscheinlichkeit korrekter sublobärer Lokalisation (OR = 5,32, p < 0,001). Halbautomatische und visuelle IED-Erkennung waren gleichwertig. Forward- und Inverse-Methode hatten geringe zusätzliche Effekte.",
-  "aufgenommen": "2026-12-10"
+  "aufgenommen": "2026-12-10",
+  "doi": "10.1007/s10548-026-01271-x",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43153381",
@@ -712,7 +1014,12 @@
   "title": "Nierenschädigung tritt Jahre vor Demenzdiagnose auf und bleibt erhöht",
   "sum": "Schwedische Registeranalyse an 846.610 Personen: Häufigkeit akuter Nierenschädigung (AKI) bei Demenzpatienten vs. Kontrollen im zeitlichen Bezug zur Diagnosestellung (7 Jahre vorher bis 10 Jahre nachher).",
   "result": "Excess-AKI-Risiko trat ~3 Jahre vor Demenzdiagnose auf (HR 1,09), spitzte sich 2 Wochen nach Diagnose (HR 2,06), danach erhöht (HR 1,15). Vaskuläre und Lewy-Body-Demenzen zeigten persistiert höheres Risiko. Nierenvulnerabilität ist integraler Bestandteil der Demenztrajektorie.",
-  "aufgenommen": "2026-12-09"
+  "aufgenommen": "2026-12-09",
+  "doi": "10.1093/ageing/afag358",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43153334",
@@ -725,7 +1032,13 @@
   "title": "Lipoprotein(a) beeinflusst Thrombolyseergebnis bei Hirninfarkt nicht",
   "sum": "Gepoolte prospektive Kohortenstudie (n=2.447 Patienten mit Lipoprotein(a)-Messung): Assoziation zwischen Lipoprotein(a) und IVT-Effektivität auf funktionelle Unabhängigkeit (mRS 0-1) oder symptomatische ICH.",
   "result": "Keine signifikante Interaktion zwischen IVT und Lipoprotein(a) für schlechtes funktionelles Outcome (aOR 1,36, 95% CI 0,87–2,13, p=0,183) oder sICH. Modell-basierte Schätzungen waren explorativ und widersprüchlich zwischen Kohorten.",
-  "aufgenommen": "2026-12-09"
+  "aufgenommen": "2026-12-09",
+  "doi": "10.1093/esj/aakag136",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43150013",
@@ -738,7 +1051,13 @@
   "title": "CGRP-Migraineriziko im Zyklus: perimenstruelle Phase numerisch, nicht signifikant erhöht",
   "sum": "RCT an 38 Frauen mit Migräne ohne Aura: CGRP-Infusion während zwei verschiedener Zyklusphasen (perimenstrual vs. periovulatorisch, hormonell charakterisiert); Primärendpunkt: Häufigkeit CGRP-induzierter migrän eartiger Anfälle innerhalb 12 h.",
   "result": "CGRP induzierte migräneartige Anfälle bei 42% perimenstrual vs. 26% periovulatorisch (p=0,50, nicht signifikant). Kopfschmerzintensität numerisch höher perimenstrual (p=0,053). CGRP insgesamt vs. Placebo: 34% vs. 11% (p=0,039).",
-  "aufgenommen": "2026-12-09"
+  "aufgenommen": "2026-12-09",
+  "doi": "10.1186/s10194-026-02582-x",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": []
  },
  {
   "pmid": "43149206",
@@ -751,7 +1070,12 @@
   "title": "Strukturierte Pflegeedukation verbessert Angehörigenvorbereitung nach Schlaganfall deutlich",
   "sum": "Italienische quasi-experimentelle Pilotstudie (n=97 Intervention, n=216 historische Kontrollen, nach Propensity-Score-Matching): Strukturiertes, individualisiertes Pflegeprogramm vor und nach Entlassung vs. Standard-Entlassungsinformation; Messung: Caregiver Preparedness Scale (CPS) bei Baseline und 3 Monate.",
   "result": "Trotz niedrigerer Baselinevorbereitung erreichte die Interventionsgruppe nach 3 Monaten signifikant höhere Vorbereitung als Kontrollen (B=9,54, 95% CI 8,40–10,44, p<0,001). Sensitivitätsanalysen bestätigten Robustheit.",
-  "aufgenommen": "2026-12-09"
+  "aufgenommen": "2026-12-09",
+  "doi": "10.1016/j.jvn.2026.09.005",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43149200",
@@ -764,7 +1088,12 @@
   "title": "Höheres Alter, schwerer Schlag, Harninkontinenz vorhersagen Behinderung nach Schlag",
   "sum": "Italienische Kohortenstudie (n=261 Schlaganfallpatienten): Prädiktoren funktioneller Behinderung (mRS) bei 3-Monats-Follow-up mittels partieller proportionaler Odds-Regression; demografische und klinische Daten in ersten 24 h und 3 Monate.",
   "result": "Höheres Alter, höhere NIHSS-Scores, Harninkontinenz assoziiert mit größerer Behinderung in multivariater Analyse (p<0,05). Klare Risikomarker für Rehabilitation splannung identifiziert.",
-  "aufgenommen": "2026-12-09"
+  "aufgenommen": "2026-12-09",
+  "doi": "10.1016/j.jvn.2026.08.007",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43148118",
@@ -777,7 +1106,12 @@
   "title": "Chronische Sinusitis erhöht Schlaganfall- und Demenzrisiko durch Entzündung",
   "sum": "Perspektive UK-Biobank-Kohortenstudie (n=499.162, Median-Follow-up 14,1 Jahre) mit ischämischem Schlaganfall/KHK/Demenzrisiko bei chronischer Sinusitis (CS), plus zerebrales Small-Vessel-Disease-Phänotypisierung in Kohortenstudie (n=678); Inflammation und CSF-Dynamik als Mediatoren.",
   "result": "CS assoziiert mit Hirninfarkt (HR 1,39), KHK (HR 1,17), Demenz (HR 1,69). Inflammation (CRP, IL-6, NLR) mediiert 1–10,7% des CS-CHD/IS-Risikos, IL-6 mediiert 2,8% des CS-Demenz-Risikos. Lund-Mackay-Scores korreliert mit Lacunen und zerebralen Mikroblutungen, nicht mit weißer Substanzschädigung.",
-  "aufgenommen": "2026-12-09"
+  "aufgenommen": "2026-12-09",
+  "doi": "10.1212/WNL.0000000000218862",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43148117",
@@ -790,7 +1124,13 @@
   "title": "Anfallsleiden im Alter geht mit Alzheimer-ähnlichen Hirnveränderungen einher",
   "sum": "Vergleichstudie an 87 älteren Patienten mit fokaler Epilepsie und 362 Alzheimer-Patienten zu AD-spezifischen Strukturveränderungen im Gehirn, Biomarkern und kognitiven Outcomes.",
   "result": "Patienten mit Epilepsie zeigten stärkere AD-ähnliche Signaturen als kognitiv normale Kontrollen (β=−0,43, p<0,001), besonders bei frühem Anfallsbeginn (β=−0,57). AD-Signatur korrelierte mit höheren Neurofilament-Light-Werten (β=−0,30, p=0,050) und schlechterer Merkfähigkeit (β=0,30, p=0,006). Erhöhte Odds für kognitive Beeinträchtigung bei frühem Anfallsbeginn (OR 1,85, p=0,031).",
-  "aufgenommen": "2026-12-08"
+  "aufgenommen": "2026-12-08",
+  "doi": "10.1212/WNL.0000000000218896",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43142456",
@@ -803,7 +1143,13 @@
   "title": "Chronisch-aktive MS-Läsionen zeigen heterogenes Verhalten unter Immuntherapie",
   "sum": "Retrospektive Multizenterstudie an 75 Patienten mit progressiver MS (Behandlung mit Ocrelizumab oder Siponimod) zu Längsverläufen von Paramagnetic-Rim-Läsionen (PRLs) mit 3-T-MRI über bis zu 5 Jahren.",
   "result": "Von 219 PRLs (51% der Patienten) blieben 57,7% stabil, 28,1% vergrößerten sich, 14,3% verkleinerten sich in Durchmessern. Von 29 neuen T2/FLAIR-Läsionen entwickelten 5 (17%) persistierende Paramagnetischrande. Keine signifikanten Unterschiede zwischen Behandlungsgruppen; U-förmige Assoziation zwischen Baseline-Größe und Längsdynamik (p=0,03).",
-  "aufgenommen": "2026-12-08"
+  "aufgenommen": "2026-12-08",
+  "doi": "10.1007/s00415-026-14295-x",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43142252",
@@ -816,7 +1162,12 @@
   "title": "Mobile Schlaganfalleinheiten skalierbar durch Integration in Rettungsdienste",
   "sum": "Konzeptuelle Analyse eines Versorgungsmodells, das Schlaganfall-CT-Diagnostik von Behandlung trennt und mit bestehenden Rettungsdienststrukturen verbindet, um Ressourcenhürden abzusenken.",
   "result": "Das Diagnostic-Focused Mobile-Stroke-Unit-Modell (DF-MSU) kombiniert CT-Bildgebung vor Ort mit EMS-Transportfahrzeugen für diagnosegestützte Behandlung. Dies reduziert Personalanforderungen, operative Komplexität und Rüstungskosten gegenüber konventionellen Mobile-Stroke-Units, bei Beibehaltung der CT-basierten Diagnostik.",
-  "aufgenommen": "2026-12-08"
+  "aufgenommen": "2026-12-08",
+  "doi": "10.1159/cee/acdag004",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43140089",
@@ -829,7 +1180,14 @@
   "title": "Erenumab senkt Medikamentenübergebrauch stärker als Topiramat bei Migräneprophylaxe",
   "sum": "Randomisierte Vergleichsstudie von Erenumab versus Topiramat zur Migräneprophylaxe bei erwachsenen Patienten mit Fokus auf Reduktion der Akutmedikation und Identifikation von Super-Respondern.",
   "result": "Bei Erenumab sanken medikamentenabhängige Patienten von 18,0 % auf 3,5 %, bei Topiramat von 21,9 % auf 10,0 %. Super-Responder (≥75% Reduktion monatlicher Migränetage) traten mit Erenumab häufiger auf (27,0 % vs. 14,8 %, OR 2,12, p<0,001). Mittlere Reduktion der Tage mit Akutmedikation: −3,9 Tage (Erenumab) vs. −2,7 Tage (Topiramat).",
-  "aufgenommen": "2026-12-08"
+  "aufgenommen": "2026-12-08",
+  "doi": "10.1186/s10194-026-02571-0",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Comparative Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43138537",
@@ -842,7 +1200,13 @@
   "title": "Colchicin reduziert Schlaganfallrezidive bei früher Entzündungssuppression",
   "sum": "Sekundäranalyse der CONVINCE-Studie an 2.886 Schlaganfallpatienten zur Assoziation zwischen Colchicin, CRP-Reduktion (28 Tage) und Rezidiv von Schlaganfall oder kardiovaskulären Ereignissen.",
   "result": "Ereignisraten: 11,8 % (Kontrolle), 9,87 % (Colchicin/hohes CRP), 6,72 % (Colchicin/niedriges CRP, p=0,009). Adjustiertes Hazard Ratio für Colchicin mit niedrigem CRP: 0,69 (95%-CI 0,49–0,97, p=0,03). Effekt war robust in Intention-to-Treat-Analyse (HR 0,72, p=0,045).",
-  "aufgenommen": "2026-12-08"
+  "aufgenommen": "2026-12-08",
+  "doi": "10.1212/WNL.0000000000218827",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": []
  },
  {
   "pmid": "43135061",
@@ -855,7 +1219,12 @@
   "title": "Reduzierte Fettsäuren aus Darmflora assoziiert mit MS-Schub und Behinderung",
   "sum": "Prospektive Studie an 17 MS-Patienten bei Erstmanifestation zur Assoziation zwischen fäkalem Butyrat, CSF-Entzündung (IgM) und 18-Monats-Behinderung.",
   "result": "CSF-IgM korrelierte invers mit fäkalem Butyrat (r=−0,673, p=0,003) und dessen relativem Anteil (r=−0,698, p=0,002). CSF-IgM korrelierte mit EDSS nach 18 Monaten (p=0,030), Butyrat mit EDSS-Änderung (p=0,019). Butyrat/IgM-Ratio assoziiert mit Behinderung in beiden Analysen (p=0,021 und p=0,031).",
-  "aufgenommen": "2026-12-08"
+  "aufgenommen": "2026-12-08",
+  "doi": "10.3389/fimmu.2026.2015081",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43133164",
@@ -868,7 +1237,13 @@
   "title": "Cluster-Kopfschmerz überwiegen männlich, Hemikrania-Formen weiblich – deutsche Daten",
   "sum": "Retrospektive Kohortenstudie von 849 deutschen Patienten mit trigemino-autonomen Kopfschmerzsyndromen (Cluster-Kopfschmerz n=722, Hemikrania continua n=60, paroxysmale Hemikrania n=46, SUNCT n=21); demografische und klinische Vergleiche.",
   "result": "Geschlechtsverteilung unterschied sich zwischen Subtypen (p<0,001): Cluster-Kopfschmerz männlich dominiert (75,5%), Hemikrania continua und paroxysmale Hemikrania weiblich dominiert (73,3% und 60,9%). Symptombeginn cluster-spezifisch später für SUNCT/paroxysmale Hemikrania (45,1/45,3 vs. 33,7 Jahre). Chronischer Cluster-Kopfschmerz 24,1% (höher als international).",
-  "aufgenommen": "2026-12-07"
+  "aufgenommen": "2026-12-07",
+  "doi": "10.1186/s10194-026-02600-y",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43132896",
@@ -881,7 +1256,12 @@
   "title": "Intensivere Immuntherapie senkt Sterblichkeit bei MS",
   "sum": "Registerbasierte Studie von 2.292 dänischen MS-Patienten mit Relapse-Remitting-Form, die den Effekt kumulativer Exposition gegenüber verlaufsmodifizierenden Therapien auf die Sterblichkeit untersuchte, unter Kontrolle von immortal time bias und reverse causality.",
   "result": "Nach Kontrolle für Verzerrungen war höhere Behandlungsintensität mit niedrigerer Exzess-Sterblichkeit assoziiert (Hazard Ratio 0,66, 95%-KI 0,49–0,89; p=0,001). Dies steht im Gegensatz zu unangepassten Analysen, die paradox höhere Mortalität bei intensiverer Behandlung zeigten und die Bedeutung rigoroser statistischer Methoden unterstreicht.",
-  "aufgenommen": "2026-12-07"
+  "aufgenommen": "2026-12-07",
+  "doi": "10.1007/s00415-026-14280-4",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43131496",
@@ -894,7 +1274,14 @@
   "title": "Cladribin-Tabletten senken Schubrate bei vorbehandelter schubförmiger MS",
   "sum": "Prospektive europäische Real-World-Studie mit 256 MS-Patienten, die von Erst-Linie-DMT auf Cladribin wechselten; Nachbeobachtung median 24,4 Monate.",
   "result": "Schubrate sank von 1,14 auf 0,04 im Jahr 2 (p<0,0001). Nach 24 Monaten zeigten 4,7% 6-Monats-Behinderungsprogression, gleichviel Verbesserung. Adhärenz über 99%, therapiebedingte Nebenwirkungen bei 20,3% (überwiegend milde Lymphopenie, n=24, 9,4%).",
-  "aufgenommen": "2026-12-07"
+  "aufgenommen": "2026-12-07",
+  "doi": "10.1212/CPJ.0000000000200684",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study",
+   "Clinical Trial, Phase IV"
+  ],
+  "errata": []
  },
  {
   "pmid": "43131460",
@@ -907,7 +1294,12 @@
   "title": "Frühe Laxantien nach Schlaganfall verbunden mit niedrigerer Kurzzeit-Mortalität",
   "sum": "Taiwanische Registerkohorte von Hirninfarkt-Patienten (n=94.235 nach Gewichtung), untersucht Assoziation von Laxantien in den ersten 2 Tagen mit 30-Tage-Mortalität mittels inversem Wahrscheinlichkeits-Weighting.",
   "result": "Laxantieninitiierung verbunden mit niedrigerer Krankenhaus-Mortalität (adj. HR 0,79, 95%-KI 0,76–0,82) und 30-Tage-Mortalität (adj. HR 0,83, 95%-KI 0,77–0,90), nicht aber Gesamt-Mortalität (adj. HR 1,02, 95%-KI 0,99–1,04). Stärkere Effekte bei Frauen, <65 Jahren, mit Thrombolyse.",
-  "aufgenommen": "2026-12-07"
+  "aufgenommen": "2026-12-07",
+  "doi": "10.1212/WNL.0000000000218881",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43131045",
@@ -920,7 +1312,12 @@
   "title": "Niederländische Familien-Biobank mit 830 Demenz-Probanden identifiziert Biomarker-Unterschiede",
   "sum": "Querschnittsstudie der niederländischen DemenTREE-Biobank mit 830 Teilnehmern aus 403 Familien (387 mit MCI oder Demenz, 443 Angehörige/Partner); Blutproben auf Plasma-Biomarker untersucht.",
   "result": "Positive Familienanamnese assoziiert mit MCI/Demenz (OR 1,82, 95%-KI 1,28–2,58; p<0,001). Bei 254 mit Plasma-Biomarkern: Betroffene (Median-Alter 65,5 Jahre) zeigten höhere Werte von GFAP (Fold-Change 1,72), Neurofilament-Light-Chain (1,75) und p-tau217 (2,41; alle p<0,001) vs. Unbetroffene.",
-  "aufgenommen": "2026-12-07"
+  "aufgenommen": "2026-12-07",
+  "doi": "10.1001/jamanetworkopen.2026.47176",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43127404",
@@ -933,7 +1330,12 @@
   "title": "Dementia-Friendly Communities fördern Teilhabe durch Umweltdesign und soziale Interaktion",
   "sum": "Realist-Evaluation in Nordirland mit 10 Beobachtungen an Demenz-Patienten in Communities, 10 Einzelinterviews und vier Online-Fokusgruppen (n=21 Fachkräfte/Freiwillige) zum Mechanismus-Kontext-Ergebnis lokaler demenz-freundlicher Strukturen.",
   "result": "Vier Kontextfaktoren prägen Teilhabe: umweltgerechte Gestaltung (Zugänglichkeit), persönliche Interaktionen (bekanntes Personal), Organisationsverpflichtung und Gemeinschaftsressourcen. Mechanismen: Zuversicht, Zugehörigkeitsgefühl, Beruhigung. Hindernisse: komplexe Umgebungen, Sinnesüberlastung, unzureichendes öffentliches Bewusstsein reduzieren Partizipation.",
-  "aufgenommen": "2026-12-07"
+  "aufgenommen": "2026-12-07",
+  "doi": "10.1186/s12889-026-29079-1",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43128623",
@@ -946,7 +1348,13 @@
   "title": "Migräne und stille Hirninfarkte: Alter ist Hauptrisiko, nicht Anfallstyp",
   "sum": "Retrospektive Beobachtungsstudie von 768 Patienten einer tertiären Kopfschmerzambulanz, davon 378 mit Hirn-MRT und ohne Hirnschlaganfall-Vorgeschichte, zur Identifizierung klinischer Rot-Flaggen für Weißmasse-Läsionen und stille Hirninfarkte.",
   "result": "Weißmasse-Läsionen traten bei 82 Patienten (21,6 %) und stille Hirninfarkte bei 10 (2,6 %) auf. Nach Multivariablenanalyse war nur Alter unabhängig mit Weißmasse-Läsionen assoziiert; Migränecharakteristika, Auratyp und Anfallsfrequenz zeigten keine unabhängige Assoziation.",
-  "aufgenommen": "2026-12-06"
+  "aufgenommen": "2026-12-06",
+  "doi": "10.3389/fneur.2026.2010848",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43127338",
@@ -959,7 +1367,12 @@
   "title": "Niedriges Serumkalzium vorhersagt größere Blutungsvolumina nach Thrombektomie",
   "sum": "Retrospektive Analyse von 139 Patienten mit akutem ischämischen Hirninfarkt, die endovaskulär behandelt wurden, zur Assoziation zwischen Serumkalzium bei Aufnahme und hämorrhagische Transformation sowie deren Volumen 24±12 h nach Intervention.",
   "result": "Hämorrhagische Transformation trat bei 43 Patienten (31 %) auf. Bei Patienten mit HT zeigte niedriges Serumkalzium signifikante inverse Korrelation mit HT-Volumen (ρ = −0,64, p < 0,001); in linearer Regression unabhängig assoziiert (B = −4,263, p = 0,046). HT-Volumen korrelierte mit Mortalität (ρ = 0,68, p < 0,001).",
-  "aufgenommen": "2026-12-06"
+  "aufgenommen": "2026-12-06",
+  "doi": "10.1186/s12883-026-05402-6",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43126474",
@@ -972,7 +1385,12 @@
   "title": "Pflegekosten für Demenz in den USA 2022: 164 Milliarden Dollar, 2050 280 Milliarden",
   "sum": "Prävalenz-basierte Bottom-up-Kostenanalyse informeller Demenzpflege in den USA 2022–2050 unter Nutzung von NHATS-, NSC- und PSID-Daten mit Counterfactual-Löhnen und System-Dynamics-Modellierung für Business-as-usual, demografische und Technologie-Szenarien.",
   "result": "2022 betrugen die jährlichen Opportunitätskosten der informellen Demenzpflege pro Patient durchschnittlich 32.479 $ (95%-UI 28.025–36.932 $), national insgesamt 164,4 Mrd. $ (143,9–186,7 Mrd.). Projektion für 2050: 280,0 Mrd. $ (229,7–342,9 Mrd.). Intervention bei kognitiver Gesundheit oder Technologie-Substitution könnte Kosten senken.",
-  "aufgenommen": "2026-12-06"
+  "aufgenommen": "2026-12-06",
+  "doi": "10.1093/ageing/afag343",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43118430",
@@ -985,7 +1403,12 @@
   "title": "Responsive Neurostimulation bei Lennox-Gastaut-Syndrom: 87 % Responderrate über 3 Jahre",
   "sum": "Retrospektive Kohortenstudie von 15 Kindern und Jugendlichen mit therapierefraktärem Lennox-Gastaut-Syndrom, implantiert mit RNS-System (thalamic, cortical oder kombiniert) zwischen 2018–2024, mit Nachverfolgung bis 37 Monate.",
   "result": "Mediane monatliche Anfallsfrequenz sank von 150 auf Baseline auf 12 bei letzter Nachverfolgung. Bei letzter Nachverfolgung waren 13 von 15 (86,7 %) Responder (≥50 % Anfallsreduktion), 9 (60,0 %) erreichten ≥90 % Reduktion, 1 wurde anfallsfrei. Reduktion signifikant bei 1 Jahr (p = 0,004) und letzter Nachverfolgung (p = 0,003).",
-  "aufgenommen": "2026-12-06"
+  "aufgenommen": "2026-12-06",
+  "doi": "10.3171/2026.9.FOCUS26551",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43118419",
@@ -998,7 +1421,12 @@
   "title": "Endoskopische amygdalohippocampektomie verkürzt OP-Zeit um 36 % bei gleicher Anfallsfreiheit",
   "sum": "Retrospektive Vergleichsstudie von 37 Patienten mit mesialem Temporallappenepilepsy: 24 konventionelle mikroskopische und 13 endoskopische selektive Amygdalohippocampektomien zwischen Juli 2014 und Oktober 2025 mit Nachverfolgung bis Engel-Klassifikation.",
   "result": "Endoskopisch: OP-Dauer 234 min (SD 64), Kraniotomiegröße 5,92 cm² (SD 2,20), Blutverlust 66 ml (SD 49); konventionell: 364 min (SD 87), 29,2 cm² (SD 13), 181 ml (SD 198). Engel-Klasse-IA: 69 % endoskopisch vs. 71 % konventionell (p > 0,99). Komplikationen und Gesichtsfelddefizite nicht unterschiedlich.",
-  "aufgenommen": "2026-12-06"
+  "aufgenommen": "2026-12-06",
+  "doi": "10.3171/2026.9.FOCUS26557",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43084503",
@@ -1011,7 +1439,12 @@
   "title": "Schuppenflechte erhöht Demenzrisiko durch metabolische Dysregulation",
   "sum": "Prospektive Kohortenstudie mit 480.066 UK-Biobank-Teilnehmern, davon 10.904 mit Schuppenflechte, zur Assoziation zwischen Psoriasis und Inzidenz neurologischer Erkrankungen über 14,6 Jahre Nachverfolgung.",
   "result": "Schuppenflechte war mit erhöhtem Risiko für Allgemeindemenz assoziiert (HR 1,17; 95%-KI 1,03–1,33) und vaskulärer Demenz (HR 1,32; 95%-KI 1,04–1,68), nicht aber für Alzheimer oder Parkinson. Metabolomics-Analyse identifizierte über 100 Lipoproteinteilchen und Glukosemetabolismus-Marker mit jeweils 1–5 % Mediationseffekt.",
-  "aufgenommen": "2026-12-06"
+  "aufgenommen": "2026-12-06",
+  "doi": "10.1093/ageing/afag338",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43129444",
@@ -1024,7 +1457,14 @@
   "title": "Personalisierte MS-Therapie: Gen-Marker für bessere Responsvorhersage",
   "sum": "Narrative Review zur Identifikation pharmakogenetischer Marker, die Ansprechen und Toxizität auf Immuntherapien bei MS vorhersagen.",
   "result": "CYP2C9-Haplotypen sind der einzige regulatorisch nutzbare Marker für Siponimod-Dosierung; MAP3K1 und HLA-A*03:01 ermöglichen Prädiktion für Glatiramer-Acetat- und Interferon-β-Response; FCGR3A V158F zeigt Potential für Anti-CD20-Therapien. Integration in klinische Praxis könnte effektivere und sichere Behandlungsstrategien unterstützen.",
-  "aufgenommen": "2026-12-05"
+  "aufgenommen": "2026-12-05",
+  "doi": "10.3389/fimmu.2026.2006956",
+  "pubtype": [
+   "Journal Article",
+   "Review",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "errata": []
  },
  {
   "pmid": "43123355",
@@ -1037,7 +1477,14 @@
   "title": "Hirntrauma und andere Hirnverletzungen erhöhen Parkinson-Risiko erheblich",
   "sum": "Metaanalyse von 71 Studien mit 12 Mio. Teilnehmern zur Assoziation zwischen erworbenen Hirnverletzungen (Trauma, zerebrovaskulär, infektiös) und späterer Parkinson-Erkrankung.",
   "result": "Traumatische Hirnverletzung zeigte stärksten Effekt (OR 1,57; 95%-KI 1,30–1,90); zerebrovaskuläre Hirnverletzung (OR 1,36; 1,23–1,51) und immunbedingte (OR 1,35; 1,16–1,58) waren ebenfalls signifikant assoziiert. Effekt persistent über alle Verletzungstypen, was auf überlappende pathologische Mechanismen hindeutet.",
-  "aufgenommen": "2026-12-05"
+  "aufgenommen": "2026-12-05",
+  "doi": "10.1007/s00415-026-14296-w",
+  "pubtype": [
+   "Systematic Review",
+   "Journal Article",
+   "Meta-Analysis"
+  ],
+  "errata": []
  },
  {
   "pmid": "43121315",
@@ -1050,7 +1497,12 @@
   "title": "Motorische Imagination bei Parkinson: wirksam auch bei schweren Symptomen",
   "sum": "Online-Befragung von Patienten mit Parkinson zu Fähigkeit vivider motorischer Bildvorstellung und deren Assoziation mit motorischer Symptomschwere, Depression und bisheriger Erfahrung.",
   "result": "Keine signifikante Beziehung zwischen Bildvividität und Schwere motorischer Symptome, Depression oder musikalisch-sportlicher Fähigkeit. 78,5 % berichteten frühere Nutzung ähnlicher Techniken, 82,5 % interessiert an mehr Information. Visuelle Imagination signifikant lebhafter als kinästhetisch.",
-  "aufgenommen": "2026-12-05"
+  "aufgenommen": "2026-12-05",
+  "doi": "10.3389/fneur.2026.1985533",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43120401",
@@ -1063,7 +1515,13 @@
   "title": "Spät-Thrombektomie (6–24 h) erhöht Hirndödem-Risiko nicht",
   "sum": "Vergleich von 120 Patienten mit Spät-Fenster EVT (6–24 h) versus 360 mit Früh-Fenster EVT (<6 h) zur malignen zerebralen Ödem-Häufigkeit nach akutem Verschluss.",
   "result": "Maligne Hirndödem-Inzidenz 24,2 % (Spät) vs. 21,4 % (Früh), p=0,611; nicht signifikant. Multivariat: Spät-EVT nicht assoziiert mit MCE (OR 1,072; p=0,114). Ergebnis konsistent über Subgruppen (Alter, Cardioembolie, NIHSS, ASPECTS).",
-  "aufgenommen": "2026-12-05"
+  "aufgenommen": "2026-12-05",
+  "doi": "10.1186/s12883-026-05368-5",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43120270",
@@ -1076,7 +1534,12 @@
   "title": "Anfallsleiden auf dem Land: Pflegende verlassen sich auf Eigenresilienz, brauchen aber Systemunterstützung",
   "sum": "Qualitative Studie mit 60 Interviews bei Familien-Pflegenden von Patienten mit Anfallsleiden im ländlichen Südafrika zu Bewältigungsstrategien und verfügbaren Hilfsangeboten.",
   "result": "Sechs Themen identifiziert: emotionale/psychologische Bewältigung, Familien- und Gemeindestützung, religiöse Bewältigung, finanzielle Belastung, begrenzte Fachkenntnisse und Barrieren. Pflegende stützen sich hauptsächlich auf informelle Netzwerke; Stigma und Wissenslücken behindern effektive Bewältigung. Stärkung disability-inklusiver Systeme essentiell.",
-  "aufgenommen": "2026-12-05"
+  "aufgenommen": "2026-12-05",
+  "doi": "10.1186/s12913-026-15582-z",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43114423",
@@ -1089,7 +1552,13 @@
   "title": "Personzentrierte Diagnostik bei Demenz: Lücken zwischen Konzept und Praxis",
   "sum": "Scoping Review von 23 Studien zu Strategien für personzentrierte Versorgung während der diagnostischen Reise bei Demenz.",
   "result": "Nur 52,2 % der Studien nutzten etablierte theoriegestützte Rahmenwerke; relational Aspekte (Informationsaustausch, Beziehungsaufbau) wurden priorisiert, während geteilte Entscheidungsfindung und Unterstützung nach der Diagnose unterrepräsentiert waren. Lücken zeigten sich bei Screening, Erkennung und post-diagnostischer Unterstützung sowie fehlende Integration von Patienten und Betreuten in Empfehlungsentwicklung.",
-  "aufgenommen": "2026-12-05"
+  "aufgenommen": "2026-12-05",
+  "doi": "10.1186/s12913-026-15544-5",
+  "pubtype": [
+   "Journal Article",
+   "Scoping Review"
+  ],
+  "errata": []
  },
  {
   "pmid": "43128625",
@@ -1102,7 +1571,14 @@
   "title": "Adaptive Tiefenhirnstimulation bei Parkinson besser als konventionell – Meta-Analyse",
   "sum": "Systematische Übersichtsarbeit und Meta-Analyse von 7 Studien (5 für Meta-Analyse) zum Vergleich von adaptiver (aDBS) versus konventioneller (cDBS) Subthalamus-Stimulation bei Morbus Parkinson.",
   "result": "aDBS war mit statistisch signifikant besseren motorischen Scores assoziiert (mittlere Differenz -2,74 UPDRS-III-Punkte, 95%-KI -5,20 bis -0,29; p=0,03), heterogenitätsbereinigt (I²=63%). Sensitivitätsanalyse der 4 Crossover-Studien zeigte ähnliche Richtung, war aber nicht statistisch signifikant (MD -3,07; p=0,06). Einzelstudien berichteten über niedrigere Stimulationsenergien bei aDBS; Sicherheitsvergleich unklar.",
-  "aufgenommen": "2026-12-04"
+  "aufgenommen": "2026-12-04",
+  "doi": "10.3389/fneur.2026.1901108",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "errata": []
  },
  {
   "pmid": "43127896",
@@ -1115,7 +1591,12 @@
   "title": "Levetiracetam bevorzugt bei älteren Anfallskranken – niederländische Versicherungsdaten",
   "sum": "Retrospektive Auswertung der niederländischen Versicherungsdatenbank (Vektis) zur Häufigkeit und Auswahl von Antiepileptika bei 8728 Patienten über 50 Jahren mit neudiagnostiziertem Anfallsleiden.",
   "result": "Von 3583 Patienten mit monotherapeutischer Behandlung erhielten 53% Levetiracetam und 30% Valproinsäure; die Gruppe war zu 42,5% weiblich und im Median 70 Jahre alt. Frauen hatten kürzere Abstände zwischen Verordnungen als Männer, Patienten ab 70 Jahren erhielten niedrigere Tagesdosen. Enzymmodulatoren wurden trotz kardiovaskulärer Komorbiditäten häufig verordnet; kein signifikanter Zusammenhang zwischen enzymmodulierenden Antiepileptika und nachfolgender Lipidsenker-Verordnung.",
-  "aufgenommen": "2026-12-04"
+  "aufgenommen": "2026-12-04",
+  "doi": "10.1002/brb3.71987",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43127333",
@@ -1128,7 +1609,12 @@
   "title": "Frühe Rehabilitation nach Schlaganfall: Rollenübergang unterstützt Erfolg",
   "sum": "Qualitative Studie mit 26 Schlaganfall-Patienten (Admission <2 Wochen post-Insult) in China; Face-to-Face-Interviews, phänomenologische Analyse nach Colaizzi zur Erkundung von Erfahrungen und Erwartungen bei früher Rehabilitation.",
   "result": "Vier distinkte rollengebundene Zustände identifiziert: (1) ineffektive Rollentransformation, (2) verzögerte Rollentransformation, (3) Rollenadaptation, (4) Rollenintegration. Kernerkenntnis: Frühe, gezielte Unterstützung der Rollentransformation kann glatte Einleitung früher Rehabilitation, erhöhte Effizienz und reduzierte Behinderungsraten ermöglichen.",
-  "aufgenommen": "2026-12-04"
+  "aufgenommen": "2026-12-04",
+  "doi": "10.1186/s12883-026-05381-8",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43125580",
@@ -1141,7 +1627,12 @@
   "title": "Veränderte Darmflora bei pädiatrischer MS – Fall-Kontroll-Studie aus Italien",
   "sum": "Fall-Kontroll-Studie mit 109 Kindern und Jugendlichen mit MS und 64 gesunden Kontrollen aus dem italienischen PEDIGREE-Kohort: 16S-rRNA-Sequenzierung der Stuhlfloра zur Analyse von Microbiom-Unterschieden.",
   "result": "Signifikant geringere α-Diversität bei Kindern mit MS (Shannon p=0,025, Simpson p=0,011); β-Diversität unterschied sich zwischen Patienten und Kontrollen (p=0,008) und über Behandlungsgruppen hinweg (p=0,001). Fünf Genera assoziiert mit Erkrankungsstatus: Clostridium innocuum, Faecalitalea und Ruminococcus gnavus in MS erhöht; Eubacterium ventriosum und Gemmiger in Kontrollen und behandelten Patienten erhöht (Hinweis auf therapieinduzierte Wiederherstellung).",
-  "aufgenommen": "2026-12-04"
+  "aufgenommen": "2026-12-04",
+  "doi": "10.1212/NXI.0000000000200677",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43121444",
@@ -1154,7 +1645,14 @@
   "title": "Tai Chi und Liu Zi Jue: wirksam nach Schlaganfall bei unterschiedlichen Outcomes",
   "sum": "Netzwerk-Meta-Analyse von 18 randomisierten kontrollierten Studien mit 1188 Schlaganfall-Patienten zu vier Körper-Geist-Übungen (Tai Chi, Yoga, Liu Zi Jue, Ba Duan Jin) versus Kontrolle oder konventionelle Rehabilitation.",
   "result": "Tai Chi rangierte höchst für Unterschenkel-Funktion (Hedges g=-0,63, 95%-KI [-1,37; 0,11]) und Aktivitäten des täglichen Lebens (g=-1,13, 95%-KI [-1,69; -0,56]). Liu Zi Jue rangierte höchst für kognitive Funktion (g=-4,10, 95%-KI [-7,34; -0,87]). Exploratorische Dosis-Wirkungsanalysen deuteten auf nonlineare Assoziationen hin: optimale Sitzungsdauer ca. 45 Min für Unterschenkel-Funktion, 28 Min für kognitiv, 44 Min für ADL.",
-  "aufgenommen": "2026-12-04"
+  "aufgenommen": "2026-12-04",
+  "doi": "10.3389/fneur.2026.1874788",
+  "pubtype": [
+   "Journal Article",
+   "Network Meta-Analysis",
+   "Systematic Review"
+  ],
+  "errata": []
  },
  {
   "pmid": "43099935",
@@ -1167,7 +1665,13 @@
   "title": "Netzwerk-Neurologie: Clinical Connectome aggregiert Daten von über 7000 Patienten",
   "sum": "Europäisches Forschungskonsortium (EBRAINS 2.0) entwickelt eine Plattform zur Integration von multimodaler Neuroimaging und klinischen Daten, um Stroke, Parkinson und Gliome als Netzwerkerkrankungen zu modellieren.",
   "result": "Über 7000 Patienten aus europäischen Institutionen mit harmonisierten Datenprotokollen erfasst (Delphi-Konsensus mit Europäischer Akademie für Neurologie). Platform für Human Imaging ermöglicht GDPR-konforme Datenverwaltung. Ziel: Grundlagen für netzwerkbasierte Präzisions-Neurologie.",
-  "aufgenommen": "2026-12-04"
+  "aufgenommen": "2026-12-04",
+  "doi": "10.1111/ene.70783",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": []
  },
  {
   "pmid": "43125586",
@@ -1180,7 +1684,12 @@
   "title": "Schlaganfall erhöht Demenzrisiko dauerhaft um 37 bis 129 Prozent",
   "sum": "Bevölkerungsstudie aus Ontario mit 153.415 Schlaganfallpatienten und Kontrollen (2002–2020) zur zeitlichen Entwicklung des Post-Schlaganfall-Demenz-Risikos.",
   "result": "5-Jahres-Demenzinzidenz sank von 4,04 auf 3,17 pro 100 Personenjahre (−21,5 %, p < 0,001), aber das Excess Risk (Hazard Ratio nach Schlaganfall vs. Kontrollen) blieb konstant: 1-Jahr-Follow-up HR 2,29, 5-Jahre HR 1,37. Die sinkende absolute Inzidenz betraf beide Gruppen gleich – das erhöhte Schlaganfallrisiko für Demenz persistiert trotz verbesserter Schlaganfallbehandlung.",
-  "aufgenommen": "2026-12-03"
+  "aufgenommen": "2026-12-03",
+  "doi": "10.1212/WNL.0000000000218888",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43124246",
@@ -1193,7 +1702,12 @@
   "title": "Natriumkanalblocker senken Demenzrisiko bei später Epilepsie um 27 Prozent",
   "sum": "Zielversuchssimulation (Target Trial Emulation) mit globalen Real-World-Daten von über 75 Millionen Erwachsenen ≥55 Jahre zur Bewertung des Demenzrisikos unter verschiedenen Anfallsmedikamenten bei später ungeklärter Epilepsie.",
   "result": "Natriumkanalblocker zeigten gegenüber Levetiracetam/Brivaracetam HR 0,73 (95%-KI 0,61–0,88, p = 0,001) für alle Demenzen und HR 0,66 (95%-KI 0,49–0,88, p = 0,005) für Alzheimer-Demenz. Effekt repliziert in treatment-naiver Gruppe, Down-Syndrom-Kohorte und externem NACC-Datensatz. Einzelne Wirkstoffe (Phenytoin, Carbamazepin, Lamotrigin) zeigten divergente Profile.",
-  "aufgenommen": "2026-12-03"
+  "aufgenommen": "2026-12-03",
+  "doi": "10.1126/scitranslmed.aeh1371",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43121300",
@@ -1206,7 +1720,13 @@
   "title": "Milde Hypothermie bei Thrombektomie senkt Verschlechterung in 90 Tagen um 68 Prozent",
   "sum": "Randomisierte Studie mit 73 Patienten (MCA-M1-Verschluss): Milde Schädelhypothermie + kalte Kochsalz-Infusion während Thrombektomie vs. Standard-EVT, gemessen an NIHSS, mRS und neurologischer Verschlechterung.",
   "result": "Tag-4-NIHSS-Score 9,65 ± 6,03 (Hypothermie) vs. 13,06 ± 6,88 (Kontrolle, p = 0,027). Effektive Behandlung Tag 4: 81,1 % vs. 47,2 % (p = 0,002). Neurologische Verschlechterung 90-Tage: 8,3 % vs. 27,8 % (p = 0,028). mRS-Score Tag 90 ähnlich (p = 0,651). Keine signifikanten Unterschiede in S100β/NSE, keine zusätzlichen Komplikationen.",
-  "aufgenommen": "2026-12-03"
+  "aufgenommen": "2026-12-03",
+  "doi": "10.3389/fneur.2026.1931957",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": []
  },
  {
   "pmid": "43120143",
@@ -1219,7 +1739,12 @@
   "title": "Tandemstand und 360°-Drehung diagnostizieren Sturzrisiko-Subtyp bei Parkinson zuverlässig",
   "sum": "Querschnittsstudie mit 45 Parkinson-Patienten: Validierung einfacher klinischer Balance-Tests zur Unterscheidung der Postural-Instability-Gait-Disorder-(PIGD)-Subtype vom Tremor-Dominant-Typ, letzterer mit höherem Sturzrisiko.",
   "result": "Längere Tandemstand-Dauer (< 20 s) zeigte OR 0,87 pro Sekunde für PIGD (p = 0,016); längere 360°-Drehzeit (> 6,5 s) OR 2,02 pro Sekunde für PIGD (p < 0,01). AUC für Tandemstand 86,6 %, für 360°-Drehung 88,0 %, kombiniert 91,4 %. Test identifiziert Patienten mit hohem Sturzrisiko für gezielte Therapie.",
-  "aufgenommen": "2026-12-03"
+  "aufgenommen": "2026-12-03",
+  "doi": "10.1007/s10072-026-09570-8",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43119496",
@@ -1232,7 +1757,12 @@
   "title": "24-Stunden-Modell prognostiziert Beatmungs- oder Institutionalisierungsbedarf nach Hirnblutung",
   "sum": "Retrospektive Entwicklung und interne Validierung eines Screening-Modells aus 1.166 überlebenden Patienten mit Hirnblutung auf ICU zur frühen Erkennung komplexer Entlassungsübergänge innerhalb 24 h nach Aufnahme.",
   "result": "Composite Outcome (Beatmung oder Institutionalisierung) 17,2 %. Random-Forest-Modell: AUC 0,754 (95%-KI 0,694–0,806), Brier-Score 0,131. Sensitivität 85 %, Spezifität 59,7 % beim explorativen Schwellenwert 0,183. Modell identifizierte 168 Patienten als Risiko (117 falsch-positiv, 9 Fälle übersehen). Externe und prospektive Validierung erforderlich.",
-  "aufgenommen": "2026-12-03"
+  "aufgenommen": "2026-12-03",
+  "doi": "10.1016/j.apnr.2026.152169",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43114463",
@@ -1245,7 +1775,12 @@
   "title": "Fettquellen-Verhältnis 0,9 (Tier:Pflanze) minimiert Demenzrisiko, besonders bei APOE-ε4",
   "sum": "Prospektive Kohortenstudie mit 97.765 UK-Biobank-Teilnehmern zur nicht-linearen Assoziation von Fettkomposition und Demenzinzidenz, integriert genetische Anfälligkeit und Metabolit-Profile.",
   "result": "Fett-Verhältnis Tier:Pflanze zeigte U-förmige Kurve (p_FDR = 0,011), Minimum bei Ratio 0,9. APOE-ε4-Träger im untersten Quartil (Ratio < 0,74): HR 3,88 (95%-KI 3,00–5,00). Very-Low-Density-Lipoprotein-Metabolite identifiziert als Mediatoren. Präzisions-Ernährung je nach Genotyp empfohlen.",
-  "aufgenommen": "2026-12-03"
+  "aufgenommen": "2026-12-03",
+  "doi": "10.1186/s12937-026-01386-8",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43118224",
@@ -1258,7 +1793,12 @@
   "title": "Morbus Parkinson: Individuell angepasste, stadiumgerechte Informationen verbessern Selbstmanagement",
   "sum": "Schwedische Fokusgruppen und Einzelinterviews mit 19 Morbus-Parkinson-Patienten in verschiedenen Erkrankungsstadien zu ihren Informationsbedürfnissen und Anforderungen an Patienteninformation.",
   "result": "Leitsatz: „Individuell angepasste und leicht zugängliche Information unterstützt Selbstmanagement im Alltag.",
-  "aufgenommen": "2026-12-02"
+  "aufgenommen": "2026-12-02",
+  "doi": "10.1371/journal.pone.0363882",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43118070",
@@ -1271,7 +1811,12 @@
   "title": "Schwarze und afrikanische Bevölkerungsgruppen: 30-Jahre Trend mit verdoppelter Schlaganfallrate",
   "sum": "Bevölkerungsbasierte Registerauswertung von 7.726 Schlaganfallpatienten in Südlondon (1995–2024) mit Analyse ethnischer Unterschiede und Einfluss von Deprivation auf die Inzidenztrends.",
   "result": "Schlaganfallrate sank von 1995–1999 bis 2005–2009 um 28 %, stieg aber 2020–2024 um 17 % auf 152,7 pro 100.000 Personenjahre an. Schwarzafrikanische (IRR 2,40, 95%-CI 2,11–2,73) und schwarzkaribische (IRR 1,92, 95%-CI 1,65–2,23) Gruppen hatten etwa doppelt so hohe Raten wie weiße Bevölkerung. Dieser Anstieg konzentriert sich auf schwarze Bevölkerungsgruppen, während er in weißer Bevölkerung sank.",
-  "aufgenommen": "2026-12-02"
+  "aufgenommen": "2026-12-02",
+  "doi": "10.1371/journal.pmed.1004896",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43117448",
@@ -1284,7 +1829,12 @@
   "title": "Schwindel in der Notaufnahme: Schlaganfall-Underdetection bei fehlender Neurologenkonsultation",
   "sum": "Polnische Notaufnahme analysierte 3.516 Patienten mit Schwindel/Schwindsucht (April 2025–Juni 2026): Häufigkeit neurologischer Konsultationen, Folgediagnosen und Rückkehren mit Schlaganfall-Codes nach Entlassung ohne Fachkonsultation.",
   "result": "Von 1.987 Patienten ohne Neurologenkonsultation kehrten 3 (0,15%, 95%-CI 0,05–0,44%) mit I60–I64-Code zurück, 1 (0,05%, 95%-CI 0,01–0,28%) mit bestätigtem ischämischen Schlaganfall. Von 42 Patienten mit finaler Schlaganfalldiagnose hatten 7 (16,7%, 95%-CI 8,3–30,6%) keinen Schlaganfall- oder TIA-Code in der ED-Dokumentation.",
-  "aufgenommen": "2026-12-02"
+  "aufgenommen": "2026-12-02",
+  "doi": "10.1007/s10072-026-09592-2",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43116770",
@@ -1297,7 +1847,12 @@
   "title": "Lebensstiländerung verhindert Demenz kosteneffektiv und reduziert kardiovaskuläre Ereignisse",
   "sum": "Lebenszyklus-Markov-Modell der finnischen FINGER-Studie zur Kosteneffektivität multidimensionaler Lebensstiländerung in kognitiv gefährdeter älterer Bevölkerung mit Integration kardiovaskulärer Ereignisse.",
   "result": "Intervention dominant: Kostenersparnis 69.083 SEK pro Person, Gewinn 0,11 QALYs. Bei 100.000 Personen: 827 Demenzkälle verhindert, 4.981 kardiovaskuläre Ereignisse und 5.310 Schlaganfälle vermieden. Zusätzlich 0,21 demenzfreie, 0,71 kardiovaskulärfreie und 0,58 schlaganfallfreie Jahre pro Person.",
-  "aufgenommen": "2026-12-02"
+  "aufgenommen": "2026-12-02",
+  "doi": "10.1002/alz.71958",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43115679",
@@ -1310,7 +1865,14 @@
   "title": "MS-Therapie: Cladribin-Tabletten sicherer als Anti-CD20 bei Infektionsrisiko",
   "sum": "Systematische Literaturübersicht von 43 Studien (16.729 MS-Patienten) zum Vergleich von Anti-CD20-Therapien und Cladribin-Tabletten bezüglich Hypogammaglobulinämie und Infektionsrisiko.",
   "result": "Cladribin: <2,0 % Hypogammaglobulinämie, 0,52 % ernsthafte Infektionen. Anti-CD20-Therapien: Ofatumumab 2,7 % (0,38 % Infektionen), Ocrelizumab 1,5–19,8 % (0,80 % Infektionen), Rituximab 0–44 % (0,36 % Infektionen). Heterogenität zwischen Studien verhindert definitive Schlussfolgerungen; prospektive head-to-head-Trials erforderlich.",
-  "aufgenommen": "2026-12-02"
+  "aufgenommen": "2026-12-02",
+  "doi": "10.3389/fneur.2026.1967033",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Comparative Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43114441",
@@ -1323,7 +1885,12 @@
   "title": "Entwicklungs- und epileptische Enzephalopathien: Schwere Belastung von Kindern und Familien",
   "sum": "Italienische Querschnittsuntersuchung von 100 Kindern mit Entwicklungs- und/oder epileptischen Enzephalopathien und ihren Betreuern zur gesundheitsbezogenen Lebensqualität mittels PedsQL und Prädiktoren verminderter Lebensqualität.",
   "result": "Patientenlebensqualität am stärksten in Kognition (16,7/100) und Exekutivfunktion (25,0/100) beeinträchtigt. Therapieresistente Epilepsie unabhängig assoziiert mit niedrigerer Patientenlebensqualität (p<0,05). Familienlebensqualität besonders in Sorge (35/100) und täglichen Aktivitäten (41,7/100) belastet; Intensivpflege (b=−12,2, p=0,004) unabhängig mit niedrigerer Familienlebensqualität assoziiert.",
-  "aufgenommen": "2026-12-02"
+  "aufgenommen": "2026-12-02",
+  "doi": "10.1186/s13052-026-02331-5",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43111471",
@@ -1336,7 +1903,14 @@
   "title": "Opicapone reduziert OFF-Phasen und verbessert Lebensqualität bei Parkinson",
   "sum": "Europäische Expertengruppe bewertet Evidenz und praktische Anwendung von Opicapone, einem COMT-Hemmer, zur Behandlung von motorischen Fluktuationen bei Parkinson-Patienten.",
   "result": "Opicapone zeigt robuste Wirksamkeit und Sicherheit bei der Reduktion von OFF-Zeit und Verbesserung der Lebensqualität; frühe und proaktive Behandlung unterstützt personalisierte Strategien und optimale Langzeitergebnisse.",
-  "aufgenommen": "2026-12-01"
+  "aufgenommen": "2026-12-01",
+  "doi": "10.1007/s00415-026-14220-2",
+  "pubtype": [
+   "Journal Article",
+   "Practice Guideline",
+   "Review"
+  ],
+  "errata": []
  },
  {
   "pmid": "43111239",
@@ -1349,7 +1923,13 @@
   "title": "Neurochirurgie sicherer als Endovaskulär bei rupturierten Hirnmalformationen",
   "sum": "Niederländische Multizenterstudie vergleicht Mortalität und Schlaganfallrate nach Neurochirurgie versus endovaskularer Therapie rupturierter intrazerebraler arteriovenöser Malformationen.",
   "result": "Periprozedural Sterblichkeit/Schlaganfall: Neurochirurgie 11,6% vs. Endovaskulär 29,9%; komplette Obliteration: Neurochirurgie 89,1% vs. Endovaskulär 74,4%. Höhere Komplikationsrate unter Endovaskulär bei unfavorierbaren Malformationsmerkmalen.",
-  "aufgenommen": "2026-12-01"
+  "aufgenommen": "2026-12-01",
+  "doi": "10.1093/esj/aakag152",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43111238",
@@ -1362,7 +1942,12 @@
   "title": "Zwei Drittel der kognitiven Defizite nach Schlaganfall sind neu entstanden",
   "sum": "Italienische Studie unterscheidet präexistente von neu aufgetretenen kognitiven Beeinträchtigungen bei Schlaganfallüberlebenden und deren klinische Prädiktoren in der Akutphase.",
   "result": "Von 328 Patienten: 24,4% präexistente, 43% neu aufgetretene kognitive Beeinträchtigung. Niedrigere Montreal-Cognitive-Assessment-Scores (OR 0,77) und höheres Alter (OR 1,04) assoziiert mit Neuentwicklung; präexistente mit größerer Hirnatro­phie.",
-  "aufgenommen": "2026-12-01"
+  "aufgenommen": "2026-12-01",
+  "doi": "10.1093/esj/aakag154",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43108611",
@@ -1375,7 +1960,13 @@
   "title": "Transkranielle Magnetstimulation mit Hebbian-Plastizität verbessert Armfunktion nach Schlaganfall",
   "sum": "Explorative chinesische RCT mit 45 Schlaganfallpatienten mit schwerer Armlähmung vergleicht drei transkranielle Magnetstimulationsprotokolle (Inhibition vs. Exzitation kontralateral vs. kortikokortikal gekoppelt) für motorische Erholung.",
   "result": "Nach 10 Sitzungen: ccPAS-Gruppe zeigt signifikante Zunahme FMA-UE (p=0,003) und Modified Barthel Index (p=0,017); keine signifikanten Unterschiede zwischen Gruppen; veränderte funktionale Konnektivität in prämotorischem und thalamischem Netzwerk.",
-  "aufgenommen": "2026-12-01"
+  "aufgenommen": "2026-12-01",
+  "doi": "10.1002/brb3.71966",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": []
  },
  {
   "pmid": "43108462",
@@ -1388,7 +1979,12 @@
   "title": "Sechs-Protein-Signatur prognostiziert kognitive Beeinträchtigung nach Schlaganfall",
   "sum": "Prospektive chinesische Kohortenstudie mittels Massenspektrometrie zur Identifikation von Serum-Proteinmarkern in der Akutphase, die post-stroke kognitive Beeinträchtigung voraussagen.",
   "result": "Bei 130 Patienten: Sechs-Protein-Signatur (DSG1, TNN, TUFM, ST3GAL6, RNPEP, THBS4) zeigt AUC 0,819 für 3-Monats-PSCI; Risikoscore assoziiert mit 1-Jahres-Verschlechterung (OR 1,44, p=0,005).",
-  "aufgenommen": "2026-12-01"
+  "aufgenommen": "2026-12-01",
+  "doi": "10.1002/cns.71279",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43108223",
@@ -1401,7 +1997,14 @@
   "title": "Rückfall-Risiko 42% im Jahr nach Natalizumab-Abbruch bei MS",
   "sum": "Systematische Übersichtsarbeit und Metaanalyse zu Natalizumab-Dosierungsstrategien und Rezidivrisiko nach Therapiebeendigung bei schubförmig-remittierender Multipler Sklerose.",
   "result": "28 Studien (n=47.987): Pooled Rückfallrisiko innerhalb 12 Monaten nach Abbruch 41,7% (95%CI 30,6-53,6%); kein konsistenter Unterschied zwischen Standard- und erweitertem Dosierungsintervall; PML-Risiko nicht unterschiedlich (RR 0,70, 95%CI 0,20-2,54).",
-  "aufgenommen": "2026-12-01"
+  "aufgenommen": "2026-12-01",
+  "doi": "10.1007/s10072-026-09579-z",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "errata": []
  },
  {
   "pmid": "43106633",
@@ -1414,7 +2017,12 @@
   "title": "Schlafqualität und Schlaganfallrisiko: Genetische Anfälligkeit modifiziert Prävention",
   "sum": "Prospektive Kohortenstudie mit 11.574 Teilnehmern aus China und 485.014 aus UK zu Schlafmustern und Hirninfarktrisiko.",
   "result": "Restless sleep erhöhte Schlaganfallrisiko (HR 1,22; 95%-KI 1,00-1,48). Im UK Biobank zeigte sich bei armen Schlafmustern erhöhtes Risiko (HR 1,29; 95%-KI 1,16-1,44). Kombiniert mit hohem genetischem Risiko: HR 2,09-2,11. Schlafhygiene und genetische Prädisposition wirken synergistisch auf Schlaganfallrisiko.",
-  "aufgenommen": "2026-11-30"
+  "aufgenommen": "2026-11-30",
+  "doi": "10.1186/s12889-026-30082-9",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43106589",
@@ -1427,7 +2035,14 @@
   "title": "Anfallsleiden bei Alzheimer-Demenz: Prävalenz 6,4 % in klinischen Kohorten",
   "sum": "Systematische Übersicht mit Metaanalyse von 11 Studien mit 74.338 Alzheimer-Patienten zu Anfallshäufigkeit.",
   "result": "Gepoolte Prävalenz komorbider Epilepsie 6,41 % (95%-PI 0,58-44,36 %). In großen Kohorten (≥1.000 Patienten) nur 2,06 % ohne Heterogenität, in kleineren Kliniken 11,35 %. Drei Kohorten zeigten Anfallsinzidenz nach AD-Diagnose 0,91-6,90 %. Anfallsereignisse rechtfertigen Epilepsie-Diagnostik nach Ausschluss akuter Anfallsauslöser.",
-  "aufgenommen": "2026-11-30"
+  "aufgenommen": "2026-11-30",
+  "doi": "10.1007/s00415-026-14282-2",
+  "pubtype": [
+   "Systematic Review",
+   "Journal Article",
+   "Meta-Analysis"
+  ],
+  "errata": []
  },
  {
   "pmid": "43106382",
@@ -1440,7 +2055,14 @@
   "title": "Hochintensive Lasertherapie bei Schlaganfall-Schulterschmerz: Trend ohne Signifikanz",
   "sum": "Metaanalyse von 6 randomisierten Kontrolltests mit 197 Patienten zu Lasertherapie gegen hemiplegische Schulterschmerzen.",
   "result": "Lasertherapie plus konventionelle Therapie zeigte Trend zu stärkerer Schmerzreduktion (SMD -1,69; 95%-KI -3,44 bis 0,05; p=0,06), erreichte aber keine statistische Signifikanz. Sensitivitätsanalyse nach Ausschluss verzerrter Studie: p=0,004. Verbesserungen in Schulterfunktion und Beweglichkeit, aber zwischen Gruppen nicht signifikant. Evidenzsicherheit sehr niedrig.",
-  "aufgenommen": "2026-11-30"
+  "aufgenommen": "2026-11-30",
+  "doi": "10.1007/s10103-026-05116-8",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "errata": []
  },
  {
   "pmid": "43105219",
@@ -1453,7 +2075,13 @@
   "title": "Trigemin-autonome Kopfschmerze: Kardiovaskuläre Beteiligung häufiger als angenommen",
   "sum": "Narrative Übersichtsarbeit zu kardiovaskulären autonomen Manifestationen bei trigemino-autonomen Kopfschmerzsyndromen (Clusterkopfschmerz, Paroxysmale Hemikranie, SUNCT/SUNA).",
   "result": "Kardiovaskuläre autonome Manifestationen treten bei TAC-Patienten häufiger auf als in der Praxis erkannt. Zentrale und periphere Mechanismen involvieren Hirnstamm-Trigeminusreflexe und autonome Modulatoren. Blutdruckschwankungen, Herzrhythmusstörungen und Vasomotoreffekte können mit Kopfschmerzen koordinieren. Behandlungen wie Venlafaxin und Neuropeptid-Y-Antagonisten können autonome Symptome beeinflussen. Klinische Erkennung relevanter autonomer Züge kann Diagnose und Management verbessern.",
-  "aufgenommen": "2026-11-30"
+  "aufgenommen": "2026-11-30",
+  "doi": "10.3389/fneur.2026.1998486",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": []
  },
  {
   "pmid": "43104530",
@@ -1466,7 +2094,14 @@
   "title": "Virtuelle Realität nach Schlaganfall: Effekte auf Alltag unklar, Depressionen möglich vermindert",
   "sum": "Netzwerk-Metaanalyse von 21 randomisierten Kontrolltests zur Wirksamkeit verschiedener VR-Interventionen auf Aktivitäten des täglichen Lebens, Depression und Angst bei Schlaganfallpatienten.",
   "result": "VR-basierte kognitive Spiele zeigten exploratorische Evidenz für Verbesserung alltäglicher Aktivitäten. VR-Teamtherapie zeigte Potential zur Depressionssymptom-Linderung, aber nur eine Studie unterstützte dies. Keine signifikanten Verbesserungen bei Angst (5 Studien, sehr niedrige Evidenzsicherheit). Metaregressionsanalysen zeigten keine Zusammenhänge mit Alter, Land, Dauer oder VR-Immersionsgrad. Weitere hochwertige vergleichende Studien erforderlich.",
-  "aufgenommen": "2026-11-30"
+  "aufgenommen": "2026-11-30",
+  "doi": "10.1186/s12984-026-02205-1",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Network Meta-Analysis"
+  ],
+  "errata": []
  },
  {
   "pmid": "43074875",
@@ -1479,7 +2114,12 @@
   "title": "Automatisierte MRI-Oberflächenanalyse erkennt Hirnatrophie bei Schläfenlappen-Epilepsie",
   "sum": "Pilot-Bildgebungsstudie mit 41 Anfallspatienten mit Hippocampus-Sklerose und 41 Kontrollen mittels automatisierter FreeSurfer-basierter Oberflächenanalyse der Grauweiß-Übergänge.",
   "result": "Betroffene Seite zeigte reduzierte Weiß-Matter-Kontraste im Temporal-Pol (1-2 mm: z=-0,581, p=0,001; 2-3 mm: z=-0,753, p<0,001). Morphologische Unterschiede korrelierten nicht mit Bildgebungsbefunden. Machine Learning zeigte Informationswert auf Patienten-Ebene, aber keine Klassifikationsverbesserung gegenüber einfachen Markern. Automatisierte Verfahren ermöglichen interpretierbare Phänotypisierung.",
-  "aufgenommen": "2026-11-30"
+  "aufgenommen": "2026-11-30",
+  "doi": "10.3389/fneur.2026.1973423",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43105591",
@@ -1492,7 +2132,14 @@
   "title": "Immunzellkomposition in Thromben prognostiziert Schlaganfall-Outcome",
   "sum": "Substudie der niederländischen MR CLEAN-NO IV-Studie untersuchte die Immunzellzusammensetzung in endovaskulär geholten Thromben (n=56) und deren Assoziation mit 90-Tage-Funktionsergebnis und Schlaganfallätiopathie.",
   "result": "Höhere CD3+ und Congo Red+ Zelldichte waren unabhängig assoziiert mit günstigem 90-Tage-Funktionsergebnis (mRS 0-2) mit Odds Ratio 0,37 (95%-KI 0,17–0,72, p=0,006) und 0,28 (95%-KI 0,08–0,70, p=0,02). Kardioembole Thromben zeigten höhere CD68+ Zelldichte als atherogene. Weitere Validierung in größeren Kohorten erforderlich.",
-  "aufgenommen": "2026-11-29"
+  "aufgenommen": "2026-11-29",
+  "doi": "10.1016/j.rpth.2026.106932",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Multicenter Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43105014",
@@ -1505,7 +2152,13 @@
   "title": "Stroke Unit nach Thrombektomie gleichwertig zu Intensivstation beim Funktionsergebnis",
   "sum": "Retrospektive Kohortenstudie eines tertiären Stroke Centers (n=577: 339 Intensivstation, 238 Stroke Unit) verglich 90-Tage-Funktionsergebnis und Mortalität nach endovaskulärer Thrombektomie mittels Propensity-Score-Gewichtung.",
   "result": "Nach IPTW-Anpassung kein signifikanter Unterschied für funktionelle Unabhängigkeit (adjustierte OR 1,20, 95%-KI 0,85–1,70), 90-Tage-Mortalität (adjustierte OR 0,85, 95%-KI 0,60–1,20) oder stationäre Mortalität zwischen Gruppen.",
-  "aufgenommen": "2026-11-29"
+  "aufgenommen": "2026-11-29",
+  "doi": "10.3389/fneur.2026.1928251",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43104922",
@@ -1518,7 +2171,12 @@
   "title": "Schlechter Schlaf prognostiziert Delir nach Schlaganfall bei älteren Patienten",
   "sum": "Prospektive Einzelzentrum-Kohortenstudie (n=526 über 60 Jahre, screeningnegativ für Delir bei Aufnahme) untersuchte Assoziation zwischen vorheriger Nachtschlafqualität (RCSQ) und neu aufgetretenem subsyndromalem Delir mittels wiederholter CAM-Bewertung über 7 Tage.",
   "result": "Jeder 10-Punkte-Rückgang der RCSQ-Werte assoziiert mit höherer Ursachen-spezifischer Hazard-Rate für subsyndromales Delir (HR 2,99, 95%-KI 2,37–3,76). 32,5% (171/526) entwickelten subsyndromales Delir, 80,7% wurden in ersten 2 Bewertungstagen erkannt.",
-  "aufgenommen": "2026-11-29"
+  "aufgenommen": "2026-11-29",
+  "doi": "10.3389/fneur.2026.1991815",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43104867",
@@ -1531,7 +2189,12 @@
   "title": "Exekutive Dysfunktion korreliert mit Gangvariabilität unter Doppelaufgaben beim Morbus Parkinson",
   "sum": "Querschnittsstudie (n=50 Parkinson-Patienten, n=21 Kontrollen) untersuchte Zusammenhang zwischen Gangparametern und kognitiven Domänen während Einzel- und Doppelaufgabengehen mittels drucksensitiver Laufplattform und kognitiven Tests.",
   "result": "Exekutive Dysfunktion gemessen mit Trail Making Test Part B zeigte differentielle Assoziation mit erhöhter Schrittlängenvariabilität während Doppelaufgabengehen. Weniger robuste Befunde für Einzelaufgabe oder andere kognitive Domänen, konsistent mit Rollenexekutiver Ressourcen für Gangstabilität.",
-  "aufgenommen": "2026-11-29"
+  "aufgenommen": "2026-11-29",
+  "doi": "10.3389/fneur.2026.2007520",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43104832",
@@ -1544,7 +2207,14 @@
   "title": "Stresshyperglykämie prognostiziert Rezidivschlaganfall bei leichtem Hirninfarkt",
   "sum": "Post-hoc-Analyse der chinesischen INSPIRES-Studie (n=4515 Patienten mit leichtem Hirninfarkt oder High-Risk-TIA) untersuchte Assoziation zwischen Stresshyperglykämie, gemessen durch Glykämielücke oder ABG/HbA1c-Ratio, und 90-Tage-Rezidivschlaganfall.",
   "result": "Höchstes Quartil der Glykämielücke assoziiert mit erhöhtem Rezidivschlaganfall-Risiko (HR 1,50, 95%-KI 1,09–2,08, p<0,05). ABG/HbA1c-Ratio zeigte ähnliche Assoziation (HR 1,54, 95%-KI 1,10–2,16). Trend signifikant. Keine Assoziation mit Blutungsrisiko.",
-  "aufgenommen": "2026-11-29"
+  "aufgenommen": "2026-11-29",
+  "doi": "10.1002/cns.71292",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Multicenter Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43104589",
@@ -1557,7 +2227,12 @@
   "title": "Gemeinsame Muskelremodellierungswege bei SMA und ALS identifiziert",
   "sum": "Single-nucleus RNA-Seq von Muskelbiopsien (n=7 SMA, n=4 ALS, n=6 Kontrollen, 79.496 Nuclei) charakterisierte Zelllandschaft und Transkriptom sowie Chromatin-Zugänglichkeit (snATAC-seq in SMA-Subset) in Relation zu histopathologischer Schwere.",
   "result": "449 Gene in beiden Erkrankungen hochreguliert mit koordinierter Aktivierung von Pfaden für neuromuskuläre Junktion-Remodellierung, Axon-Guidance, Kalzium-Signalisierung und Stress. PCA erklärte 76,8% der Varianz und korrelierte mit Schwere (Spearman R=0,8, p<0,01). NMJ-remodelling myonuclei exprimierten HDAC4-myogenin-Denervierungsprogramm. Netrin-1 und BDNF verstärkten in vitro Motorneuron-Überleben um signifikante Magnitude (p<0,01).",
-  "aufgenommen": "2026-11-29"
+  "aufgenommen": "2026-11-29",
+  "doi": "10.1002/jcsm.70433",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43102870",
@@ -1570,7 +2245,14 @@
   "title": "Factor-XIa-Hemmer senken Schlaganfallrisiko ohne Blutungsanstieg",
   "sum": "Systematische Übersicht und Metaanalyse von fünf randomisierten Studien mit 18.857 Patienten zur Effektivität und Sicherheit von Factor-XIa-Hemmern für die Schlaganfallprävention.",
   "result": "Factor-XIa-Hemmer reduzierten jeden Schlaganfall signifikant (RR 0,77; 95%-KI 0,68–0,87; p=0,0042) ohne erhöhtes Majorblutungsrisiko (RR 1,10; 95%-KI 0,89–1,37; p=0,2854). Trend zu reduzierten kardiovaskulären Ereignissen und Gesamtsterblichkeit. Asundexian als vielversprechende neue Substanzklasse.",
-  "aufgenommen": "2026-11-28"
+  "aufgenommen": "2026-11-28",
+  "doi": "10.1002/brb3.71981",
+  "pubtype": [
+   "Systematic Review",
+   "Meta-Analysis",
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43102651",
@@ -1583,7 +2265,13 @@
   "title": "Spezialisierte interventionelle Teams schneller, weniger Komplikationen bei Thrombektomie",
   "sum": "Italienische Register-Auswertung (IRETAS, n=5.166 Patienten, 2021–2023) zum Vergleich von spezialisierten interventionellen Neuroradiologie-Teams versus Hybrid-Teams bei endovaskulärer Thrombektomie.",
   "result": "Spezialisierte Teams (versus Hybrid) mit niedrigeren Raten Prozedurdauer ≤30 Min. (20,5% vs. 31,3%) und prozeduralen Komplikationen (10,4% vs. 22,3%) nach Propensity-Matching. Keine signifikanten Unterschiede in TICI-3, symptomatischer ICH, mRS 0–2 oder Mortalität bei 3 Monaten.",
-  "aufgenommen": "2026-11-28"
+  "aufgenommen": "2026-11-28",
+  "doi": "10.1007/s10072-026-09556-6",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43102168",
@@ -1596,7 +2284,13 @@
   "title": "Rapid-Response-Fahrzeuge gleich effektiv wie mobile Intensivstationen im Schlaganfall-Code",
   "sum": "Retrospektive Kohortenstudie aus Madrid (n=1.263 Schlaganfallpatienten 2022) zum Vergleich von Rapid-Response-Fahrzeugen ohne Transportkapazität versus mobilen Intensiveinheiten in der präklinischen Schlaganfall-Versorgung.",
   "result": "Keine signifikanten Unterschiede in Anruf-Evaluierungs-Zeit (Median 27 Min. beide Gruppen) oder Evaluierungs-Türöffnungs-Zeit (44 vs. 46 Min.). Schlaganfalldiagnose bei Entlassung gleich (79% vs. 80%), Reperfusionsbehandlungen gleich, Sensitivität M-DIRECT-Skala 76% (Mobile Intensiv) vs. 67% (Rapid-Response, p=0,161).",
-  "aufgenommen": "2026-11-28"
+  "aufgenommen": "2026-11-28",
+  "doi": "10.55633/s3me/104.2026",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43099916",
@@ -1609,7 +2303,12 @@
   "title": "Herzvolumen bei Spannungskopfschmerz leicht reduziert",
   "sum": "Populationsbasierte norwegische Studie mit Echokardiographie bei 2.039 Erwachsenen zum Vergleich von Herzstruktur und -funktion zwischen Personen mit und ohne Migräne oder Spannungskopfschmerz.",
   "result": "Spannungskopfschmerz war mit signifikant reduziertem linksventrikulärem enddiastolischem Volumen assoziiert (−4,04 mL; 95%-KI −6,87 bis −1,20), während Migräne diesen Unterschied nicht zeigte. Migräne mit Aura zeigte reduzierte diastolische Mitralklappenflussgeschwindigkeit (−4,80 cm/s; 95%-KI −8,50 bis −1,11). Die Unterschiede waren nach Adjustierung für Confounder teils nicht signifikant.",
-  "aufgenommen": "2026-11-28"
+  "aufgenommen": "2026-11-28",
+  "doi": "10.1111/ene.70828",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43099621",
@@ -1622,7 +2321,12 @@
   "title": "Induktives Denken in Kindheit senkt Demenzrisiko über 60 Jahre",
   "sum": "Schwedische populationsrepräsentative Kohorte mit kognitiven Tests im Alter von 13 Jahren (n=10.539, Geburtsjahrgang 1948) und Verfolgung von Demenzepisoden sowie kardiovaskulären/metabolischen Erkrankungen über Registerauswertung bis 2025.",
   "result": "Höheres induktives Denken in der Kindheit war mit reduziertem Demenzrisiko assoziiert (HR pro SD=0,84; 95%-KI 0,72–0,98; 2,7% Demenzrate). Kardiovaskuläre und metabolische Erkrankungen korrelierten mit Demenzrisiko (HR ~1,75–2,13), attenuierten aber die Assoziation nur moderat (HR ~0,84–0,85). Befunde replizierten in erweiterter Kohorte (n=19.919).",
-  "aufgenommen": "2026-11-28"
+  "aufgenommen": "2026-11-28",
+  "doi": "10.1186/s13195-026-02179-1",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43079994",
@@ -1635,7 +2339,12 @@
   "title": "Kulturelle Barrieren und Ressourcen für Ernährungsumstellung zur Demenzprävention bei britischen Südasiaten",
   "sum": "Qualitative Fokusgruppenstudie (n=38 britische Südasiaten, mittleres Alter 55 Jahre) zu Hindernissen und Förderfaktoren für Ernährungsumstellung im Kontext Demenzprävention.",
   "result": "Fehlende Awareness zu Ernährung-Demenz-Zusammenhang, Scham/Stigma identifiziert. Barrieren: Praktisches (Kosten, Zugänglichkeit), kulturelle Insensibilität von Botschaften, Sprache, Gewohnheitsbruch. Förderer: Gesundheitskonsequenzen erkennen, kulturell sensible Beratung, Kindheitserfahrungen, religiöse/generationelle Einflüsse, Unterstützung durch Gesundheitswesen.",
-  "aufgenommen": "2026-11-28"
+  "aufgenommen": "2026-11-28",
+  "doi": "10.1017/S1368980026103942",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43095329",
@@ -1648,7 +2357,13 @@
   "title": "Virtual-Reality-Naturvideos verbessern Schlafqualität und mentales Wohlbefinden bei MS",
   "sum": "Randomisierte kontrollierte Studie mit 43 MS-Patienten (21 Intervention, 22 Kontrolle), Intervention 6 Wochen VR-Naturvideos, Messung mit PSQI und WEMWBS.",
   "result": "Nach 6 Wochen: Mittlere PSQI-Summe signifikant niedriger in Interventionsgruppe (p=0,024, Cohen's d=0,679, moderat-groß). Mittlere WEMWBS signifikant höher in Interventionsgruppe (p=0,047, Cohen's d=0,687, moderat-groß). VR-Intervention assoziiert mit verbesserter Schlafqualität und mentalem Wohlbefinden.",
-  "aufgenommen": "2026-11-27"
+  "aufgenommen": "2026-11-27",
+  "doi": "10.55730/1300-0144.6399",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": []
  },
  {
   "pmid": "43092918",
@@ -1661,7 +2376,12 @@
   "title": "Höhere Tryptophan-Aufnahme senkt Hirninfarktsrisiko in zwei chinesischen Kohorten",
   "sum": "Zwei prospektive chinesische Kohorten (CHNS n=10.885, Verfolgung 7 Jahre; PFS-CMMC n=15.518, 5,5 Jahre) zur Assoziation von diätetischer Tryptophan-Aufnahme mit Schlaganfallrisiko.",
   "result": "CHNS: Höhere Tryptophan-Aufnahme mit verringertem Schlaganfallrisiko (HR pro SD 0,76; 95%-KI 0,63–0,93); höchstes vs. niedrigstes Tertil HR 0,49 (95%-KI 0,29–0,82; p Trend=0,003). PFS-CMMC: Gesamtschlaganfall (Tertil 3 vs. 1) HR 0,63 (95%-KI 0,49–0,81), ischämischer Schlaganfall HR 0,59 (95%-KI 0,44–0,80; beide p Trend<0,001).",
-  "aufgenommen": "2026-11-27"
+  "aufgenommen": "2026-11-27",
+  "doi": "10.3390/nu18223801",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43091571",
@@ -1674,7 +2394,12 @@
   "title": "Litauische COPM-Version: hohe Testwiederholung, Responsivität nach Stroke-Reha",
   "sum": "Validierungsstudie der litauischen COPM-Version bei 31 Patienten in subakuter Stroke-Rehabilitation.",
   "result": "COPM zeigte hohe Testwiederholungszuverlässigkeit (ICC 0,974 für Leistung, ICC 0,956 für Zufriedenheit, beide p<0,001) und responsivierte auf Reha: 51,6% erreichten minimale klinisch bedeutsame Verbesserung um ≥2 Punkte bei Leistung, 41,9% bei Zufriedenheit (p<0,001). Schwache bis moderate Korrelation mit FIM-Index.",
-  "aufgenommen": "2026-11-27"
+  "aufgenommen": "2026-11-27",
+  "doi": "10.3390/medicina62112175",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43091355",
@@ -1687,7 +2412,12 @@
   "title": "Mangelernährung und niedriges Handgriff-Kraft häufig in subakuter Stroke-Neurorehabilitation",
   "sum": "Querschnittsstudie mit 86 subakuten Stroke-Patienten (Alter 72,5±11,4 Jahre, 1–4 Monate post-Stroke) in vier Langzeitpflege-Einrichtungen, Erfassung von Ernährungsstatus (MNA-FF, GLIM), Handgriffstärke und SARC-F/SARC-CalF-Klassifizierung.",
   "result": "GLIM-definierte Mangelernährung bei 75,6%, niedrige Handgriffstärke bei 67,4%. SARC-F-Positivität 88,4%, SARC-CalF 81,4% (faire Übereinstimmung κ=0,28). Handgriffstärke korrelierte invers mit beiden Scores (ρ=−0,399 und −0,387; p<0,001). Adjustierte Handgriffstärke-Differenzen: SARC-F −5,90 kg (95%-KI −11,22 bis −0,59; p=0,030), SARC-CalF −2,54 kg (95%-KI −7,02 bis 1,95; p=0,264).",
-  "aufgenommen": "2026-11-27"
+  "aufgenommen": "2026-11-27",
+  "doi": "10.3390/medsci14070715",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43087013",
@@ -1700,7 +2430,12 @@
   "title": "Höhere Niacin-Äquivalent-Dichte senkt Demenzrisiko, stärker bei hohem genetischem Risiko",
   "sum": "Prospektive Kohortenstudie mit 207.043 UK-Biobank-Teilnehmern, mittlere Verfolgung 10,49 Jahre, zur Assoziation von energieadjustierter Niacin-Äquivalent-Dichte (E-NE) mit kognitiver Funktion und Demenzinzidenz (2.403 Fälle, davon 1.046 Alzheimer, 439 vaskulär).",
   "result": "Höhere E-NE war nichtlinear mit besserer kognitiver Leistung assoziiert (p<0,001 nichtlinear). Niedrige E-NE (vs. moderat, Quintile 2–4) mit erhöhtem Risiko: Gesamtdemenz HR 1,26 (95%-KI 1,13–1,41), Alzheimer HR 1,22 (95%-KI 1,03–1,44), vaskulär HR 1,32 (95%-KI 1,30–1,69). Interaktion mit genetischem Risiko (p=0,019): Mittlere/hohe E-NE schützend nur bei hohem genetischem Risiko.",
-  "aufgenommen": "2026-11-27"
+  "aufgenommen": "2026-11-27",
+  "doi": "10.1186/s12937-026-01385-9",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43086632",
@@ -1713,7 +2448,12 @@
   "title": "Wiederholte neuromuskuläre Magnetstimulation reduziert posttraumatische Kopfschmerzen bei Kindern",
   "sum": "Retrospektive Auswertung von 17 Kindern (14,0±2,0 Jahre) mit posttraumatischen Kopfschmerzen nach Schädelhirntrauma, die 5–6 rNMS-Sitzungen erhielten, mit Messungen 94,9±35,6 Tage nach der letzten Sitzung.",
   "result": "Kopfschmerzfrequenz sank signifikant von 21,8±10,2 auf 12,6±11,4 Tage/Monat (p=0,001). Auf Individualebene: ≥25%-Reduktion bei 61,5% (16/26 Behandlungen), ≥75%-Reduktion bei 30,8% (8/26). Kopfschmerzintensität nahm ab (Maximum 7,3±2,2 auf 6,0±2,3, p=0,013; Minimum 4,9±2,3 auf 4,0±2,5, p=0,027). Druckschmerzschwelle über M. trapezius superior stieg signifikant (p<0,001).",
-  "aufgenommen": "2026-11-27"
+  "aufgenommen": "2026-11-27",
+  "doi": "10.1186/s10194-026-02547-0",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43081948",
@@ -1726,7 +2466,12 @@
   "title": "Vagusstimulation bei Kindern mit therapieresistentem Anfallsleiden: drei Antwortmuster",
   "sum": "Bidirektionale Kohortenstudie mit 284 Kindern mit therapieresistentem Anfallsleiden, die Vagusstimulation erhielten; Responsemuster über 60 Monate dokumentiert.",
   "result": "Ansprechquoten stiegen von 45,8% (6 Monate) auf 59,3% (60 Monate); Anfallsfreiheitsraten 9,9–18,7%. Drei Responsemuster identifiziert: bleibend ansprechend (38,7%), fluktuierend (24,6%), bleibend nicht ansprechend (36,6%). Frühe Effizienz (6 Monate) war prädiktiv für Langzeitanspruch (p<0,001). Schwere Entwicklungsverzögerung, höhere Ausgangsanfallsfrequenz und Epilepsiechirurgie vor Implantation waren mit Nicht-Ansprechen assoziiert.",
-  "aufgenommen": "2026-11-26"
+  "aufgenommen": "2026-11-26",
+  "doi": "10.1002/cns.71209",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43080326",
@@ -1739,7 +2484,12 @@
   "title": "Lymphozyten-Monozyt-Ratio vorhersagekräftig für Schlaganfall-Prognose bei jungen Patienten",
   "sum": "Retrospektive Kohortenstudie mit 637 jungen Patienten (18–45 Jahre) mit Hirninfarkt; Assoziation von Lymphozyten-Monozyt-Ratio (LMR) und Thrombozyten-Lymphozyten-Ratio (PLR) mit Outcome bei Aufnahme geprüft.",
   "result": "Höhere LMR war mit besserer funktioneller Prognose bei 3 Monaten assoziiert (adjustiertes OR 0,928; 95%-KI 0,860–0,989; p=0,045) und mit niedrigerem Risiko zerebraler Mikroblutungen (adjustiertes OR 0,819; 95%-KI 0,704–0,951; p=0,009). PLR zeigte keine signifikante unabhängige Assoziation mit funktionellem Outcome nach vollständiger Anpassung.",
-  "aufgenommen": "2026-11-26"
+  "aufgenommen": "2026-11-26",
+  "doi": "10.3389/fneur.2026.1826070",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43080274",
@@ -1752,7 +2502,14 @@
   "title": "Thrombolyse bei kleinem Hirninfarkt: kein Vorteil, erhöhte Blutungsrisiken",
   "sum": "Metaanalyse von 16 Studien mit 9.680 Patienten zur intravenösen Alteplase versus Kontrolle bei leichtem Hirninfarkt (NIHSS ≤5).",
   "result": "Alteplase zeigte keinen signifikanten Vorteil für exzellentes Outcome (mRS 0–1: OR 1,05; 95%-KI 0,83–1,33) oder gutes Outcome (mRS 0–2: OR 0,96; 95%-KI 0,60–1,53), erhöhte aber das Risiko symptomatischer intrakranieller Blutungen signifikant (OR 6,01; 95%-KI 2,60–13,89). Diese Ergebnisse sprechen gegen routinemäßige Thrombolyse bei unkompliziertem kleinem Schlaganfall.",
-  "aufgenommen": "2026-11-26"
+  "aufgenommen": "2026-11-26",
+  "doi": "10.3389/fneur.2026.1903094",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "errata": []
  },
  {
   "pmid": "43080232",
@@ -1765,7 +2522,12 @@
   "title": "Gelernte Hilflosigkeit behindert Trainingsadherenz nach Schlaganfall – Intervention in Monat 1–3 vielversprechend",
   "sum": "Longitudinale Kohortenstudie mit 259 hemiplegischen Schlaganfallpatienten; gelernte Hilflosigkeit (Learned Helplessness Scale) und Trainingsadherenz (Exercise Adherence Questionnaire) bei Baseline, 3 und 6 Monaten; Paralleles Wachstumskurvenmodell und Cross-Lagged-Panelmodell.",
   "result": "Gelernte Hilflosigkeit zeigte linearen Rückgang (Baseline 65,32±12,45 Punkte, Steigung −6,04 pro 3 Monate; p<0,01), Trainingsadherenz quadratisches Wachstum. Baseline-Hilflosigkeit war negativ mit initialer Trainingsadherenz (β=−0,53; p<0,001) und deren Steigerungsrate assoziiert (β=−0,31; p=0,012). Trainingsadherenz-Zuwachs war negativ mit Hilflosigkeitsabfall assoziiert (β=−0,27; p=0,017). Kognitive Umstrukturierung plus Adhärenz-Leitern in den ersten 3 Monaten könnten das Outcome verbessern.",
-  "aufgenommen": "2026-11-26"
+  "aufgenommen": "2026-11-26",
+  "doi": "10.3389/fneur.2026.1910292",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43079149",
@@ -1778,7 +2540,14 @@
   "title": "Nicht-invasive Hirnstimulation plus Aufgabentraining nach Schlaganfall: Motor verbessert, Funktion unklar",
   "sum": "Metaanalyse von 14 randomisierten kontrollierten Studien (1.029 Patienten) zur Kombination nicht-invasiver Hirnstimulation mit aufgabenorientiertem Training versus Kontrollen nach Schlaganfall; motorische Funktion (Fugl-Meyer), funktionale Aufgabenleistung, Alltagsaktivitäten (MBI) gemessen.",
   "result": "Gegen Schein-Stimulation: Kombinierte Behandlung verbesserte motorische Funktion (SMD 0,77; 95%-KI 0,46–1,07), aber nicht funktionale Aufgabenleistung (SMD 0,28; 95%-KI −0,10–0,66). Alltagsaktivitäten profitierten (MD 9,35; 95%-KI 6,26–12,44). Keine Synergieeffekte nachgewiesen, größere Studien mit standardisierter Dosis nötig.",
-  "aufgenommen": "2026-11-26"
+  "aufgenommen": "2026-11-26",
+  "doi": "10.1007/s10072-026-09496-1",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "errata": []
  },
  {
   "pmid": "43071806",
@@ -1791,7 +2560,13 @@
   "title": "Ethnische und sozioökonomische Ungleichheiten bei Demenz-Versorgung in Großbritannien",
   "sum": "Retrospektive Kohortenstudie zu Unterschieden in Inanspruchnahme von Gesundheits- und Pflegediensten bei Demenzkranken nach ethnischer Herkunft und regionaler Bevölkerungsdichte (N=30.704, Zeitraum 2015-2025, Nordwestlondon).",
   "result": "Schwarze Gruppen hatten 4 % mehr Hausarzt-Kontakte (IRR 1,04), Chinesische Gruppen 11-14 % weniger Kontakte zu allen Versorgungsangeboten; höhere ethnische Dichte assoziiert mit weniger Hausarzt-Kontakten bei Schwarzen (IRR 0,76). Soziale Pflegequoten höher bei Schwarzen (IRR 1,11). Die Befunde deuten auf Versorgungsungleichheiten hin, die durch höhere Bedarfe oder eingeschränkte Zugang erklärt sein können.",
-  "aufgenommen": "2026-11-26"
+  "aufgenommen": "2026-11-26",
+  "doi": "10.1093/ageing/afag344",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43077655",
@@ -1804,7 +2579,12 @@
   "title": "Parkinson-Patienten: deutlich niedrigeres Krebsrisiko",
   "sum": "Finnische Register- und Kohortenstudie mit insgesamt >26.000 Parkinson-Patienten und >100.000 Kontrollpersonen mit genetischen Analysen zur Frage der Krebsassoziationen bei Parkinson.",
   "result": "Parkinson-Patienten hatten ein 31–41 % niedrigeres Gesamtkrebsrisiko (adjustierte Hazard Ratios 0,59–0,69). Stärkste Reduktionen zeigten sich bei Atemwegs- (HR 0,11–0,42) und Magen-Darm-Karzinomen (HR 0,37–0,64). Genetische Analysen (Mendelian Randomization, Polygenic Risk Scores) deuteten auf gemeinsame biologische Mechanismen hin, nicht nur auf Raucherkonfounder. Die inverse Assoziation war robust, Detektion-Bias konnte jedoch nicht ganz ausgeschlossen werden.",
-  "aufgenommen": "2026-11-25"
+  "aufgenommen": "2026-11-25",
+  "doi": "10.1212/WNL.0000000000218792",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43076488",
@@ -1817,7 +2597,12 @@
   "title": "Blutgerinnungsindex vorhersagt Hirnblutung nach Thrombolyse",
   "sum": "Chinesische Kohortenstudie mit 543 Schlaganfall-Patienten zur Vorhersage von Blutungsrisiko nach intravenöser Thrombolyse mittels eines neuen Composite-Markers aus Fibrinogen und Plättchen.",
   "result": "Innerhalb 36 Stunden nach Thrombolyse erlitten 11,0 % (60/543) eine nachgewiesene Hirnblutung. Pro 1-SD-Anstieg des FPAI erhöhte sich die Odds Ratio für Blutung auf 1,55 (95%-KI 1,22–2,00). Im höchsten Quartil lag die adjustierte OR bei 2,43 (95%-KI 1,03–6,16, p Trend = 0,007) gegenüber dem niedrigsten. Dieser Index könnte frühe Risikostratifizierung ermöglichen.",
-  "aufgenommen": "2026-11-25"
+  "aufgenommen": "2026-11-25",
+  "doi": "10.1002/brb3.71935",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43076431",
@@ -1830,7 +2615,12 @@
   "title": "Thrombektomie bei jungen Erwachsenen: NIHSS-Score nach 24h bestimmt Prognose",
   "sum": "Spanische Registerstudie (ROSSETTI) mit 382 Patienten (18–55 Jahre) mit Verschluss großer Hirnarterien nach mechanischer Thrombektomie zur Vorhersage schlechter Langzeitergebnisse.",
   "result": "Schlechtes Outcome (mRS > 2) nach 3 Monaten in 31,5 %, Mortalität 10,5 %. NIHSS-Score ≥10 nach 24 Stunden war stärkster Prädiktor (OR 49,4, 95%-KI 22,8–119; AUC 91,7 %, Sensitivität/Spezifität je 88 %). Komplikationen und symptomatische Hirnblutung verstärkten das Risiko. Bootstrap-validierte AUC für Outcome 91,7 (95%-KI 87,6–95,0). Frühe neurologische Status nach Intervention ist zuverlässiger Prognose-Marker auch bei Jungen.",
-  "aufgenommen": "2026-11-25"
+  "aufgenommen": "2026-11-25",
+  "doi": "10.1111/jon.70156",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43074119",
@@ -1843,7 +2633,12 @@
   "title": "Liquor-Biomarker zeigen Synapsen-Schädigung nach epileptischen Anfällen",
   "sum": "Deutsche prospektive Kohortenstudie mit 20 Patienten mit aktuellen Anfällen, 50 mit Epilepsie und 36 Kontrollpersonen zur Frage, ob Liquor-Proteine (beta-Synuclein, NfL, GFAP) neuronale Schädigung nach Anfällen abbilden.",
   "result": "Beta-Synuclein (p = 0,02), NfL (p < 0,001) und GFAP (p < 0,001) waren nach aktuellen Anfällen (Median 3 Tage) erhöht, besonders bei struktureller Ätiologie und Pleozytose. Erhöhungen bestanden auch in der anfallsfreien Phase. SNAP-25 und Neurogranin unterschieden sich nicht. Keine signifikanten Korrelationen mit EEG-Spitzen, Therapie oder 6-Monats-Rezidiv. Neuronale, axonale und astrozytäre Schädigung ist nachweisbar, Prognose-Wertigkeit bleibt unklar.",
-  "aufgenommen": "2026-11-25"
+  "aufgenommen": "2026-11-25",
+  "doi": "10.1002/brb3.71946",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43073378",
@@ -1856,7 +2651,12 @@
   "title": "MS-Patienten unter Rituximab: Behinderung trotz Entzündungskontrolle",
   "sum": "Schwedische Registerstudie mit 3.076 MS-Patienten unter Rituximab-Therapie über median 5,1 Jahre zur Frage, ob supprimierte Entzündungsaktivität mit verbesserter Langzeitprognose korreliert.",
   "result": "59,7 % waren nach 5 Jahren und 44,0 % nach 10 Jahren frei von Zeichen der Krankheitsaktivität. Dennoch trat bestätigte Behinderungszunahme in 18,8 % nach 5 Jahren und 34,4 % nach 10 Jahren auf – überwiegend ohne Bezug zu Schüben oder MRT-Aktivität (PIRA). Alter bei Therapiebeginn war der einzige unabhängige Prädiktor. Rituximab kontrollierte periphere B-Zellen-Entzündung, das hielt aber die progressive Behinderung nicht auf.",
-  "aufgenommen": "2026-11-25"
+  "aufgenommen": "2026-11-25",
+  "doi": "10.1007/s00415-026-14272-4",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43073295",
@@ -1869,7 +2669,13 @@
   "title": "Fokale Epilepsie: Interneuron-Mangel unabhängig von mTOR",
   "sum": "Chinesische experimentelle Studie mit patientenabgeleiteten Gehirn-Organoiden (ventrale GABAerge Strukturen) zur Aufklärung der Pathogenese GATOR1-assoziierter fokaler Epilepsien ohne klassische mTOR-Überaktivierung.",
   "result": "Patient-Organoide zeigten signifikante Störungen der GABAergen Interneuron-Differenzierung, Migration und GABA-Freisetzung. Dies war nicht von mTOR-Hyperaktivierung abhängig, sondern durch MAFB-Mangel getrieben. MAFB-Knockdown replizierte die Phänotypen, MAFB-Überexpression rescue sie. Dieser nicht-kanonische Mechanismus bietet Ansatzpunkt für gezielte Therapie.",
-  "aufgenommen": "2026-11-25"
+  "aufgenommen": "2026-11-25",
+  "doi": "10.1038/s41467-026-78547-0",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "errata": []
  },
  {
   "pmid": "43071678",
@@ -1882,7 +2688,14 @@
   "title": "Virtual-Reality-Rehabilitation nach Schlaganfall: Verbesserung der Armfunktion und Unabhängigkeit",
   "sum": "Systematischer Review und Multilevel-Metaanalyse von 11 RCTs mit 510 Teilnehmern zur Virtual-Reality-(VR-)basierten Rehabilitation der oberen Extremität in der subakuten Phase nach ischämischem Schlaganfall.",
   "result": "VR verbesserte Armfunktion signifikant (Fugl-Meyer/ARAT kombiniert: Hedges g=0,56, 95%-KI 0,14–0,98, p=0,009) und funktionale Unabhängigkeit (Barthel/FIM: g=0,45, 95%-KI 0,12–0,79, p=0,007). Feinmotorik zeigte Trend ohne Signifikanz (g=0,47, p=0,285). Certaintly of Evidence: moderat bis niedrig.",
-  "aufgenommen": "2026-11-24"
+  "aufgenommen": "2026-11-24",
+  "doi": "10.1371/journal.pone.0363463",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "errata": []
  },
  {
   "pmid": "43071620",
@@ -1895,7 +2708,12 @@
   "title": "Mütterliche Epilepsie und Entwicklungsstörungen bei Kindern: Studie aus Wales",
   "sum": "Kohortenstudie mit 179.024 geborenen Kindern aus Wales (2009–2016) zur Assoziation zwischen pränataler Exposition gegenüber Anfallsmitteln oder mütterlicher Epilepsie und Schulförderbedarfen sowie Entwicklungsstörungen bei Kindern bis 13 Jahre.",
   "result": "Sonderschulbedarf trat bei beiden, behandelter (OR 1,63, 95%-KI 1,38–1,92) und unbehandelter mütterlicher Epilepsie (OR 1,58, 95%-KI 1,21–2,05) auf; Lernstörungen und emotionale Probleme zeigten ähnliche Muster. Autismusspektrumstörung war mit pränataler Valproatexposition assoziiert (OR 3,07, 95%-KI 1,16–8,15). Die Befunde deuten darauf hin, dass die Assoziation eher die Epilepsie selbst als spezifische Medikamenten-Effekte widerspiegelt.",
-  "aufgenommen": "2026-11-24"
+  "aufgenommen": "2026-11-24",
+  "doi": "10.1371/journal.pone.0363068",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43071379",
@@ -1908,7 +2726,14 @@
   "title": "ABBV-CLS-7262 in ALS: Kein Vorteil bei Krankheitsprogression",
   "sum": "Randomisierte, doppelblinde Studie mit 310 ALS-Patienten, die ABBV-CLS-7262 (120 oder 240 mg täglich) oder Placebo für 24 Wochen erhielten und mittels Bayesian-Modell die ALS-Funktionsskala und Überleben gemeinsam ausgewertet wurden.",
   "result": "Das geschätzte mediane Krankheitsprogression-Rate-Verhältnis (ALSFRS-R und Überleben kombiniert) betrug 1,06 (95%-Glaubwürdigkeitsintervall 0,85–1,32) für 120 mg versus Placebo – kein signifikanter Unterschied. Die Substanz erreichte das Ziel der Pfadaktivierung (CSF-FGF21-Senkung um 6,8–8,3 pg/mL vs. 0,6 pg/mL unter Placebo, p<0,001), aber keine klinische Verbesserung.",
-  "aufgenommen": "2026-11-24"
+  "aufgenommen": "2026-11-24",
+  "doi": "10.1001/jamanetworkopen.2026.45545",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Multicenter Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43070017",
@@ -1921,7 +2746,12 @@
   "title": "Vertrauensbeziehung und Kompetenz in der häuslichen Demenzbetreuung: schwedische Qualitativanalyse",
   "sum": "Drei Fokusgruppen mit 21 Pflegekräften aus verschiedenen Agenturen in Stockholm (Nov.–Dez. 2024) zur Frage, wie Pflegekräfte qualitativ hochwertige Demenzbetreuung im häuslichen Setting definieren und praktizieren.",
   "result": "Kernthema: Hochwertige Pflege entsteht durch vertrauensvolle Beziehungen kombiniert mit fachlicher Kompetenz. Drei Subthemen: (1) positive emotionale Kommunikation und Beruhigung, (2) Balance zwischen Sicherheit, Autonomie und Würde, (3) ganzheitliche Kompetenz (Bildung, Erfahrung, persönliche Attribute). Kontinuität, Flexibilität und interprofessionelle Zusammenarbeit sind Organisationsvoraussetzungen.",
-  "aufgenommen": "2026-11-24"
+  "aufgenommen": "2026-11-24",
+  "doi": "10.1111/scs.70339",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43069696",
@@ -1934,7 +2764,12 @@
   "title": "Herbizide Atrazin und Simazin assoziiert mit Parkinson-Risiko in USA",
   "sum": "Länderweite Studie mit Kreisebene-Daten von Medicare-Begünstigten (2009) und Pestizidanwendung (1992–2009) in den USA mittels Multiskalen-geografisch gewichteter Regression zur räumlichen Variation von Pestizid-Parkinson-Assoziationen.",
   "result": "14 Pestizide zeigten starke positive geografische Assoziationen in Rocky Mountains und Great Plains. In Modellen mit Regularisierung blieben Simazin (elastisch-Netz β=0,033 pro SD) und Atrazin (β=0,137 pro SD) konsistent. Atrazin blieb nach Anpassung an Luftverschmutzung signifikant mit Parkinson-Risiko assoziiert.",
-  "aufgenommen": "2026-11-24"
+  "aufgenommen": "2026-11-24",
+  "doi": "10.1111/ene.70824",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43069682",
@@ -1947,7 +2782,13 @@
   "title": "Mittlere und distale Gefäßverschlüsse: IVT bleibt Standard, EVT nutzt nicht",
   "sum": "Narrative Review und aktualisierte Metaanalyse von fünf RCTs zur intravenösen Thrombolyse (IVT), endovaskulären Therapie (EVT) und intra-arterieller Thrombolyse bei mittleren und distalen Hirnarterien-Verschlüssen.",
   "result": "EVT verbesserte funktionelle Ergebnisse nicht gegenüber beste medizinische Behandlung und erhöhte symptomatische intrakranielle Blutungen. IVT behielt Nutzen auch in erweiterten Zeitfenstern. Intra-arterielle Thrombolyse ist noch investigativ; IAT-RCTs laufen, aber keine publiziert.",
-  "aufgenommen": "2026-11-24"
+  "aufgenommen": "2026-11-24",
+  "doi": "10.1111/ene.70822",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": []
  },
  {
   "pmid": "43058114",
@@ -1960,7 +2801,12 @@
   "title": "Genetisches Risiko für Hirnerkrankungen: Geschlechtsunterschiede bei Alzheimerrisiko",
   "sum": "Querschnittsstudie mit 220.836 Frauen und 187.651 Männern der UK Biobank (Alter 39–81 Jahre) zur Assoziation zwischen Polygenic-Risk-Scores (PRS) für Depression, Alzheimer, Schizophrenie, Parkinson und diagnostischem Status bzw. MRT-basiertem Hirnalter-Gap (BAG).",
   "result": "PRSAD (Alzheimer) zeigte stärkere Assoziation mit Alzheimer-Status bei Frauen als Männern (signifikante Geschlechts-Interaktion). Sex-spezifische PRSAD-Modelle für Frauen übertroffen sex-gepoolte Modelle. Männliches Geschlecht, höhere PRSMDD und PRSAD sowie niedrigerer PRSPD waren mit erhöhtem BAG assoziiert (ältere Hirnalter-Äquivalente).",
-  "aufgenommen": "2026-11-24"
+  "aufgenommen": "2026-11-24",
+  "doi": "10.1038/s41398-026-04220-1",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43068457",
@@ -1973,7 +2819,14 @@
   "title": "Frühe Demenz: Strukturiertes Nachsorgeprogramm verbessert körperliche Aktivität",
   "sum": "Randomisierte Studie an 240 Personen über 60 Jahren mit früher Demenz, die ein achtwöchiges Gruppenprogramm mit Bewegung, Ernährung und Medikamentenadhärenz erhielten versus Wartekontrolle.",
   "result": "Nach 12 Wochen: PASE-Score +16,4 Punkte (95%-KI 0,84–31,87; p=0,039), tägliche Pausen von Sitzen +212 Minuten (p=0,019), Medikamentenadhärenz +0,27 (p=0,031). Andere sekundäre Outcomes nicht signifikant.",
-  "aufgenommen": "2026-11-23"
+  "aufgenommen": "2026-11-23",
+  "doi": "10.1093/ageing/afag334",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Multicenter Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43067617",
@@ -1986,7 +2839,13 @@
   "title": "Parkinson: 10-Hz-Hirnstimulation lindert Gangblockaden nachweislich",
   "sum": "Randomisierte Studie an 50 Parkinson-Patienten mit Gangblockaden, die 12 Sitzungen 10-Hz-rTMS über dem supplementär-motorischen Areal erhielten versus Schein-Stimulation.",
   "result": "NFOG-Q-Score-Reduktion 2,36 Punkte stärker (95%-KI −3,47 bis −1,25; p<0,001) in der aktiven Gruppe; Effekt bei 4-Wochen-Follow-up bestanden (−2,57; p=0,040). Verbesserungen in Ganggeschwindigkeit, Schrittlänge, motorischer Funktion und nicht-motorischen Symptomen.",
-  "aufgenommen": "2026-11-23"
+  "aufgenommen": "2026-11-23",
+  "doi": "10.1007/s00415-026-14262-6",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": []
  },
  {
   "pmid": "43066495",
@@ -1999,7 +2858,12 @@
   "title": "MS-Diagnostik: Central-Vein-Sign mit 6-Läsionen-Regel zeigt 100% Spezifität",
   "sum": "Fall-Kontroll-Studie an 422 Patienten (245 MS, 177 andere Hirnerkrankungen) zur diagnostischen Wertigkeit des Central-Vein-Sign in der MRT mittels SWI/GRE.",
   "result": "5.939 Läsionen analysiert: 27,2% zeigten CVS in MS-Gruppe. Spezifität für MS: 89,8% (3-Läsionen-Kriterium), 100% (6-Läsionen-Kriterium). Hypertonie und Optikusneuritis waren negativ assoziiert mit CVS.",
-  "aufgenommen": "2026-11-23"
+  "aufgenommen": "2026-11-23",
+  "doi": "10.17712/1658-3183.2817",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43065487",
@@ -2012,7 +2876,13 @@
   "title": "Anfallsleiden: Regulierung von Antikonvulsiva blockiert Nachfüllungen und verursacht Anfallsrezidive",
   "sum": "Qualitative Studie mit 53 Patienten mit Epilepsie aus einer RCT zum Verständnis von Barrieren bei Zugang zu kontrollierten Anfallsmitteln, ergänzt durch Narrative Review.",
   "result": "Patienten berichteten Probleme mit Nachfüllfristen, Apothekenverarbeitung, Verfügbarkeit und Versicherungsrichtlinien. Eine Person hatte Anfallsdurchbruch nach Medikamentenmangel wegen Verzögerung. 99% von 236 Neurologen hatten Nachfüll-Schwierigkeiten; 96% hatten Anfallsdurchbruch nach verpassten Dosen erlebt.",
-  "aufgenommen": "2026-11-23"
+  "aufgenommen": "2026-11-23",
+  "doi": "10.3389/fpubh.2026.2006216",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": []
  },
  {
   "pmid": "43063131",
@@ -2025,7 +2895,12 @@
   "title": "REM-Schlafverhaltensstörung: Dermales α-Synuklein-Seeding erkannt in 53% der Prodrom-Fälle",
   "sum": "Querschnittsstudie mit Daten aus PPMI an Kontrollen, RBD-Patienten und PD-Patienten zur Hautbiopsie-basierte Seed-Amplifikation von α-Synuklein.",
   "result": "Hautbiopsie-SAA-Positivität in 53,3% mit polysomnographisch bestätigter RBD vs. 0% Kontrollen. RBD-Gruppe zeigte signifikant schnellere Amplifikation (beide Verdünnungsstufen). RBDSQ-Score war einzige klinische Variable, assoziiert mit SAA-Kinetik nach Korrektur.",
-  "aufgenommen": "2026-11-23"
+  "aufgenommen": "2026-11-23",
+  "doi": "10.1371/journal.pone.0357868",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43058542",
@@ -2038,7 +2913,14 @@
   "title": "Hirninfarkt: IVT vor Thrombektomie bringt keinen Vorteil, aber Trend zu Benefit",
   "sum": "Metaanalyse von 7 RCTs mit 2.884 Patienten zur Kombination Thrombolyse plus Thrombektomie versus alleinige Thrombektomie bei akutem Hirninfarkt.",
   "result": "MRS 0–2 in 51% (IVT+EVT) vs. 48% (EVT allein); RR 1,07 (95%-KI 0,99–1,15), nicht signifikant. RD +3,08% (95%-KI −0,90 bis +7,05; p=0,129), NNTB=33. Mortalität ähnlich. Symptomatische ICH: RR 1,19 (95%-KI 0,87–1,63).",
-  "aufgenommen": "2026-11-23"
+  "aufgenommen": "2026-11-23",
+  "doi": "10.1186/s12883-026-05326-1",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "errata": []
  },
  {
   "pmid": "43064707",
@@ -2051,7 +2933,12 @@
   "title": "Metabolischer Biomarker sagt Gedächtnisschwäche nach Schlaganfall voraus",
   "sum": "261 Patienten mit akutem leichtem ischämischen Schlaganfall wurden prospektiv untersucht; der ZJU-Index (kombinierter metabolischer Biomarker) wurde bei Aufnahme gemessen und sein Zusammenhang mit kognitiven Ergebnissen nach 6–12 Monaten analysiert.",
   "result": "Höherer ZJU-Index war unabhängig mit kognitiven Beeinträchtigungen assoziiert (OR 1,104 pro Einheit, 95%-KI 1,032–1,181, p=0,004). Das kontinuierliche Modell zeigte gute Diskrimination (AUC 0,736, 95%-KI 0,660–0,807) und übertraf das kategorische Modell. Die bootstrap-validierte AUC betrug 0,711 (95%-KI 0,690–0,720).",
-  "aufgenommen": "2026-11-22"
+  "aufgenommen": "2026-11-22",
+  "doi": "10.1038/s41398-026-04400-z",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43060463",
@@ -2064,7 +2951,12 @@
   "title": "Thrombektomie auch bei großen Infarkten wirksam – Real-World-Daten aus Taiwan",
   "sum": "In einer taiwanesischen Real-World-Kohorte von 300 Patienten mit großen Infarktkern-Volumen (≥70 mL oder ASPECTS 0–5) wurde die Wirksamkeit der Thrombektomie gegenüber medikamentöser Standardbehandlung untersucht, wenn die Behandlung innerhalb von 24 Stunden durchgeführt wurde.",
   "result": "Thrombektomie war mit höherer 90-Tage-Funktionsunabhängigkeit assoziiert (18,0% vs. 5,0%; adjustierte Risikoverhältnis 2,82, 95%-KI 1,09–7,32, p=0,033). mRS 0–3 Outcomes waren nach inverse probability treatment weighting ebenfalls günstiger. Symptomatische intrakranielle Blutung, 90-Tage-Mortalität und raumforderndes Hirnödem unterschieden sich nicht signifikant.",
-  "aufgenommen": "2026-11-22"
+  "aufgenommen": "2026-11-22",
+  "doi": "10.3389/fneur.2026.1876588",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43060458",
@@ -2077,7 +2969,12 @@
   "title": "Niedriger CXCL13-Index identifiziert Demyelinisierungs-Patienten, die Therapie aufschieben können",
   "sum": "Fallbeobachtungen mit Biomarker-Analyse: Personen mit initialem demyelinisierendem Ereignis (ICDE) und niedrigem intrathecalem CXCL13-Index wurden prospektiv beobachtet, um die Vorhersagekraft des Biomarkers für das Ausbleiben späterer Krankheitsaktivität zu prüfen.",
   "result": "Ein niedriger CXCL13-Index bei ICDE identifizierte mit prognostischem Wert Patienten, bei denen es sicher war, die Immunmodulation aufzuschieben und zu beobachten. Der Biomarker misst die intrathecale Produktion von CXCL13, das für B-Zell- und follikuläre T-Helferzellen-Migration kritisch ist.",
-  "aufgenommen": "2026-11-22"
+  "aufgenommen": "2026-11-22",
+  "doi": "10.3389/fneur.2026.1823278",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43059159",
@@ -2090,7 +2987,12 @@
   "title": "Herpesvirus-Infektionen erhöhen MS-Risiko – dänische Registeranalyse",
   "sum": "Dänische Kohortenstudie (1995–2018) mit 48.897 Personen mit dokumentierten Herpesvirus-Diagnosen und 546.890 Vergleichspersonen untersuchte das Risiko für MS, ALS und Lupus in den 20 Jahren nach Infektion.",
   "result": "Die 20-Jahres-Kumulanzinzidenz des kombinierten Outcomes (MS, ALS oder SLE) betrug 0,66 % nach Herpesvirus-Diagnose vs. 0,38 % bei Vergleichspersonen (p<0,001). Für MS spezifisch: 0,50 % vs. 0,24 %, p<0,001. Nach Adjustierung war das adjustierte Modellschätzer für MS 1,35 (95%-KI 1,03–1,78, p=0,03); für ALS und SLE keine Signifikanz.",
-  "aufgenommen": "2026-11-22"
+  "aufgenommen": "2026-11-22",
+  "doi": "10.1002/iid3.70609",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43058804",
@@ -2103,7 +3005,12 @@
   "title": "Angst bei Demenz: Trigger, Bewältigungsstrategien und Versorgungslücken",
   "sum": "Qualitative Studie mit 3 Demenz-Patienten mit leichter bis mittelschwerer Kognitiver Beeinträchtigung, ihren Angehörigen und 9 Pflegefachpersonen explorierte Ausprägung, Trigger und hilfreiche Bewältigungsstrategien von Angst.",
   "result": "Angst manifestierte sich als latente Besorgnis, die sich bei Triggern in lähmende Distress verwandelte. Häufige Trigger waren Umweltveränderungen und Fähigkeitsverlust. Emotionale Unterstützung, Sicherheit und Vorhersehbarkeit waren zentral; schrittweise Transformation beängstigender Situationen in sichere Räume wurde als wirksam beschrieben. Gesundheitsfachpersonen sahen Zielkonflikt zwischen Schutz und angemessener Exposition.",
-  "aufgenommen": "2026-11-22"
+  "aufgenommen": "2026-11-22",
+  "doi": "10.1186/s40359-026-05441-1",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43058531",
@@ -2116,7 +3023,12 @@
   "title": "Hybrid PET/MRI-Radiomik sagt Anfallsfreiheit nach Epilepsie-Operation voraus",
   "sum": "In 117 Patienten mit medikamentenresistenter Temporallappenepilepsie wurde ein kombiniertes Radiomics-Modell aus 18F-FDG PET und T1/T2-MRI entwickelt, um das postoperative Anfallsergebnis nach Epilepsie-Chirurgie vorherzusagen.",
   "result": "Das kombinierte 18F-FDG-PET/MRI-Radiomics-Modell zeigte im Trainingsset eine höhere Diskrimination als das rein klinische Modell (AUC 0,915 vs. 0,716, p=0,004). Die Radscore-Werte waren im Hippocampus sclerosis-Subtyp signifikant erhöht und medierten 45,8 % der Beziehung zwischen pathologischer Diagnose und Anfallsfreiheit. Entscheidungskurven-Analysen zeigten klinischen Nutzen des kombinierten Modells gegenüber reiner Klinik.",
-  "aufgenommen": "2026-11-22"
+  "aufgenommen": "2026-11-22",
+  "doi": "10.1186/s12880-026-02708-2",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43063132",
@@ -2129,7 +3041,13 @@
   "title": "Motor-Imagery-BCI verbessert Armfunktion nach Schlaganfall",
   "sum": "Randomisierte kontrollierte Studie mit 32 Schlaganfall-Patienten in der Subakutphase zur Wirkung von Motor-Imagery-basiertem Brain-Computer-Interface-Training auf Armfunktion.",
   "result": "MI-BCI-Gruppe zeigte größere Gewinne im Fugl-Meyer-Assessment-Upper-Extremity (Primäroutcome; p < 0,05) und sekundären Outcomes (Wolf Motor Function Test, Motor Assessment Scale) gegenüber Sham-Kontrolle. Strukturelle und funktionelle MRI-Veränderungen zeigten erhöhte Graue-Substanz-Volumen in der kontralateralen supplementären motorischen Fläche und veränderte funktionelle Konnektivität zwischen supplementärer motorischer Fläche und ipsilateraler Kleinhirnlobulis IX.",
-  "aufgenommen": "2026-11-21"
+  "aufgenommen": "2026-11-21",
+  "doi": "10.1371/journal.pone.0363060",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": []
  },
  {
   "pmid": "43063116",
@@ -2142,7 +3060,14 @@
   "title": "Telerehabilitation bei MS-Blasenschwäche wirksam",
   "sum": "Metaanalyse von 3 randomisierten Studien mit 100 Patienten zur Wirkung von Telerehabilitationsgestütztem Beckenbodentraining auf Harninkontinenz und Blasenüberaktivität bei MS.",
   "result": "Telerehabilitation verbesserte Harninkontinenz-Symptome signifikant (gewichtete Mitteldifferenz −2,53; p < 0,001) und Blasenüberaktivität (−7,13; p < 0,001). Lebensqualität zeigte keine signifikante Verbesserung (−0,88; p = 0,002). Sensitivitätsanalyse bestätigte Ergebnisstabilität ohne Publication Bias.",
-  "aufgenommen": "2026-11-21"
+  "aufgenommen": "2026-11-21",
+  "doi": "10.1097/MD.0000000000051670",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "errata": []
  },
  {
   "pmid": "43062990",
@@ -2155,7 +3080,14 @@
   "title": "Thrombektomie bei isolierter A.-cerebri-posterior-Okklusion ohne Vorteil",
   "sum": "Multizentrisches spanisches Register mit 636 Patienten zur Frage, ob Thrombektomie besser ist als konservative Therapie bei Hirninfarkt durch isolierte Okklusion der hinteren Hirnarterie.",
   "result": "Nach inverser Wahrscheinlichkeits-Gewichtung zeigten sich vergleichbare 90-Tage-Funktionsergebnisse (66% vs. 66%; OR 0,99; 95%-KI 0,59–1,67; p = 0,977). Thrombektomie war mit früher neurologischer Verbesserung assoziiert (NIHSS-Besserung ≥4: 47% vs. 34%; OR 2,07; 95%-KI 1,22–3,51; p = 0,007). Symptomatische intrakranielle Blutung trat bei 5,1% nach Thrombektomie, 0,2% nach konservativer Therapie auf.",
-  "aufgenommen": "2026-11-21"
+  "aufgenommen": "2026-11-21",
+  "doi": "10.1093/esj/aakag149",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study",
+   "Observational Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43062989",
@@ -2168,7 +3100,13 @@
   "title": "Geschlecht und Armut beeinflussen Outcome nach Thrombektomie unterschiedlich",
   "sum": "Registerstudie mit 1.219 Patienten zur Frage, ob sozioökonomische Deprivation Schlaganfall-Outcomes nach Thrombektomie bei Frauen und Männern unterschiedlich beeinflusst.",
   "result": "Frauen mit höherer Deprivation hatten signifikant schlechtere funktionelle Outcomes (mRS 3–6) mit Odds Ratio 2,32 (95%-KI 1,60–3,36), während dieser Effekt bei Männern nicht auftrat (OR 1,32; 95%-KI 0,95–1,83; Interaktions-p = 0,026). Frühe neurologische Verschlechterung trat bei deprivalegen Frauen 2,73-fach häufiger auf als bei Kontrollen (OR 2,73; 95%-KI 1,50–4,97), bei Männern nicht signifikant. Die mechanische Revaskularisierung war in beiden Gruppen erfolgreich.",
-  "aufgenommen": "2026-11-21"
+  "aufgenommen": "2026-11-21",
+  "doi": "10.1093/esj/aakag141",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43059214",
@@ -2181,7 +3119,12 @@
   "title": "Thrombektomie-Ausweitung bei jungen Erwachsenen senkt Sterblichkeit nicht",
   "sum": "Nationale Register-Analyse von 20.533 Hospitalisierungen junger Erwachsener (18–50 Jahre) mit Hirninfarkt über 7 Jahre zur Frage, ob steigende Thrombektomie-Raten die Krankenhaussterblichkeit senken.",
   "result": "Thrombektomie-Quote verdoppelte sich von 6,3% (2016) auf 12,1% (2022), p < 0,001. Die In-Hospital-Mortalität blieb stabil bei 2,8% über den gesamten Zeitraum. Unabhängige Mortalitäts-Prädiktoren waren Malignität (OR 8,45), Intubation (OR 4,85), Koma (OR 3,73), Hirnödem (OR 2,16) und akutes Nierenversagen (OR 1,85).",
-  "aufgenommen": "2026-11-21"
+  "aufgenommen": "2026-11-21",
+  "doi": "10.1111/ene.70789",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43056661",
@@ -2194,7 +3137,12 @@
   "title": "Migräne mit Aura: 2-fach erhöhtes Schlaganfallrisiko innerhalb 90 Tage",
   "sum": "Nationale US-Register-Kohorte von 64,8 Mio. Patienten zur Frage, ob Migräne mit Aura während Hospitalisierung mit Schlaganfall-Wiederaufnahme innerhalb 90 Tagen assoziiert ist.",
   "result": "Von 75.460 Patienten mit Migräne-mit-Aura-Diagnose wurden 272.812 (0,42% aller Patienten) innerhalb 90 Tagen mit Hirninfarkt wiederaufgenommen. Migräne mit Aura war mit erhöhtem Schlaganfall-Risiko assoziiert (adjustierte Hazard Ratio 1,98; 95%-KI 1,68–2,35; p < 0,001). Migräne ohne Aura (aHR 0,86; p = 0,392) und unspezifische Migräne (aHR 0,96; p = 0,257) zeigten keinen Zusammenhang.",
-  "aufgenommen": "2026-11-21"
+  "aufgenommen": "2026-11-21",
+  "doi": "10.1212/WNL.0000000000218771",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43053122",
@@ -2207,7 +3155,13 @@
   "title": "CLivD-Score sagt Demenz, Herzerkrankung und Sterblichkeit voraus",
   "sum": "Prospektive UK-Biobank-Kohortenstudie mit 88.449 Teilnehmern und 9,76-Jahren Nachverfolgung zur Frage, ob ein nicht-invasiver Score für fortgeschrittene Lebererkrankung (CLivD) auch das Risiko für Demenz, kardiovaskuläre Erkrankung und Sterblichkeit vorhersagt.",
   "result": "Im höchsten CLivD-Quartil Q4 gegenüber Q1 betrugen die Hazard Ratios für Demenz HR 5,57 (95%-KI 4,37–7,11), kardiovaskuläre Erkrankung HR 4,23 (95%-KI 3,93–4,55), Krebs HR 2,27 (95%-KI 2,17–2,38) und Sterblichkeit HR 4,77 (95%-KI 4,31–5,28), alle p < 0,001. Nach Adjustierung für Alter und Geschlecht blieben die Assoziationen für CLivDlab bei allen Endpunkten signifikant. Kaplan-Meier-Kurven zeigten dosisabhängige steigende kumulative Inzidenz.",
-  "aufgenommen": "2026-11-21"
+  "aufgenommen": "2026-11-21",
+  "doi": "10.1186/s12916-026-05166-3",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "errata": []
  },
  {
   "pmid": "43056654",
@@ -2220,7 +3174,15 @@
   "title": "Rimegepant täglich reduziert Migränetage um 1,8 Tage pro Monat",
   "sum": "Randomisierte Phase-4-Studie in 10 Ländern an 692 Patienten mit episodischer Migräne (4–14 Anfälle/Monat), die 12 Wochen lang täglich oder jeden zweiten Tag Rimegepant oder Placebo erhielten.",
   "result": "Rimegepant 75 mg täglich reduzierte monatliche Migränetage gegenüber Placebo um 1,8 Tage (95%-KI −2,35 bis −1,19; p<0,0001); auch jeden zweiten Tag war wirksam (−0,6 Tage, p=0,022). Alle fünf Sekundärendpunkte waren für die tägliche Dosis signifikant. Nebenwirkungen waren meist mild bis moderat.",
-  "aufgenommen": "2026-11-20"
+  "aufgenommen": "2026-11-20",
+  "doi": "10.1212/WNL.0000000000218773",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Multicenter Study",
+   "Clinical Trial, Phase IV"
+  ],
+  "errata": []
  },
  {
   "pmid": "43055300",
@@ -2233,7 +3195,13 @@
   "title": "Demenz-Krisenaufnahmen: Somatische Stabilität bei kognitiver Instabilität",
   "sum": "Niederländische retrospektive Analyse von 419 Heimbewohnern (304 Krisenaufnahmen, 115 geplante Aufnahmen) mit Vergleich klinischer und kontextueller Faktoren in den 3 Monaten vor Aufnahme.",
   "result": "Krisenaufnahmen (n=304) waren charakterisiert durch trotz somatischer Stabilität deutliche kognitive Verschlechterung, steigende Verhaltenssymptome und zunehmende Belastung von Bezugspersonen. Mehr Notfallbesuche ohne Hospitalisierung, mehr Verhaltensvorfälle und höhere Psychopharmaka-Nutzung in der Vorperiode; hoher Anteil von Zwangseinweisungen.",
-  "aufgenommen": "2026-11-20"
+  "aufgenommen": "2026-11-20",
+  "doi": "",
+  "pubtype": [
+   "English Abstract",
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43054134",
@@ -2246,7 +3214,12 @@
   "title": "Persönliche Schlaganfall-Exposition verdoppelt Erkennungsquoten bei Studierenden",
   "sum": "Querschnittstudie an 393 palästinensischen Universitätsstudierenden zur Assoziation zwischen Schlaganfall-Familiengeschichte/persönlicher Bekanntschaft mit Patienten und Schlaganfall-Wissen (20-Item-Test).",
   "result": "Studierende, die jemanden mit Schlaganfall kannten, erzielten höhere Testwerte (12,48±4,47 vs. 11,59±4,88 Punkte; p=0,038); adjustierte Odds Ratio für ≥10/20 Punkte: 2,33 (95%-KI 1,29–4,22). Mit Familiengeschichte und persönlichem Kontakt: OR 2,90 (95%-KI 1,23–6,84).",
-  "aufgenommen": "2026-11-20"
+  "aufgenommen": "2026-11-20",
+  "doi": "10.3389/fneur.2026.1930153",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43052823",
@@ -2259,7 +3232,12 @@
   "title": "Diabetes und Vorhofflimmern erhöhen 30-Tage-Wiederaufnahmen um 50–85 %",
   "sum": "Retrospektive chinesische Kohortenstudie an 962 Patienten mit erstem Hirninfarkt zur Identifikation von Faktoren für ungeplante Wiederaufnahmen innerhalb von 30 Tagen.",
   "result": "30-Tage-Wiederaufnahmerate: 10,2 %; mit Diabetes: adjustierte OR 1,49 (95%-KI 1,01–2,21); mit Vorhofflimmern: OR 1,85 (95%-KI 1,10–3,11). Höhere NIHSS bei Aufnahme, Entlass-mRS≥3, Alter und HbA1c waren ebenfalls assoziiert. 90-Tage-Wiederaufnahmerate: 15,9 %.",
-  "aufgenommen": "2026-11-20"
+  "aufgenommen": "2026-11-20",
+  "doi": "10.1186/s12883-026-05313-6",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43050638",
@@ -2272,7 +3250,12 @@
   "title": "Migräne und Rauchen: 3,6-fach erhöhtes Schlaganfallrisiko bei Frauen",
   "sum": "Dänische Kohortenstudie an 1,68 Millionen Frauen (1996–2022) mit Analyse des kombinierten Effekts von Migräne und Rauchen auf das Schlaganfallrisiko innerhalb von 20 Jahren.",
   "result": "Bei Frauen mit Migräne und Rauchen betrug die 20-Jahres-Inzidenz des ischämischen Schlaganfalls 2,8 % (vs. 0,8 % ohne beide Risikofaktoren); adjustierte Hazard Ratio 3,61 (95%-KI 3,03–4,31). Das additive Interaktionsrisiko betrug 0,67 (95%-KI 0,22–1,13), was auf einen Synergieeffekt deutet, der über die einfache Summation hinausgeht.",
-  "aufgenommen": "2026-11-20"
+  "aufgenommen": "2026-11-20",
+  "doi": "10.1212/WNL.0000000000218752",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43021139",
@@ -2285,7 +3268,14 @@
   "title": "Verhaltens- und psychologische Symptome der Demenz: 43,5 % aller Pflegetage betroffen",
   "sum": "Schwedische Langzeitbeobachtung von 230 Heimbewohnern mit Demenz über median 270 Tage mit täglichen digitalisierten Registerungen von 12 BPSD-Symptomen durch Pflegepersonal am Ende jeder Schicht.",
   "result": "Kumulative Symptom-Prävalenz (irgendwann während Beobachtung): 90 % (Agitation) bis 70 % (Euphorie). Mittlere tägliche Prävalenz deutlich niedriger (4–18 %); Symptome an median 43,5 % aller registrierten Tage vorhanden. Abendschicht hatte höchste Häufigkeit, Nachtschicht niedrigste (außer Schlafstörungen). Große Variation zwischen sechs Einrichtungen.",
-  "aufgenommen": "2026-11-20"
+  "aufgenommen": "2026-11-20",
+  "doi": "10.1186/s12877-026-08537-w",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study",
+   "Multicenter Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43050456",
@@ -2298,7 +3288,12 @@
   "title": "Krebserkrankung verschlechtert Einjahresergebnis nach Hirninfarkt dosisabhängig",
   "sum": "Population-basierte Studie zu Auswirkungen aktiver Krebserkrankung auf Mortalität und funktionelle Outcome nach ischämischen Hirninfarkt in Frankreich (2017–2022).",
   "result": "Bei 1.351 Patienten war die Einjahres-Mortalität: ohne Krebs 27,2%, mit Krebs in Remission 29,2%, aktiver nicht-metastasierter Krebs 41,7%, metastasierter Krebs 64,2%. Nach Adjustierung: aktiver nicht-metastasierter Krebs Hazard Ratio 1,58 (95%-KI 1,07–2,32), metastasierter Krebs HR 4,80 (95%-KI 3,30–6,97). Metastasierter Krebs war mit schlechterem funktionellem Outcome insgesamt assoziiert (Odds Ratio 9,04; 95%-KI 4,64–17,6), aber unter 19 Überlebenden zeigte sich kein Überschuss an Behinderung.",
-  "aufgenommen": "2026-11-19"
+  "aufgenommen": "2026-11-19",
+  "doi": "10.1093/esj/aakag145",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43050188",
@@ -2311,7 +3306,12 @@
   "title": "Fragmentierter Schlaf und geringe Aktivität verdoppeln Demenzrisiko",
   "sum": "Prospektive britische Kohortenstudie zu Schlafs-Wach-Profilen mittels Akzelerometrie und Demenzvorkommen über 12,3 Jahre bei 3.973 älteren Erwachsenen (Whitehall-II-Kohort).",
   "result": "379 Demensfälle während medianer 12,3 Jahre Follow-up. Profil 7 (geringe Rest-Aktivitäts-Rhythmik, niedrige Aktivität, schlechter Schlaf) versus Profil 3 (robuste Rhythmik, gute Aktivität, guter Schlaf): Hazard Ratio 1,94 (95%-KI 1,32–2,84). Profil 8 (hohe Amplitude, unruhiger Schlaf): HR 1,96 (95%-KI 1,27–3,03). Für kognitiven Verfall (10 Jahre): Profil 7 Unterschied –0,14 (95%-KI –0,26 bis –0,02), Profil 9 –0,28 (95%-KI –0,44 bis –0,13).",
-  "aufgenommen": "2026-11-19"
+  "aufgenommen": "2026-11-19",
+  "doi": "10.1001/jamanetworkopen.2026.44843",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43049218",
@@ -2324,7 +3324,13 @@
   "title": "Serum-Neurofilament-light-Messungen zeigen hohe Laborvergleichbarkeit",
   "sum": "Deutsches Multi-Center-Ringversuch (5 Labore) zur Bestimmung von Serum-Neurofilament-Light (sNfL) mit standardisiertem Protokoll bei 128 Blutspender und 24 MS-Patienten mittels Quanterix HD-X Analyzer.",
   "result": "sNfL stieg mit Alter um ~0,15 pg/mL pro Jahr (Altersrange 21–60 Jahre). Messungen über die 5 Labore zeigten hohe Vergleichbarkeit mit durchschnittlicher Variationskoeffizient von 11%. Mittlere AUC zur Trennung von MS-Kohort von gesunden Spendern 0,79 (95%-KI 0,68–0,88) mit identischen altersabhängigen Schwellenwerten über alle Zentren.",
-  "aufgenommen": "2026-11-19"
+  "aufgenommen": "2026-11-19",
+  "doi": "10.1111/ene.70803",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43047475",
@@ -2337,7 +3343,13 @@
   "title": "Dimethylfumarat bei schubförmiger MS: 70% NEDA-3-Rate über zwei Jahre",
   "sum": "Multizentrische retrospektive Real-World-Studie aus der Türkei (61 Kliniken) mit 1.749 MS-Patienten zu Verträglichkeit und Effektivität von Dimethylfumarat; Daten über 24 Monate erhoben.",
   "result": "EDSS-Score signifikant besser ab Monat 6. Nine-Hole-Peg-Test verbessert, Timed-25-Foot-Walk ohne signifikante Änderung. Etwa 70% der Patienten erreichten NEDA-3-Status bei 1- und 2-Jahres-Follow-up. Häufigste Nebenwirkungen: Flushing und gastrointestinale Symptome (häufiger bei Frauen, niedrigerem Gewicht, niedrigerem BMI). Leukozyten und Lymphozyten initial gesenkt, dann stabilisiert; vorübergehende Leberenzym-Erhöhungen normalisiert.",
-  "aufgenommen": "2026-11-19"
+  "aufgenommen": "2026-11-19",
+  "doi": "10.3389/fneur.2026.1920500",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43046787",
@@ -2350,7 +3362,12 @@
   "title": "Zufriedenheit mit Neurorehabilitation bei Parkinson korreliert mit Lebensqualität",
   "sum": "Longitudinale Registerstudie in Schweden mit 173 Parkinson-Patienten in stationärer ambulanter Neurorehabilitation; Erhebungen bei Aufnahme, Entlassung und 1-Jahres-Follow-up.",
   "result": "Über 82% der Patienten waren mit Rehabilitation bei Entlassung zufrieden. Hohe Zufriedenheit mit mehreren Rehabilitationsaspekten assoziiert mit höheren Scores auf Life-Satisfaction-Questionnaire (LiSat-11) und EQ-5D bei Entlassung; bei 1-Jahres-Follow-up weniger Assoziationen. Männer und Patienten älter als 69 Jahre zeigten breitere Assoziationen als Frauen und jüngere Patienten.",
-  "aufgenommen": "2026-11-19"
+  "aufgenommen": "2026-11-19",
+  "doi": "10.2340/jrm.v58.46214",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43045982",
@@ -2363,7 +3380,15 @@
   "title": "Stereoelektroen­zephalo­graphie erreicht höhere Anfallsfreiheit als Hirnoberflächenelektroden",
   "sum": "Metaanalyse von 7 Studien (1.156 SEEG- und 737 Subdural-Grid-Patienten) zu Anfallsergebnissen und Komplikationen bei invasivem Monitoring vor Epilansiechirurgie.",
   "result": "SEEG assoziiert mit höheren Odds auf Anfallsfreiheit (OR 1,72; 95%-KI 1,33–2,22). SEEG durchgehend mit niedrigeren Infektionsraten und reduzierten postoperativen Schmerzmittelbedarf verbunden. Hirnblutungen und neurologische Defizite vergleichbar, teilweise höhere Hirnblutungen unter SEEG. Autoren betonen: Vergleichbarkeit der Patientenpopulationen fraglich; größere Studien mit vergleichbaren Kohorten erforderlich.",
-  "aufgenommen": "2026-11-19"
+  "aufgenommen": "2026-11-19",
+  "doi": "10.1186/s12883-026-05231-7",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis",
+   "Comparative Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43044079",
@@ -2376,7 +3401,13 @@
   "title": "EEG-Score sagt therapieresistente Epilepsie bei Säuglingen zuverlässig voraus",
   "sum": "Validierungsstudie an 123 Kindern mit Infantile Epileptic Spasms Syndrome, ob der BASED-Score (EEG-Bewertung) therapieresistente Epilepsie prognostiziert.",
   "result": "BASED 4/5 zeigte hohe Spezifität (88,1 %) zur Vorhersage therapieresistenter Epilepsie mit positivem Likelihood-Ratio 4,4 (95%-KI 2,1–9,1). Sensitivität 51,6 %, positiver Vorhersagewert 82,5 %.",
-  "aufgenommen": "2026-11-18"
+  "aufgenommen": "2026-11-18",
+  "doi": "10.1212/WNL.0000000000218751",
+  "pubtype": [
+   "Journal Article",
+   "Validation Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43043942",
@@ -2389,7 +3420,12 @@
   "title": "Ventrikelkatheter-Infektionen treten bei 5,7 % der Hirninfarkt-Patienten auf",
   "sum": "Registerauswertung von 26.988 Patienten mit Ventrikelkatheter nach akutem Schlaganfall, subarachnoidaler oder intrazerebraler Blutung und Schädel-Hirn-Trauma an 340 US-Kliniken 2019–2024.",
   "result": "Ventrikulostomie-bedingte Infektionen (VRI) traten in 5,7 % auf (1.526/26.988): Hirninfarkt 5,8 %, subarachnoidale Blutung 6,3 %, intrazerebrale Blutung 5,4 %, Schädel-Hirn-Trauma 5,0 %. Infektionsrisiko stieg mit Komorbiditäten (≥3: aOR 9,38; 95%-KI 3,54–38,13) und fiel mit Alter (>80 Jahre: aOR 0,37; 95%-KI 0,26–0,53).",
-  "aufgenommen": "2026-11-18"
+  "aufgenommen": "2026-11-18",
+  "doi": "10.1371/journal.pone.0362962",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43043181",
@@ -2402,7 +3438,14 @@
   "title": "Thrombektomie auch 24–96 Stunden nach Schlaganfall verbessert Outcome",
   "sum": "Retrospektive Kohortenstudie aus acht chinesischen Schlaganfall-Zentren mit 308 Patienten zur Effektivität der endovaskulären Therapie versus alleinige medikamentöse Therapie bei großen Gefäßverschlüssen in der 24- bis 96-Stunden-Phase.",
   "result": "Funktionelle Unabhängigkeit (mRS 0–2) nach 90 Tagen: EVT 50,7 % vs. medikamentös 28,2 % (p<0,001). Nach multivariater Anpassung Odds Ratio 3,8 (95%-KI 2,1–6,8), nach Propensity-Score-Matching 4,4 (95%-KI 2,4–8,1). Symptomatische Blutung 5,9 % vs. 2,9 % (p=0,26), keine Mortalitätsunterschiede.",
-  "aufgenommen": "2026-11-18"
+  "aufgenommen": "2026-11-18",
+  "doi": "10.1148/radiol.253919",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study",
+   "Multicenter Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43040216",
@@ -2415,7 +3458,12 @@
   "title": "Früherkennung von Schlaganfall in der Telefonleitstelle verbessert Thrombolyse-Raten",
   "sum": "Dänische Registerauswertung zur Genauigkeit der Schlaganfallerkennung durch Telefonleitstellendisponenten und deren Auswirkung auf Versorgungswege.",
   "result": "Von 2581 Patienten mit bestätigtem Schlaganfall/TIA erkannten Disponenten 75 % (Sensitivität). Erkannte Fälle erreichten zu 46 % häufiger eine Stroke Unit (RR 1,46; 95%-KI 1,38–1,54) und erhielten zu 43 % häufiger Thrombolyse (RR 1,43; 95%-KI 1,12–1,82).",
-  "aufgenommen": "2026-11-18"
+  "aufgenommen": "2026-11-18",
+  "doi": "10.1186/s12873-026-01732-3",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43040072",
@@ -2428,7 +3476,12 @@
   "title": "Medikamentenadhärenz nach Schlaganfall: Betreuer verbessern Compliance",
   "sum": "Irische Kohortenstudie zu Faktoren, die die Einhaltung sekundärpräventiver Medikation nach Schlaganfall ein Jahr später beeinflussen.",
   "result": "Von 197 Patienten zeigten 79 % hohe Adhärenz zu Antithrombotika, Antihypertensiva und Lipidsenkern. Längerer Krankenhausaufenthalt (p=0,03), post-Schlaganfall-Behinderung (p<0,001) und Betreuer-Einbindung (p<0,001) waren signifikant mit hoher Adhärenz assoziiert.",
-  "aufgenommen": "2026-11-18"
+  "aufgenommen": "2026-11-18",
+  "doi": "10.1007/s00228-026-04216-2",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "42993346",
@@ -2441,7 +3494,14 @@
   "title": "Kleine Verbesserungen in Gesundheit nach Schlaganfall sind für ältere Patienten klinisch bedeutsam",
   "sum": "Niederländische prospektive Multizenterstudie an 125 Älteren (≥70 Jahren) mit Hirninfarkt/TIA zur Bestimmung der minimalen klinisch relevanten Veränderung des PROMIS Global Health Fragebogens.",
   "result": "Minimale klinisch relevante Veränderung (MIC) für die Subskala Physical Global Health: 1,3 Punkte. Kleine Verbesserungen sind in dieser Population klinisch bedeutsam. MIC für Mental Global Health konnte nicht zuverlässig geschätzt werden.",
-  "aufgenommen": "2026-11-18"
+  "aufgenommen": "2026-11-18",
+  "doi": "10.1007/s11136-026-04426-2",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study",
+   "Observational Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43038489",
@@ -2454,7 +3514,12 @@
   "title": "α-Synuclein-Seed-Typen in der Liquordiagnostik unterscheiden Synukleinopathien",
   "sum": "Prospektive Klinik-Kohortenstudie (1.059 Patienten, 2009–2025) zur Häufigkeit und klinischen Assoziation von zwei Typen α-Synuclein-Seeds in Liquor bei Bewegungsstörungen mittels Seed-Amplification-Assay.",
   "result": "Syn-Seeds wurden bei 54,2% nachgewiesen; Typ1 dominierte (88,5%). Hohe Positivität bei Parkinsons (84,7%), Lewy-Körper-Demenz (93,4%), MSA (84,5%) und isoliertem RBD (80,0%). Typ2-Seeds waren charakteristisch für MSA (79,6% der Seeds in MSA, aber nur 2,6% in Non-MSA-Patienten). Typ1-Seeds korrelierten mit Hyposmie (OR 0,67 pro Punkt UPSIT-Skala) und Halluzinationen. Die Seed-Typisierung verbessert die Früherkennung atypischer MSA-Präsentationen.",
-  "aufgenommen": "2026-11-17"
+  "aufgenommen": "2026-11-17",
+  "doi": "10.1212/WNL.0000000000218763",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43037720",
@@ -2467,7 +3532,12 @@
   "title": "MR-gesteuerter Fokus-Ultraschall bei Parkinson-Tremor: >70% Verbesserung in 6 Monaten",
   "sum": "Prospektive Fallserie (74 Patienten, 60 bei 1 Mon., 42 bei 3 Mon., 45 bei 6 Mon., 17 bei 12 Mon.) zu Effektivität und Sicherheit der MR-gesteuerten Fokus-Ultraschall-Thalamotomie für therapieresistenten Tremor und Korrelation mit Läsionsmorphologie.",
   "result": "Hand- und Bein-Tremor-Scores verbesserten sich signifikant zu allen Zeitpunkten (p<0,001), mit >70% Verbesserung bei 6 Monaten. Nebenwirkungen bei 71% (1 Mon.), 39% (3 Mon.), 27% (6 Mon.), meist mild und vorübergehend; 5 Patienten moderate, 1 schwere Nebenwirkung (überwiegend bis 6 Mon. resolvierend). Größere Läsion-Überlappung mit VLpv und anterior/dorsal gelegene Läsionen assoziiert mit besserer Tremor-Verbesserung.",
-  "aufgenommen": "2026-11-17"
+  "aufgenommen": "2026-11-17",
+  "doi": "10.1007/s00415-026-14240-y",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43037185",
@@ -2480,7 +3550,12 @@
   "title": "Erste-Anfälle-Dienste in Europa: Verfügbarkeit 51,7%, positive Facheinstellung",
   "sum": "Survey der Europäischen Neurologenakademie an 441 Fachpersonen aus 72 Ländern zur Verfügbarkeit und Bewertung spezialisierter Dienste für Erstanfallpatienten.",
   "result": "171 von 331 Zentren in Europa (51,7%) berichteten über First-Seizure-Services; höchste Verfügbarkeit in Nordeuropa (74,0%), niedrigste in Osteuropa (35,5%). 90,9% der Befragten hielten FSSs für Standard, 93,2% glaubten an bessere Outcomes, 83,0% an Kosteneffizienz. Barrieren: begrenzte Infrastruktur, Finanzierung, Fachkräftemangel. Verfügbarkeit korrelierte mit BIP und Gesundheitsausgaben pro Kopf.",
-  "aufgenommen": "2026-11-17"
+  "aufgenommen": "2026-11-17",
+  "doi": "10.1111/ene.70792",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43035558",
@@ -2493,7 +3568,13 @@
   "title": "Migräneprävention: Spanish-Consensus empfiehlt ≥4 Kopfschmerztage als Schwellenwert",
   "sum": "Delphi-Konsensus von 88 Migrän­especialisten (2 Runden) zur Optimierung der präventiven Migränebehandlung unter Berücksichtigung neuer Therapien (CGRP-Inhibitoren, Gepants, OnabotulinumtoxinA).",
   "result": "Alle 14 Empfehlungen erreichten Konsens nach zwei Abstimmungsrunden. Präventive Therapie empfohlen ab ≥4 Migränetagen/Monat oder moderat-schwerer Kopfschmerztage mit Lebensqualitätsbeeinträchtigung. Therapieziel: Migränefreiheit oder minimale Anfallsfrequenz/-intensität. Optimalitätskriterium: <4 moderat-schwere Kopfschmerztage in 3 Monaten. Therapiedauer ≥12 Monate nach Erreichen optimaler Kontrolle. Switch oder Kombinationen bei unzureichendem Ansprechen erwogen.",
-  "aufgenommen": "2026-11-17"
+  "aufgenommen": "2026-11-17",
+  "doi": "10.1007/s10072-026-09538-8",
+  "pubtype": [
+   "Journal Article",
+   "Consensus Statement"
+  ],
+  "errata": []
  },
  {
   "pmid": "42996178",
@@ -2506,7 +3587,12 @@
   "title": "Hirnperfusions-Ultraschall verbessert klinische Schlaganfall-Skalen bei LVO-Triage",
   "sum": "Retrospektive Sekundäranalyse der SONAS-Studie (20 Patienten mit akutem Hirninfarkt ± Large-Vessel-Occlusion), um den Zusatzwert portabler Hirnperfusions-Ultraschall-Geräte zu klinischen Prehospital-Skalen zu bewerten.",
   "result": "Brain-Perfusion-Ultraschall (BPU) und beste Prehospital-Skalen (CG-FAST, RACE) zeigten vergleichbare Sensitivität/Spezifität einzeln, misklassifizierten aber einzeln Patienten. Die Kombination ermöglichte zuverlässige Klassifizierung in drei Gruppen: (A) \"highly probably LVO\" (Endovascular-Zentrum), (B) \"highly probable non-LVO\" (nächste Stroke Unit), (C) \"not assessable\". BPU + ph-ICH identifizierte 3 falsch-positive ICH-Verdachte, alle mit Perfusionsdefiziten im BPU.",
-  "aufgenommen": "2026-11-17"
+  "aufgenommen": "2026-11-17",
+  "doi": "10.3389/fneur.2026.1924664",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "42995513",
@@ -2519,7 +3605,12 @@
   "title": "IPOS-Dem-Validierung: Fachkonsens zu personenzentrierter Fremdbeurteilung bei Demenz",
   "sum": "Transparente Expertenkonsultation (Workshop + Online-Survey) mit 27 Workshop- und 31 Survey-Teilnehmern (Demenz-, Palliativ- und Geriatrie-Fachleute, Angehörige) zur Verbesserung der Inhaltsvalidität des proxy-basierten Outcomes IPOS-Dem für Demenzpatienten.",
   "result": "Aus dem Workshop entstanden 179 Einzelempfehlungen, nach Deduplication 61 empfehlungen in 3 Themenblöcken. Höchste Übereinstimmung für 4 Trainingsempfehlungen (mediane Zustimmung ≥8/9): Schulung zu personenzentriertem Assessment und zuverlässiger Fremdbeurteilung. Kritische Erkenntnis: Der Begriff \"affected by\" ist zentral für Validität, schafft aber Herausforderungen bei Fremdbeurteilung. Revidierte IPOS-Dem nun mit Trainings- und Decision-Support-Tools zur Verbesserung der Versorgungsqualität.",
-  "aufgenommen": "2026-11-17"
+  "aufgenommen": "2026-11-17",
+  "doi": "10.1002/gps.70264",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43026199",
@@ -2532,7 +3623,14 @@
   "title": "Kognitive Verhaltenstherapie gegen Post-Schlaganfall-Depression: Metaanalyse mit Vergleich standard versus adaptierter Ansätze",
   "sum": "Systematisches Review und Metaanalyse von 11 randomisierten kontrollierten Studien mit 994 Patienten zur Effektivität kognitiv-verhaltenstherapeutischer Interventionen gegen depressive Symptome nach Schlaganfall.",
   "result": "CBT-Interventionen reduzieren Post-Schlaganfall-Depression signifikant versus Kontrolle (SMD −1,00; 95%-KI: −1,61 bis −0,39; p=0,001), mit erheblicher Heterogenität (I²=95%). Adaptierte CBT zeigte signifikanten gepoolten Effekt (SMD −1,16; 95%-KI: −1,92 bis −0,40; p=0,003; I²=94%), Standard-CBT nicht (SMD −0,58; p=0,23). Keine signifikanten Unterschiede zwischen adaptiert und standard (p=0,35).",
-  "aufgenommen": "2026-11-16"
+  "aufgenommen": "2026-11-16",
+  "doi": "10.1002/cpp.70342",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "errata": []
  },
  {
   "pmid": "43015290",
@@ -2545,7 +3643,12 @@
   "title": "Vorklinische depressive Symptome und Metabolomsignatur als Prädiktor für Parkinson-Risiko",
   "sum": "Prospektive Untersuchung von 451.922 Parkinson-freien Personen der UK Biobank über median 14,6 Jahre zur Assoziation depressiver Symptome und metabolomischer Profile mit Parkinson-Inzidenz.",
   "result": "3.108 (0,7%) entwickelten Parkinson. Höhere depressive Symptome waren linear mit erhöhtem Parkinson-Risiko assoziiert (HR 1,11; 95%-KI: 1,07–1,15 pro Punkt auf 0–6-Skala). Personen mit möglicher depressiver Störung hatten 36% erhöhtes Risiko (HR 1,36; 1,15–1,61). Mit hohem genetischem Risiko kombiniert war die HR 2,15 (1,74–2,65; Interaktions-p=0,028). Metabolomisches Profil (Fettsäuren, Lipoproteine) machte 15% der Assoziation aus.",
-  "aufgenommen": "2026-11-16"
+  "aufgenommen": "2026-11-16",
+  "doi": "10.1038/s41398-026-04364-0",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43007516",
@@ -2558,7 +3661,12 @@
   "title": "Subjektive Kognitiver Rückgang als Frühmarker für kognitive Beeinträchtigung bei Parkinson",
   "sum": "Untersuchung, ob subjektive Kognitive Beschwerden bei Parkinson-Patienten (PD-SCD) mit späteren messbaren kognitiven Verschlechterungen assoziiert sind und wie Stimmungssymptome diese Beziehung beeinflussen.",
   "result": "Baseline-Prävalenz von PD-SCD lag bei 21,66% (PPMI-Kohorte) und 18,31% (Luxemburg-Studie). PD-SCD war mit erhöhtem Risiko für kognitiven Niedergang über die Zeit assoziiert; apathy, depression und anxiety waren signifikant häufiger in der PD-SCD-Gruppe. PD-SCD erwies sich als relevanter \"at-risk state\" für Kognitionsbeeinträchtigung und als potenzieller dynamischer Prädiktor von Verlaufsmustern kognitiver Beeinträchtigung.",
-  "aufgenommen": "2026-11-16"
+  "aufgenommen": "2026-11-16",
+  "doi": "10.1007/s00415-026-14235-9",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43001342",
@@ -2571,7 +3679,12 @@
   "title": "World-Wide FINGERS Biorepository für Demenzprävention: Harmonisierung biomarkergestützter Forschung weltweit",
   "sum": "Netzwerk-Umfrage der World-Wide FINGERS Initiative zur Standardisierung von Bioprobensammlung, Verarbeitung und Biomarker-Messungen in Demenzpräventionsstudien über 39 Zentren in 25 Ländern.",
   "result": "30 von 39 Studien hatten oder entwickelten Biorepositories; 4 planten, 5 hatten keine Sammlung. Klinische Biomarker (Lipide, Glukose, Leber-/Nierenfunktion) wurden auch in ressourcenlimitierten Settings erhoben. Viele Studien maßen Alzheimer-bezogene Biomarker (blut- und CSF-basiert); multi-omics-Plattformen wurden zunehmend genutzt. Preanalytische Leitlinien wurden bereitgestellt.",
-  "aufgenommen": "2026-11-16"
+  "aufgenommen": "2026-11-16",
+  "doi": "10.1002/alz.71949",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43001328",
@@ -2584,7 +3697,13 @@
   "title": "Schlafmuster und genetische Risiken für Demenzinzidenz bei schwedischen Zwillingen",
   "sum": "Untersuchung von phänotypischen und genetisch vorhergesagten Schlafmerkmalen als Risikofaktoren für Demenz in einer schwedischen Zwillingskohorte mit Registerdiagnosen.",
   "result": "Bei 13.087 Personen (mittl. Alter 70,3 Jahre) war längere Schlafdauer mit niedrigerem Demenzrisiko assoziiert (HR 0,93; 95%-KI: 0,86–1,00; p=0,04); bei 16.164 genotypisierten Personen war höheres polygenes Risiko für Tagesmüdigkeit mit erhöhtem Demenzrisiko verbunden (HR 1,12; 95%-KI: 1,01–1,23; p=0,03), unabhängig vom phänotypischen Nickerchen.",
-  "aufgenommen": "2026-11-16"
+  "aufgenommen": "2026-11-16",
+  "doi": "10.1002/alz.71977",
+  "pubtype": [
+   "Journal Article",
+   "Twin Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43000399",
@@ -2597,7 +3716,13 @@
   "title": "REFUEL-MS: digitale App gegen MS-Fatigue – Studienprotokoll für randomisierte Kontrollierte Studie",
   "sum": "Randomisierte kontrollierte Studie zum Vergleich einer App-basierten kognitiv-verhaltenstherapeutischen Intervention mit unterstützung durch Fachpersonen gegen MS-Fatigue versus Standardversorgung im britischen NHS; primäres Outcome ist Fatigue-Schweregrad nach 6 Monaten.",
   "result": "Zielstichprobe 378 Patienten; primärer Endpunkt ist Chalder Fatigue Questionnaire (CFQ) an 6 Monaten. Sekundäre Outcomes umfassen Fatigue-Auswirkungen, Stimmung, Lebensqualität, Servicenutzung und unerwünschte Ereignisse. Sicherheit und Kosteneffektivität werden evaluiert; qualitative Interviews mit Teilnehmern zur Nutzererfahrung geplant.",
-  "aufgenommen": "2026-11-16"
+  "aufgenommen": "2026-11-16",
+  "doi": "10.1186/s13063-026-09925-8",
+  "pubtype": [
+   "Journal Article",
+   "Clinical Trial Protocol"
+  ],
+  "errata": []
  },
  {
   "pmid": "43024369",
@@ -2610,7 +3735,12 @@
   "title": "Schilddrüsenerkrankung mit erhöhtem ALS-Risiko assoziiert",
   "sum": "Kohortenstudie an 42.684 Patienten mit Schilddrüsenerkrankung aus der UK Biobank (2006–2022) zur Assoziation mit ALS-Entwicklung.",
   "result": "Schilddrüsenerkrankung war mit erhöhtem ALS-Risiko assoziiert (Hazard Ratio 1,44, 95%-KI 1,02–2,02). Hyperthyreose zeigte potential erhöhtes Risiko bei Personen ≤60 Jahren (HR 21,22) und Frauen (HR 3,02). Die Assoziation blieb nach Anpassung an Körpergröße stabil.",
-  "aufgenommen": "2026-11-15"
+  "aufgenommen": "2026-11-15",
+  "doi": "10.1159/000549662",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43024293",
@@ -2623,7 +3753,12 @@
   "title": "Digitalisierung der Schlaganfall-Notfallwege verkürzt Behandlungszeiten deutlich",
   "sum": "Retrospektive Kohortenvergleich vor/nach Informatisierung und Prozessoptimierung (Stroke-One-Click-Start, elektronische Timestamps, Cloud-Imaging, parallele Pathways) an 50+50 AIS-Patienten in Lanzhou.",
   "result": "Nach Optimierung: Median door-to-needle-time (DNT) 42 vs. 68 min (p<0,001), door-to-puncture-time 92 vs. 128 min (p<0,001). Compliance DNT≤45 min stieg von 22,0% auf 70,0%, DPT≤90 min von 16,0% auf 48,0%. Günstige Outcome (mRS 0–2) bei Entlassung 58,0% vs. 36,0%, nach 90 Tagen 64,0% vs. 44,0% (p=0,046). ICU-Aufenthalt kürzer, keine Sicherheitsbedenken.",
-  "aufgenommen": "2026-11-15"
+  "aufgenommen": "2026-11-15",
+  "doi": "10.1097/MD.0000000000051408",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43024285",
@@ -2636,7 +3771,13 @@
   "title": "Split-Belt-Laufband-Training bei Schlaganfall: Feasibility nachgewiesen, Überlegenheit nicht belegt",
   "sum": "Single-Center, RCT mit 30 subakuten Schlaganfall-Patienten (13 vs. 13 nach Dropout); 30 Sitzungen Split-Belt- vs. Tied-Belt-Training als Ersatz für Standard-Gangtraining.",
   "result": "Beide Gruppen verbesserten sich erheblich (Berg Balance Scale +18,8 vs. +18,0 Punkte, beide p<0,001). Baselinebereinigter Unterschied nicht signifikant (1,20 Punkte; 95%-KI −5,30 bis 7,71; p=0,706). Sekundäre Endpunkte nach Holm-Korrektur nicht signifikant. Session-Compliance 99,7%, keine Nebenwirkungen. Exploratives Signal in seated Functional Reach Test (9,75 cm; p=0,044) in Sensitivitätsanalysen nicht robust.",
-  "aufgenommen": "2026-11-15"
+  "aufgenommen": "2026-11-15",
+  "doi": "10.1097/MD.0000000000051485",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": []
  },
  {
   "pmid": "43016795",
@@ -2649,7 +3790,12 @@
   "title": "Verlängerter elektromechanischer Delay bei ALS durch Sonoelektromyographie nachgewiesen",
   "sum": "Studie zur Erfassung von Veränderungen der elektromechanischen Kopplung bei ALS-Patienten mittels gleichzeitiger Nervenleitungs- und Ultraschallmessungen an vier Muskeln.",
   "result": "ALS-Patienten zeigten verlängerte elektromechanische Delay-Zeiten in allen untersuchten Muskeln (Musculus abductor digiti minimi, Musculus brachioradialis, Musculus tibialis anterior, Musculus rectus femoris). Das Verfahren Sonoelektromyographie könnte als innovatives Instrument zur Diagnosestellung und Krankheitsüberwachung bei ALS integriert werden.",
-  "aufgenommen": "2026-11-15"
+  "aufgenommen": "2026-11-15",
+  "doi": "10.3389/fneur.2026.1943566",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43009651",
@@ -2662,7 +3808,12 @@
   "title": "Beeinträchtigte Diskriminierung negativer Gesichtsausdrücke bei reiner motorischer ALS",
   "sum": "Querschnittstudie mit 35 ALS-Patienten ohne kognitive/verhaltensbedingte Störungen verglichen mit 35 kontrollierten Personen zur Emotionserkennung mittels Facial Emotion Intensity Rating Test.",
   "result": "Reine motorische ALS-Patienten zeigten schlechtere Diskriminierung negativer Gesichtsausdrücke als Kontrollpersonen (p=0,011, Cohens d=0,63). Keine signifikanten Unterschiede zwischen einzelnen negativen Emotionen oder zwischen negativen und positiven Emotionen. Befund deutet auf subklinisches sozial-kognitives Defizit hin.",
-  "aufgenommen": "2026-11-15"
+  "aufgenommen": "2026-11-15",
+  "doi": "10.1007/s00415-026-14241-x",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43005043",
@@ -2675,7 +3826,13 @@
   "title": "Große Unterschiede zwischen Stroke-Zentren bei mildem Schlaganfall erklären Therapievarianz",
   "sum": "Zwei-Zentren-Vergleich an 635 AIS-Patienten (2021) zur Erklärung unterschiedlicher Rekanalisierungstherapie-Raten zwischen zwei estnischen Stroke-Zentren mit ähnlicher Infrastruktur.",
   "result": "Rekanalisationstherapie häufiger in Tartu (45,2% vs. 30,7%, p<0,001; aOR 0,49). Bei milder Schlaganfall (NIHSS≤5, n=301) deutlich höher in Tartu (33,1% vs. 10,0%, p<0,001). Neurologische Verbesserung in RT-Gruppe größer (NIHSS-Reduktion 2,0 vs. 1,0), aber nach Anpassung nicht RT-spezifisch assoziiert (aOR 0,94). Gutes funktionelles Outcome unabhängig von RT.",
-  "aufgenommen": "2026-11-15"
+  "aufgenommen": "2026-11-15",
+  "doi": "10.3389/fneur.2026.1898540",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43024375",
@@ -2688,7 +3845,12 @@
   "title": "Hirnblutung: Inzidenz stieg bis 2016, Sterblichkeit nach Besserung wieder verschärft",
   "sum": "Französische bevölkerungsbasierte Registerstudie über 38 Jahre: Spontane intrakranielle Blutungen waren 1985–1991 auf 12,6/100.000/Jahr und stiegen bis 2011–2016 auf 20,8/100.000/Jahr, im jüngsten Zeitraum 2017–2022 leicht auf 18,9/100.000/Jahr gesunken.",
   "result": "Altersstandarisierte Inzidenz erhöhte sich um Faktor 1,96 (p < 0,001) bis 2016, dann Rückgang um 0,81 (95 % CI 0,61–1,06). Kritischer Befund: 30-Tage-Sterblichkeit sank von 40,3 % (1985) auf 26,3 % (2010), stieg dann aber wieder auf 38,8 % (2017–2022). Geschlechtsspezifische Unterschiede bestehen: Männer zeigen Rückgang nach 2016, Frauen nicht.",
-  "aufgenommen": "2026-11-14"
+  "aufgenommen": "2026-11-14",
+  "doi": "10.1159/000548634",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43024373",
@@ -2701,7 +3863,12 @@
   "title": "Outdoor-Aktivität senkt Demenzrisiko um 25 % bei älteren Erwachsenen",
   "sum": "Chinesische nationale Kohortenstudie mit 8.758 Älteren (Median 85 Jahre): Assoziationen zwischen Häufigkeit individueller Outdoor-Aktivitäten und Neuauftreten von Demenz über Median-Follow-up 4,33 Jahre.",
   "result": "637 Teilnehmer (7,27 %) entwickelten Demenz. Fast tägliche Outdoor-Aktivität reduzierte Demenzrisiko um etwa 25 % gegenüber selten (HR 0,75, CI 0,62–0,92). Effekt signifikant bei Frauen und Stadtbewohnern, nicht altersabhängig. Sensitivitätsanalyse nach Ausschluss von Patienten mit MMSE <18 oder Schlaganfall/Parkinson bestätigte Befund.",
-  "aufgenommen": "2026-11-14"
+  "aufgenommen": "2026-11-14",
+  "doi": "10.1159/000548330",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43024370",
@@ -2714,7 +3881,12 @@
   "title": "Frühe Komplikationen nach Hirninfarkt: Pneumonie und Sepsis verschlechtern Outcome deutlich",
   "sum": "Österreichische Registerauswertung: 181.704 Hirninfarktkranke 2006–2024. Frühe Komplikationen (Herzinsuffizienz, Arrhythmien, Pneumonie, Harnwegsinfekt, Thrombose, Embolie) bei 9,0 % dokumentiert; ihre Häufigkeit sank über Zeit, aber ihr Einfluss auf Outcome blieb stabil.",
   "result": "Pneumonie (4,2 %), Harnwegsinfekt (2,9 %), Herzinsuffizienz (1,4 %) traten am häufigsten auf. Herzinsuffizienz, Sepsis, Lungenembolie und Pneumonie waren unabhängig mit 1,64- bis 1,85-fach höherer 3-Monats-Sterblichkeit assoziiert. Pneumonie senkte Chancen auf günstiges funktionelles Outcome (mRS ≤1) um 64 % (RR 0,36, CI 0,32–0,41, p < 0,001).",
-  "aufgenommen": "2026-11-14"
+  "aufgenommen": "2026-11-14",
+  "doi": "10.1159/000548193",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43021808",
@@ -2727,7 +3899,14 @@
   "title": "Zerebellare Magnetstimulation senkt Anfallshäufigkeit bei therapieresistentem Anfallsleiden um 73 %",
   "sum": "Randomisierte Doppelblind-Studie: 87 Patienten mit therapieresistenter Epilepsie, randomisiert zu aktiver 20-Hz-rTMS (repetitive Magnetstimulation) auf beide Kleinhirnhemisphären oder Scheinstimulation. Anfallshäufigkeit und epilepsietypische EEG-Muster als primäre Endpunkte.",
   "result": "Aktive Gruppe zeigte signifikante Reduktion der Anfallshäufigkeit: 64,6 % (Monat 1), 73,2 % (Monat 2), 13,3 % (Monat 3); Kontrollgruppe 3,9 %, 0,6 %, −8,4 %. Responder-Rate (≥50 % Reduktion) aktiv 90,7 % (M1), 95,3 % (M2) vs. 0 % Kontrolle (p < 0,001). Interiiktale epilepsietypische Muster signifikant reduziert in aktiver Gruppe. Keine Sicherheitsbedenken.",
-  "aufgenommen": "2026-11-14"
+  "aufgenommen": "2026-11-14",
+  "doi": "10.3389/fneur.2026.1952421",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Clinical Trial"
+  ],
+  "errata": []
  },
  {
   "pmid": "43021208",
@@ -2740,7 +3919,15 @@
   "title": "Neuroprotektivum Butylphthalid: jede Stunde Verzögerung senkt Chancen auf Besserung um 11 %",
   "sum": "Multizentrische randomisierte Studie (19 chinesische Stroke Center): 204 AIS-Patienten mit NIHSS 4–25, randomisiert zu frühem NBP (<3h) oder spätem NBP (3–6h) nach Symptombeginn. Primärer Endpunkt: mRS 0–2 nach 90 Tagen.",
   "result": "Frühe Gruppe 67,3 % günstiges Outcome, späte 58,0 % (Risk Ratio 1,16, CI 0,94–1,44, p = 0,17, nicht signifikant zwischen Gruppen). Jedoch: jede zusätzliche Stunde Verzögerung reduzierte Chancen auf günstiges Outcome um 11 % (RR 0,89, CI 0,81–0,98, p = 0,02), lineare Dosis-Wirkungs-Beziehung. Schwerwiegende Nebenwirkungen 12,9 % vs. 9,1 % (p = 0,41).",
-  "aufgenommen": "2026-11-14"
+  "aufgenommen": "2026-11-14",
+  "doi": "10.1186/s12916-026-05130-1",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Multicenter Study",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "errata": []
  },
  {
   "pmid": "43005907",
@@ -2753,7 +3940,12 @@
   "title": "Thrombolyse-Outcome Hirninfarkt: 80 % zeigen Besserung in 2 Stunden",
   "sum": "Rumänisches Zentrum, retrospektive Analyse: 124 Hirninfarktkranke mit intravenöser Thrombolyse 2024–2025; Verlauf des NIHSS und einzelner Defizit-Items in den ersten 2 Stunden dokumentiert.",
   "result": "Median-NIHSS fiel von 6 (IQR 5–9) auf 4 (3–7) nach 1 Stunde und 4 (2–5) nach 2 Stunden. 72,6 % verbesserten sich nach 1 Stunde, 79,8 % nach 2 Stunden. Zwischen Stunde 1 und 2: 42,7 % weitere Verbesserung, 53,2 % stabil, 4,0 % Verschlechterung trotz stabilen Median. Insgesamt 353 NIHSS-Punkte bei positiven Baseline-Defiziten wiederhergestellt.",
-  "aufgenommen": "2026-11-14"
+  "aufgenommen": "2026-11-14",
+  "doi": "10.25122/jml-2026-0127",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43021092",
@@ -2766,7 +3958,13 @@
   "title": "Geschlecht und Alter beeinflussen Outcome nach Thrombektomie beim akuten Hirninfarkt",
   "sum": "Prospektive multizentrischen Registerstudie an 12.915 Patienten zur Frage, ob Frauen nach endovaskulärer Therapie schlechtere funktionelle Outcomes haben und ob dieser Unterschied altersabhängig ist.",
   "result": "Bei Frauen unter 74 Jahren war das Outcome nach Thrombektomie signifikant schlechter (adjustierte Odds Ratio 1,10; 95%-KI 1,003–1,20), nicht aber bei älteren Patientinnen. Insgesamt zeigten Frauen in unangepasster Analyse schlechtere Ergebnisse (cOR 1,22), die sich aber nach Adjustierung für Alter und andere Faktoren aufhoben (acOR 1,02).",
-  "aufgenommen": "2026-11-13"
+  "aufgenommen": "2026-11-13",
+  "doi": "10.1186/s12883-026-05210-y",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": []
  },
  {
   "pmid": "43016687",
@@ -2779,7 +3977,12 @@
   "title": "Tenecteplase verbessert Behandlungszeit und ist sicher in der Routine beim Hirninfarkt",
   "sum": "Retrospektive Kohortenstudie einer deutschen Stroke Unit über den Wechsel von Alteplase auf Tenecteplase bei 591 Patienten mit intravenöser Thrombolyse, davon 31% im erweiterten Zeitfenster und 14% unter oralen Antikoagulanzien.",
   "result": "Tenecteplase führte zu signifikant kürzeren Door-to-Needle-Zeiten (31 vs. 35 min, p=0,004), hauptsächlich durch verkürzte Imaging-to-Needle-Intervalle (13 vs. 16 min, p=0,004). Hirnblutungsraten waren vergleichbar (8% vs. 7%, p=0,61). Auch in erweiterten Zeitfenstern und unter Antikoagulation keine erhöhten Sicherheitsbedenken.",
-  "aufgenommen": "2026-11-13"
+  "aufgenommen": "2026-11-13",
+  "doi": "10.3389/fneur.2026.1882561",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43016165",
@@ -2792,7 +3995,12 @@
   "title": "Nach Herzinfarkt steigt das Schlaganfallrisiko im ersten Jahr um 1,1 % an",
   "sum": "Schwedische Registerauswertung von 85.360 Herzinfarkt-Überlebenden mit Follow-up von durchschnittlich 14,6 Jahren zur Schlaganfallhäufigkeit und deren Risikofaktoren.",
   "result": "Die Schlaganfallhäufigkeit war mit etwa 1,1% im ersten Jahr nach MI am höchsten und nahm dann ab. Reduzierte linksventrikuläre Ejektionsfraktion (30–39%: sHR 1,47; <30%: sHR 1,62) und Vorhofflimmern (sHR 2,21) waren unabhängige Risikofaktoren. Orale Antikoagulation reduzierte das Schlaganfallrisiko bei Patienten mit Vorhofflimmern (Interaktions-sHR 0,45).",
-  "aufgenommen": "2026-11-13"
+  "aufgenommen": "2026-11-13",
+  "doi": "10.1093/esj/aakag138",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43015888",
@@ -2805,7 +4013,12 @@
   "title": "Neurologen in der Mobile Stroke Unit intubieren sicher, aber selten außerhalb von Schlaganfällen",
   "sum": "Retrospektive Registerstudie einer neurologen-bemannten Mobile Stroke Unit in Berlin über 3.887 Einsätze von August 2024 bis März 2026 zur Häufigkeit und Erfolgsrate von Intubationen.",
   "result": "Endotracheale Intubation trat in 49 Einsätzen auf (1,26%): nur 2 bei Schlaganfall-Einsätzen (0,11%) versus 47 bei Non-Stroke-Einsätzen (2,20%). Erfolgsrate 100%, First-Pass-Success in 87,8% (43/49), alle mit Videolaryngoskopie und 98% mit kapnographischer Bestätigung. Herzstillstand war häufigste Indikation.",
-  "aufgenommen": "2026-11-13"
+  "aufgenommen": "2026-11-13",
+  "doi": "10.1186/s13049-026-01726-x",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43013791",
@@ -2818,7 +4031,12 @@
   "title": "Speicheldrüsenbiopsie mit RT-QuIC diagnostiziert Parkinson-Krankheit zu 82% sicher",
   "sum": "Prospektive Studie mit 25 Patienten mit klinischem Parkinson und 25 Kontrollen zur Validierung einer nicht-invasiven RT-QuIC-Methode zum Nachweis von α-Synuklein-Aggregaten in Speicheldrüsen als In-vivo-Biomarker.",
   "result": "RT-QuIC detektierte α-Synuklein-Aggregate mit einer Sensitivität von 81,8% (stieg auf 90% nach klinischem Follow-up) und 100% Spezifität; Genauigkeit 90,2% (95%-KI 76,6–96,4%) bzw. 95,1% (82,9–98,7%) nach Follow-up. Damit vergleichbar mit klinischer Diagnose, wenn Neuropathologie als Goldstandard gilt.",
-  "aufgenommen": "2026-11-13"
+  "aufgenommen": "2026-11-13",
+  "doi": "10.1212/WNL.0000000000218704",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43013790",
@@ -2831,7 +4049,12 @@
   "title": "Substanzabusus und Anfallsfrequenz verdoppeln bis verzehnfachen das Suizidrisiko bei Epilepsie",
   "sum": "Schwedische nationale Fall-Kontroll-Studie mit 111 Suizid-Fällen und 1.147 Kontrollen von 2006–2011 zur Identifizierung von klinischen Risikofaktoren für Suizid bei Epilepsie-Patienten.",
   "result": "Alkoholabusus (OR 11,81; 95%-KI 6,25–22,30) und Substanzabusus (OR 10,71; 4,52–25,38) zeigten stärkere Assoziationen als Depression (OR 2,94) oder Angststörungen (OR 2,93). Alleinleben (OR 2,59), Anfallshäufigkeit 4–10/Jahr (OR 5,01) und strukturelle/unbekannte Ätiologie (OR 3,07–8,80) erhöhten das Risiko. Antiseizure-Medikationen waren schützend; Nonadherence verdoppelte das Risiko (OR 3,02).",
-  "aufgenommen": "2026-11-13"
+  "aufgenommen": "2026-11-13",
+  "doi": "10.1212/WNL.0000000000218768",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": []
  },
  {
   "pmid": "43008260",
@@ -2844,6 +4067,13 @@
   "title": "Direkter Transport ins Thrombektomie-Zentrum verkürzt Zeit und verbessert Outcome, erhöht aber Hirnblutungs-Mortalität",
   "sum": "Systematische Übersicht und Metaanalyse von 18 Studien (14.516 Patienten, davon 2 RCTs) zum Vergleich direkten Transports ins umfassende Stroke Center versus nächstgelegenes Zentrum bei schwerem Schlaganfall mit Gefäßverschluss.",
   "result": "Bypass-Patienten hatten schneller Leisten-Punktion (-63,9 min), ähnliche EVT-Raten (OR 1,52; 95%-KI 0,98–2,35) und ähnliche Thrombolyse-Raten (OR 1,12; 0,92–1,35). Funktionelle Unabhängigkeit (mRS 0–2) war häufiger (OR 1,23; 1,04–1,45). Bei intrakraniellen Blutungen zeigte Bypass aber erhöhte Mortalität (RR 1,30; 1,02–1,64).",
-  "aufgenommen": "2026-11-13"
+  "aufgenommen": "2026-11-13",
+  "doi": "10.1212/WNL.0000000000218473",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "errata": []
  }
 ]
