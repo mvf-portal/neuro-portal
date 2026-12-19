@@ -1,5 +1,42 @@
 [
  {
+  "pmid": "43211150",
+  "journal": "Neurol Neuroimmunol Neuroinflamm",
+  "year": "2026",
+  "author": "Gokgul A et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1212/NXI.0000000000200688",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Deutschland: Vergleichbare MS-Behandlungssysteme, strukturierte Langzeitüberwachung in spezialisierten Zentren.",
+  "title": "MS-Therapieanpassung: Biomarker-gesteuerte Strategien zur Deeskalation",
+  "sum": "Narrative Übersicht über Strategien zur Anpassung der Behandlungsintensität bei MS-Patienten unter Langzeittherapie, basierend auf Immunoseneszenz, Sicherheitsprofil und Biomarkern (MRI, Neurofilament light chain).",
+  "result": "Die Autoren präsentieren einen pragmatischen, biomarker-informierten Rahmen für individualisierte Therapieanpassung in der Routinepraxis, einschließlich De-Eskalation, Therapieunterbrechung und dosisintervallverlängerung. Wichtige Biomarker sind MRI, serum neurofilament light chain und B-Zell-Repopulationsmuster.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43210929",
+  "journal": "Eur Stroke J",
+  "year": "2026",
+  "author": "Ueffing K et al.",
+  "pubdate": "08.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1093/esj/aakag163",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland: Technologische Machbarkeit belegt, aber für Stroke Units noch nicht akzeptable Fehlerkliniken—Validierung notwendig.",
+  "title": "Portable MRT zur Diagnose hinteren Hirninfarkten: Sensitivität 74%, Spezifität 86%",
+  "sum": "Retrospektive Auswertung der diagnostischen Leistung ultraniedriger tragbarer MRT (0,064 T) versus Standard-MRT (1,5–3 T) bei akutem Hirninfarkt in der hinteren Zirkulation.",
+  "result": "38 Patienten: Sensitivität 74,2% (95%-KI 56,8–86,3%), Spezifität 85,7% (95%-KI 48,7–97,4%) auf Untersuchungsebene; auf Läsionsebene 45,6% Detektion. Hirnstamminfakte nur zu 22,2% erkannt. Die Autoren warnen: Ein negatives Befund schließt posteriore Infarzierung nicht zuverlässig aus.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
   "pmid": "43182853",
   "journal": "Cephalalgia",
   "year": "2026",
