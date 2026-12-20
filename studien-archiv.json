@@ -1,5 +1,23 @@
 [
  {
+  "pmid": "43210828",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Ashrafi S et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1371/journal.pone.0364669",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "In-silico-Screening; Prioritätskandidaten (7, 9) für experimentelle in-vitro/-vivo-Validierung",
+  "title": "Indol-Derivate als Multi-Target-Liganden gegen neurodegenerative Erkrankungen: computergestützte Validierung",
+  "sum": "In-silico-Netzwerk-Pharmakologie mit molekularem Docking und Molekulardynamik-Simulationen von Indol-Derivaten gegen Alzheimer-, Parkinson- und Huntington-Krankheit.",
+  "result": "Vier Analoga (3, 7, 8, 9) zeigten Bindungsaffinitäten vergleichbar oder superior zu Referenzmedikamenten. 100-ns Molekulardynamiken bestätigten Stabilität komplexer, besonders Verbindung 9 mit AKT1/SRC und Verbindung 7 mit TP53/HSP90AA1 (stabile RMSD-Profile). Hub-Proteine: TP53, SRC, STAT3, HSP, AKT1.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
   "pmid": "43211150",
   "journal": "Neurol Neuroimmunol Neuroinflamm",
   "year": "2026",
