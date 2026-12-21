@@ -1,5 +1,43 @@
 [
  {
+  "pmid": "43211180",
+  "journal": "JMIR Aging",
+  "year": "2026",
+  "author": "Wairagkar M et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.2196/104189",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "UK-Studie mit kommerziellen Systemen, Proof-of-Concept für deutschsprachigen Einsatz",
+  "title": "Sprachassistenten erfassen Wohlbefinden von Demenzpatienten mit 88,9% Genauigkeit",
+  "sum": "Longitudinale Beobachtungsstudie über >10 Monate in 15 Haushalten mit modifizierten Amazon-Alexa-Geräten zur Sentimentanalyse und affektiven Überwachung von Menschen mit Demenz/MCI.",
+  "result": "Augmented Naive-Bayes-Klassifizierer erkannte affektives Sentiment aus kurzen Verbalresponsen mit durchschnittlicher Genauigkeit von 88,9% (SD 10,5%). Themenmodellierung offenbarte unterschiedliche Nutzungsmuster. Deployment dauerte 76–312 Tage pro Haushalt. Drei Usability-Herausforderungen identifiziert: unzureichende Response-Timeouts, begrenzte Spracherkennung, Abhängigkeit von Betreuerinitiierung.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43211007",
+  "journal": "Eur J Neurol",
+  "year": "2026",
+  "author": "Paletta P et al.",
+  "pubdate": "Dez. 2026",
+  "added": "18.12.2026",
+  "doi": "10.1111/ene.70827",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Italienische Klinikenregister, direkt vergleichbar mit deutschem Versorgungssystem",
+  "title": "Geschlechtsunterschiede bei MS in Italien: Gleiche Therapieerreichbarkeit über 25 Jahre",
+  "sum": "Registerauswertung von 55.098 MS-Patienten in Italien zur Analyse von Geschlechtsunterschieden in Epidemiologie, Versorgungszugang und Therapie über den Zeitraum 2000–2024.",
+  "result": "Das Verhältnis Frauen:Männer war 2020–2024 1,86 (11 % niedriger als 2000–2004). Die größte Abnahme zeigte sich bei Erkrankungsbeginn vor 45 Jahren. Bei propensity-score-gematchten Kohorten zeigten sich keine signifikanten Geschlechtsdifferenzen in Zeit bis Diagnose oder Therapiebeginn. Die Zeitspanne von Symptombeginn bis Therapiestart sank deutlich für beide Geschlechter.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
   "pmid": "43210828",
   "journal": "PLoS One",
   "year": "2026",

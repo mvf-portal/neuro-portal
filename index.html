@@ -2404,18 +2404,28 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "20. Dez. 2026, 05:27 Uhr";
+const SNAP_DATE = "21. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"PLoS One", year:"2026", pmid:"43210828",
-    author:"Ashrafi S et al.", pubdate:"18.12.2026",
-    added:"18.12.2026", doi:"10.1371/journal.pone.0364669",
-    pubtype:["Journal Article"], errata:[],
-    title:"Indol-Derivate als Multi-Target-Liganden gegen neurodegenerative Erkrankungen: computergestützte Validierung",
-    sum:"In-silico-Netzwerk-Pharmakologie mit molekularem Docking und Molekulardynamik-Simulationen von Indol-Derivaten gegen Alzheimer-, Parkinson- und Huntington-Krankheit.",
-    result:"Vier Analoga (3, 7, 8, 9) zeigten Bindungsaffinitäten vergleichbar oder superior zu Referenzmedikamenten. 100-ns Molekulardynamiken bestätigten Stabilität komplexer, besonders Verbindung 9 mit AKT1/SRC und Verbindung 7 mit TP53/HSP90AA1 (stabile RMSD-Profile). Hub-Proteine: TP53, SRC, STAT3, HSP, AKT1.",
-    transfer:"In-silico-Screening; Prioritätskandidaten (7, 9) für experimentelle in-vitro/-vivo-Validierung"
+    journal:"JMIR Aging", year:"2026", pmid:"43211180",
+    author:"Wairagkar M et al.", pubdate:"18.12.2026",
+    added:"18.12.2026", doi:"10.2196/104189",
+    pubtype:["Journal Article", "Observational Study"], errata:[],
+    title:"Sprachassistenten erfassen Wohlbefinden von Demenzpatienten mit 88,9% Genauigkeit",
+    sum:"Longitudinale Beobachtungsstudie über &gt;10 Monate in 15 Haushalten mit modifizierten Amazon-Alexa-Geräten zur Sentimentanalyse und affektiven Überwachung von Menschen mit Demenz/MCI.",
+    result:"Augmented Naive-Bayes-Klassifizierer erkannte affektives Sentiment aus kurzen Verbalresponsen mit durchschnittlicher Genauigkeit von 88,9% (SD 10,5%). Themenmodellierung offenbarte unterschiedliche Nutzungsmuster. Deployment dauerte 76–312 Tage pro Haushalt. Drei Usability-Herausforderungen identifiziert: unzureichende Response-Timeouts, begrenzte Spracherkennung, Abhängigkeit von Betreuerinitiierung.",
+    transfer:"UK-Studie mit kommerziellen Systemen, Proof-of-Concept für deutschsprachigen Einsatz"
+  },
+  {
+    journal:"Eur J Neurol", year:"2026", pmid:"43211007",
+    author:"Paletta P et al.", pubdate:"Dez. 2026",
+    added:"18.12.2026", doi:"10.1111/ene.70827",
+    pubtype:["Journal Article", "Observational Study"], errata:[],
+    title:"Geschlechtsunterschiede bei MS in Italien: Gleiche Therapieerreichbarkeit über 25 Jahre",
+    sum:"Registerauswertung von 55.098 MS-Patienten in Italien zur Analyse von Geschlechtsunterschieden in Epidemiologie, Versorgungszugang und Therapie über den Zeitraum 2000–2024.",
+    result:"Das Verhältnis Frauen:Männer war 2020–2024 1,86 (11 % niedriger als 2000–2004). Die größte Abnahme zeigte sich bei Erkrankungsbeginn vor 45 Jahren. Bei propensity-score-gematchten Kohorten zeigten sich keine signifikanten Geschlechtsdifferenzen in Zeit bis Diagnose oder Therapiebeginn. Die Zeitspanne von Symptombeginn bis Therapiestart sank deutlich für beide Geschlechter.",
+    transfer:"Italienische Klinikenregister, direkt vergleichbar mit deutschem Versorgungssystem"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2440,7 +2450,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "20.12.2026";
+const NEWS_STAND = "21.12.2026";
 const NEWS = [
   {titel:"Zehn Alzheimer-Anzeichen an Weihnachten", datum:"2026-12-16", url:"https://www.monitor-versorgungsforschung.de/news/zehn-alzheimer-anzeichen-an-weihnachten/"},
   {titel:"Demenzregister digiDEM Bayern bis 2029 durch Freistaat gesichert", datum:"2026-12-11", url:"https://www.monitor-versorgungsforschung.de/news/demenzregister-digidem-bayern-bis-2029-durch-freistaat-gesichert/"},
