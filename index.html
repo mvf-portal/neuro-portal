@@ -2404,7 +2404,7 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "21. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "21. Dez. 2026, 05:27 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
@@ -2427,20 +2427,30 @@ const STUDIES = [
     result:"Das Verhältnis Frauen:Männer war 2020–2024 1,86 (11 % niedriger als 2000–2004). Die größte Abnahme zeigte sich bei Erkrankungsbeginn vor 45 Jahren. Bei propensity-score-gematchten Kohorten zeigten sich keine signifikanten Geschlechtsdifferenzen in Zeit bis Diagnose oder Therapiebeginn. Die Zeitspanne von Symptombeginn bis Therapiestart sank deutlich für beide Geschlechter.",
     transfer:"Italienische Klinikenregister, direkt vergleichbar mit deutschem Versorgungssystem"
   },
+  {
+    journal:"Eur J Neurosci", year:"2026", pmid:"43212235",
+    author:"Tsuji K et al.", pubdate:"Dez. 2026",
+    added:"18.12.2026", doi:"10.1111/ejn.70778",
+    pubtype:["Journal Article", "Randomized Controlled Trial"], errata:[],
+    title:"Drehbewegungen trainieren: Weniger Hirnaktivität bei Parkinson",
+    sum:"Eine randomisierte Studie untersuchte die Wirkung eines 6-wöchigen Trainings auf Drehumsätze bei Parkinson-Patienten auf die Hirnaktivität im präfrontalen Kortex während des Gehens und Drehens.",
+    result:"Nach dem Training stieg die PFC-Aktivität während Single- und Dual-Task-Gehen an (standardisierte Reaktionsmittel 0,38–0,39), während die Armschwingenweite am stärksten zunahm (SRM 0,99). Bei Patienten mit Freezing of Gait verschärften sich Effekte bei Dual-Task besonders (SRM 0,97). Gehgeschwindigkeit und Schrittlänge verbesserten sich moderat (SRM 0,65–0,64).",
+    transfer:"USA – Effektivitätsnachweis für spezialisierte Neurorehabilitation bei Parkinson übertragbar"
+  },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "17.12.2026";
+const RADAR_STAND = "21.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#neuro";
 const RADAR_EIGENES = 18;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-07"], ["2027-01-14", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07", "2027-01-07"], [], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-02-26"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11", "2027-01-07"], ["2027-01-14", "2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-03-05", "2027-02-10"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "20.12.2026";
+const ZUL_STAND = "21.12.2026";
 const ZUL_EIGENE = 16;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 6;
