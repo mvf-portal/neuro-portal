@@ -1,5 +1,117 @@
 [
  {
+  "pmid": "43209259",
+  "journal": "Eur Stroke J",
+  "year": "2026",
+  "author": "Drescher C et al.",
+  "pubdate": "08.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1093/esj/aakag159",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Nordisches Versicherungssystem, vergleichbar mit deutschem Leistungskatalog und Registerqualität",
+  "title": "Schlaganfallbelastung in Schweden gesunken – Kosten sanken um 12,9 % trotz Bevölkerungswachstum",
+  "sum": "Registerauswertung der schwedischen Stroke Unit Datenbank (Riksstroke) mit 176.154 Patienten: Jährliche Schlaganfallkosten für Hirninfarkte sanken von 2.398 Mio. EUR (2010–2012) auf 2.089 Mio. EUR (2017–2019); für intrazerebrale Blutungen nur um 2,5 %.",
+  "result": "Kostenrückgang hauptsächlich durch sinkende Inzidenz (88,5 % des Rückgangs), während verbesserte funktionelle Ergebnisse 7.948 zusätzliche qualitätsadjustierte Lebensjahre (QALYs) für Hirninfarkte generierten. Trotz Alterung und Bevölkerungswachstum nahm die Krankheitslast erheblich ab.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43204811",
+  "journal": "Neurology",
+  "year": "2027",
+  "author": "Doheim MF et al.",
+  "pubdate": "12.01.2027",
+  "added": "17.12.2026",
+  "doi": "10.1212/WNL.0000000000218894",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "China, bevölkerungsgroße prospektive Registry; Effektgröße bei schweren Fällen möglicherweise überschätzt durch Confounding-by-Indication",
+  "title": "Thrombektomie bei hinteren Tandemlösionen: Odds Ratio 5,26 für funktionelle Unabhängigkeit",
+  "sum": "Prospektive multizentrische Registry-Studie aus 47 chinesischen Zentren mit 639 Patienten mit vertebrobasiliären Tandemlösionen; Vergleich EVT (n=435) versus medikamentöse Therapie (n=204).",
+  "result": "Funktionelle Unabhängigkeit (mRS 0-3) in 90 Tagen: 43,0 % mit EVT vs. 17,2 % mit medikamentöser Therapie (adjustierte OR 5,26, 95%-KI 2,86–9,68 nach Propensity Score Matching). Mortalität reduziert (OR 0,17, 95%-KI 0,11–0,29), symptomatische intrakranielle Blutung erhöht (15,3 % vs. 2,5 %).",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43204674",
+  "journal": "Science",
+  "year": "2026",
+  "author": "Araki K et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1126/science.aef6278",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Autoren (Bonn, Jülich, Aachen, Köln), Grundlagenmechanismus mit klarem Weg zur Klinik: potenzielle Strategie zur Überwindung von Pharmakoresistenz",
+  "title": "Polyamin-Stoffwechsel verursacht Medikamentenresistenz – Wiederherstellung der Funktion als Ansatz",
+  "sum": "Mechanistische Studie (Zellkultur, Tiermodelle, menschliche Hirnproben): Reduzierte Spermin-Synthase-Expression führt zu Akkumulation von N1-Acetylspermidien, das die Bindung von Natriumkanal-Blockern blockiert.",
+  "result": "Reduzierte Spermin-Synthase-Expression in resistenten Neuronen und Hirngewebe identifiziert. Wiederherstellung der SMS-Expression in humanen und Maus-Neuronen stellte die Arzneimittelempfindlichkeit wieder her. Der Befund erklärt 30 % der therapieresistenten Epilepsien mechanistisch.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43200933",
+  "journal": "Front Neurol",
+  "year": "2026",
+  "author": "Sánchez-Menoyo JL et al.",
+  "pubdate": "02.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.3389/fneur.2026.1986878",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Spanisches Gesundheitssystem, vergleichbare Versorgungslage mit deutschen Stroke Units und Neurorehabilitation",
+  "title": "MS-Sterblichkeit in Spanien 2,9-fach erhöht – größere Fallzahl, aber dauerhaft höhere Todesrate",
+  "sum": "Populationsbasierte MS-Kohortenstudie aus dem Baskenland 2009–2023 mit 474 Patienten; 47 Todesfälle während Nachbeobachtung dokumentiert und mit historischer Vergleichskohorte 1987–2011 verglichen.",
+  "result": "Standardisierte Mortalitätsratio (SMR) 2,89 (95%-KI 2,13–3,85); rohe Todesrate 8,87 pro 1.000 Personen-Jahre. EDSS ≥6 mit Hazard Ratio 13,70 (95%-KI 4,64–40,44) für Mortalität assoziiert. Verstorbene in moderner Kohorte waren älter (8,5 Jahre), aber SMR blieb ähnlich wie historisch (2,78).",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43197947",
+  "journal": "Eur Stroke J",
+  "year": "2026",
+  "author": "Foschi M et al.",
+  "pubdate": "08.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.1093/esj/aakag158",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "35 Stroke Units in 9 Ländern (Italien, Spanien, Portugal, Frankreich, Deutschland, Kroatien, UK, Ägypten, Saudi-Arabien), europäische Versorgungsstrukturen",
+  "title": "Vier Risikogruppen bei Schlaganfall unter Antikoagulation – Rezidivrisiko bis 6,2 %",
+  "sum": "Multinationale Registerstudie mit 1.649 Patienten mit Vorhofflimmern und Schlaganfall trotz oraler Antikoagulation: Latent-Class-Analyse identifizierte vier klinische Profile mit unterschiedlichem Rezidivrisiko.",
+  "result": "Rezidivische Hirninfarkte in 6 Monaten: 2,6 % (niedrig-komorbid/Standard-DOAC), 3,0 %, 6,2 % (Nieren-Kardio-Vulnerabilität, HR 2,47) und 6,0 % (Klappen/VKA-kardial, HR 2,24). Blutungsrisiko erhöht in der Vulnerabilitätsgruppe (HR 2,72).",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43194940",
+  "journal": "Front Neurol",
+  "year": "2026",
+  "author": "Lux KA et al.",
+  "pubdate": "01.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.3389/fneur.2026.1961522",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Kliniken (RWTH Aachen, Partner aus Portugal), Vergleich realistischer Kohorten im stationären Setting",
+  "title": "Schluckstörung bei M. Parkinson und Schlaganfall: Überlappende FEES-Muster trotz unterschiedlicher Schweregrad",
+  "sum": "Vergleichende Studie mit FEES-Untersuchung: 136 Parkinson-Patienten und 137 Schlaganfallpatienten nach Thrombektomie; systematische Charakterisierung der Schluckstörungen.",
+  "result": "FEES-definierte Dysphagie in 84 % der Parkinson- und 81 % der Schlaganfallpatienten. Schweregrad höher bei Schlaganfall (reduzierte Speichelclearance, höhere Aspirationsrate, strengere Kostenbeschränkungen). Nach Adjustierung für Gesamtschweregrad keine signifikanten Unterschiede in FEES-Parametern zwischen Gruppen.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
   "pmid": "43212235",
   "journal": "Eur J Neurosci",
   "year": "2026",
