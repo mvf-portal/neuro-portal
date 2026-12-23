@@ -1,5 +1,121 @@
 [
  {
+  "pmid": "43226802",
+  "journal": "Womens Health (Lond)",
+  "year": "2026",
+  "author": "Skuljec J et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1177/17455057261511176",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Deutschland und europäische MS-Versorgung; Relevanz für Beratung von Frauen im erwerbsfähigen Alter",
+  "title": "Menstruationsstörungen unter MS-Hocheffektivtherapien: Cladribin, Ocrelizumab, Ofatumumab",
+  "sum": "Retrospektive Fragebogenstudie bei 138 Frauen mit MS (Alter 18–45 Jahre), die Cladribine (n=54), Ocrelizumab (n=41) oder Ofatumumab (n=43) erhielten, zur Erfassung von Veränderungen des Menstruationszyklus vor und nach Therapiestart.",
+  "result": "Menstruationsveränderungen wurden berichtet von 44,4% (Cladribine), 29,3% (Ocrelizumab) und 25,6% (Ofatumumab). Häufigste Veränderungen: verstärkte Blutung (54,2–45,5%), Verschlimmerung von Menstruationsschmerzen (45,8–27,3%) und Zyklus-Unregelmäßigkeiten (16,7–66,7%). Keine schwerwiegenden reproduktiven Nebenwirkungen gemeldet. Rückwärtsgerichtet, selbstberichtet – keine Kausalität etabliert.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43226480",
+  "journal": "Eur J Neurol",
+  "year": "2026",
+  "author": "Granelli B et al.",
+  "pubdate": "Dez. 2026",
+  "added": "22.12.2026",
+  "doi": "10.1111/ene.70848",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Schweden, vergleichbares europäisches Versicherungssystem; erklärt Versorgungslücken bei kryptogenen Infarkten",
+  "title": "Schlaganfall-Rückfälle: Ätiologische Muster in der Langzeitverfolgung",
+  "sum": "Register-Follow-up von 1309 Patienten mit erstem ischämischen Schlaganfall vor dem 70. Lebensjahr zur Beschreibung subtypenspezifischer Rezidivquoten und -muster über median 11,6 Jahre.",
+  "result": "284 Patienten (21,7%) erlitten einen Rezidiv-Hirninfarkt. Die Konkordanz zwischen Index- und Rezidiv-Ätiologie variierte: kardioemboli (78%), zervikale arterielle Dissektion (64%), Large-artery-atherosclerosis (50%), kryptogen (33%) und small-artery-occlusion (9%). Bei kryptogenen und small-artery-Indexinfarkten traten in 19–23% Rezidive kardioembolischer Genese auf – ein Hinweis auf nicht erfasste Mechanismen.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43226477",
+  "journal": "Eur J Neurol",
+  "year": "2026",
+  "author": "Trüssel S et al.",
+  "pubdate": "Dez. 2026",
+  "added": "22.12.2026",
+  "doi": "10.1111/ene.70853",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "Schweiz; europäische Rehabilitation mit Phasenmodell, teilweise auf Deutschland übertragbar",
+  "title": "Levodopa in der Schlaganfall-Neurorehabilitation: 12-Monats-Ergebnis der ESTREL-Studie",
+  "sum": "Randomisierte, doppelblinde, placebokontrollierte Studie mit 610 Patienten nach akutem Schlaganfall, die Levodopa/Carbidopa oder Placebo zusätzlich zu standardisierter Rehabilitation über 39 Tage erhielten; 12-Monats-Follow-up von 328 Patienten mit vollständigen Daten.",
+  "result": "Medianer Fugl-Meyer-Motor-Assessment-Score betrug 81 unter Levodopa, 79 unter Placebo (adjustierte mittlere Differenz 1,8 Punkte, 95%-KI −2,5 bis 6,0). Keine signifikanten Unterschiede bei NIHSS, mRS oder Rivermead Mobility Index. Levodopa verbesserte die motorische Erholung nicht in den ersten 12 Monaten nach Schlaganfall.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43226264",
+  "journal": "CNS Neurosci Ther",
+  "year": "2026",
+  "author": "Xue R et al.",
+  "pubdate": "Dez. 2026",
+  "added": "22.12.2026",
+  "doi": "10.1002/cns.71337",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "China, Real-World-Daten; Zeiteffekt universell, aber chinesisches Versorgungsnetz unterscheidet sich grundlegend",
+  "title": "Bridging-Thrombolyse vor Thrombektomie: Chinesische Real-World-Effektivität und zeitliche Effekte",
+  "sum": "Prospektive multizentrische Register-Studie mit 7160 AIS-Patienten (2017–2023), die mit Thrombektomie behandelt wurden, zur Vergleichbarkeit von Bridging-EVT (IVT vor EVT) versus direkter EVT hinsichtlich Funktionsergebnis und zeitlicher Einflüsse.",
+  "result": "Bridging-EVT war mit höherer funktioneller Unabhängigkeit verbunden (41,4% vs. 38,4%, OR 1,126, 95%-KI 1,005–1,262, p = 0,040), weniger futilen Rekanalisation und niedrigerer Mortalität. Die Gruppe mit Bridging hatte kürzere Onset-to-door- und Onset-to-puncture-Zeiten. Jede 20-Minuten-Reduktion der Onset-to-puncture-Zeit war mit 46 zusätzlichen Patienten pro 10.000 verbunden, die Funktionunabhängigkeit erreichten.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43223929",
+  "journal": "Nat Commun",
+  "year": "2026",
+  "author": "Khaledi P et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1038/s41467-026-79880-0",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "errata": [],
+  "transfer": "Australien/Universität; zelluläre Grundlagenforschung mit therapeutischem Ziel (EBV-spezifische T-Zell-Therapie)",
+  "title": "EBV-spezifische T-Zell-Dysfunktion bei MS: Antigen-spezifische Expansion und Autoimmunsignatur",
+  "sum": "Antigen-aufgelöste Single-Cell-Transkriptomik und TCR-Profiling von EBV-spezifischen CD8+-T-Zellen in unbehandelten MS-Patienten zur Charakterisierung aberranter antiviraler Immunität als pathogenetischer Mechanismus.",
+  "result": "Selektive Expansion von CD8+-T-Zellen gegen latente EBV-Antigene (EBNA3A, EBNA1) mit erhöhter Zytotoxizität und distinctem TCR-Repertoire. Diese Zellen zeigten Type-I-Interferon-dominante Transkriptionsprofile bei Engagement mit autologen EBV-transformierten B-Zellen. MS-assoziierte Transkriptomik-Signaturen korrelierten mit hohen EBNA1-IgG-Leveln und teilten genetische Architektur mit MS-Suszeptibilitätsgenen.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43206673",
+  "journal": "J Headache Pain",
+  "year": "2026",
+  "author": "Angerhöfer C et al.",
+  "pubdate": "11.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s10194-026-02587-6",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Deutschland und Europa; Grundlagen für pathophysiologisches Verständnis, aber schwache Evidenz",
+  "title": "Herzratenvariabilität bei Migräne: Metaanalyse zeigt keine universelle autonome Dysfunktion",
+  "sum": "Systematische Übersichtsarbeit mit Metaanalyse von 7 Studien (274 Migränepatienten, 185 Kontrollen) zur Root-Mean-Square of Successive Differences (RMSSD) als Marker vagal vermittelter HRV zwischen Migränepatienten und Gesunden.",
+  "result": "Metaanalyse zeigte moderate, aber nicht signifikante Reduktion der RMSSD (Hedges' g = −0,51, 95%-KI −1,05 bis 0,04, p = 0,070, sehr niedriges Evidenzsicherheit). Sensitivitätsanalyse ergab kleinere gepoolte Effektgröße (Hedges' g = −0,30, 95%-KI −0,65 bis 0,06). Explorative Subgruppenanalysen zeigten keinen Unterschied bei Migräne ohne Aura, aber niedrigere RMSSD bei chronischer/komplexer Migräne (Hedges' g = −0,65). Reduktion der vagal vermittelten HRV ist keine universelle Migräne-Eigenschaft.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
   "pmid": "43209259",
   "journal": "Eur Stroke J",
   "year": "2026",
