@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43231500",
+  "journal": "JMIR Form Res",
+  "year": "2026",
+  "author": "Czech E et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.2196/92174",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK-Studie, aber methodisch übertragbar auf dezentralisierte deutsche Studiendesigns bei neurodegenerativen Erkrankungen.",
+  "title": "Symptomverfolgung in Parkinson-Studien: Pflegende als Co-Beobachter im Haushalt",
+  "sum": "Qualitative Studie mit 18 Personen aus 14 Haushalten in England zu Rollen von Pflegenden bei der Symptomerkennung und -überwachung in der Heimversorgung.",
+  "result": "Pflegende spielen zentrale Rolle beim Erkennen, Überwachen und Co-Management von Symptomen. Haushalte nutzen multiple Strategien: externe und interne Beobachtung von Symptomen, Kalibrierung mit anderen Personen und bewusste Symptomverschleierung. Die Studie identifiziert Symptomverfolgung als kollektive Haushaltsaktivität, bei der beide internal und external observable Daten erfasst werden sollten.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43224302",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Wieczorek Ł et al.",
+  "pubdate": "02.10.2026",
+  "added": "21.12.2026",
+  "doi": "10.1186/s12889-026-29621-1",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Polen, vergleichbar mit deutschem Versorgungssystem bei Demenzangehörigen.",
+  "title": "Psychoedukative Intervention für Angehörige reduziert depressive Symptome um 1,06 Punkte",
+  "sum": "Polnische Pilotstudie mit 103 Angehörigen (44 Intervention, 59 Kontrolle) zu elfwöchiger Gruppenintervention mit Psychoedukation und Bewältigungsstrategien bei Demenzbetreuern.",
+  "result": "Nach 3 Monaten signifikante Reduktion der Depressivität in der Interventionsgruppe (GDS-Scores: β=-1,06; 95%-KI -2,11 bis -0,01; p=0,048). Keine signifikanten Effekte bei PHQ-9, Suizidalität oder Pflegebelastung nach Adjustierung. Explorative Analyse zeigte größere Verbesserungen bei Personen mit höherer Baseline-Belastung. Dropout-Rate Intervention 13,6%, Kontrolle 3,4%.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43212610",
+  "journal": "Trials",
+  "year": "2026",
+  "author": "Herstell S et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1186/s13063-026-10137-3",
+  "pubtype": [
+   "Journal Article",
+   "Clinical Trial Protocol"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, Universitätsklinikum Köln, direkt anwendbar auf deutsche Parkinson-Versorgung.",
+  "title": "LFP-gesteuerte adaptive vs. anatomisch-basierte Tiefenhirnstimulation bei Parkinson: Studienprotokoll",
+  "sum": "Monozentrisches deutsches RCT-Protokoll (n=30) zum Vergleich von anatomisch-informierter kontinuierlicher DBS mit LFP-adaptiver DBS bei Parkinson-Patienten mit Subthalamus-Stimulation.",
+  "result": "Studienprotokoll (Registrierung DRKS00037920, 16.09.2025). Primärer Endpunkt: Patientenpräferenz nach 2-wöchiger Testung beider Stimulationsmodi. Sekundäre: Motorsymptome, Elektrophysiologie, Accelerometrie, nicht-motorische Symptome, Lebensqualität. Erste Studie zum direkten Vergleich beider Strategien, soll Patienten identifizieren, die von LFP-adaptiver-DBS profitieren.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43204734",
+  "journal": "JMIR Hum Factors",
+  "year": "2026",
+  "author": "Göbel CH et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.2196/112885",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, Schmerzklinik Kiel mit Techniker Krankenkasse, direkt übertragbar auf deutsche ambulante Versorgung.",
+  "title": "Migräne-App mit 65,7% Langnutzung verbessert ärztliche Versorgung",
+  "sum": "Deutsche Querschnittsstudie (n=1.484, 94,9% Frauen, Alter 45,4±11,7) zur Real-World-Nutzung der kostenlosen Migräne App mit Fokus auf klinische Integration und Patientenprioritäten.",
+  "result": "65,7% (n=974) nutzten App ≥3 Jahre. Häufigste Funktionen: Kopfschmerzdokumentation (98,1%), Medikamentenerfassung (88,6%), Verlaufsanalyse (87,4%). 83,1% (n=1.232) verwendeten App-Daten in Arztgesprächen, 58,6% (n=869) berichten von Einfluss auf Behandlung. Längere Nutzung (aOR 1,52 pro Kategorie, 95%-KI 1,37–1,68) und höhere aktuelle Nutzungsfrequenz (aOR 1,52, 95%-KI 1,39–1,67) assoziiert mit regelmäßiger Arztkonsultation. 64,8% (n=961) kannten KI-Funktion nicht, 56,4% (n=136) der Nutzer bewerteten sie als hilfreich.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43202158",
+  "journal": "Res Pract Thromb Haemost",
+  "year": "2026",
+  "author": "Mbroh J et al.",
+  "pubdate": "20.11.2026",
+  "added": "17.12.2026",
+  "doi": "10.1016/j.rpth.2026.107077",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, Universitätsklinikum Tübingen, direkt anwendbar auf Stroke-Unit-Notfalldiagnostik.",
+  "title": "Point-of-Care-Test quantifiziert Apixaban-Plasma-Konzentrationen zuverlässig in Schlaganfall-Notfällen",
+  "sum": "Deutsche Methoden-Validierungsstudie (Tübingen) zur Diagnostic-Performance des MedicQuant-Platforms für Apixaban-Konzentrationen bei Schlaganfallpatienten gegen LC-MS/MS und FXa-activity-Standard.",
+  "result": "Starke Korrelation MedicQuant mit LC-MS/MS (r=0,89, 95%-KI 0,84–0,92, p<0,001) und FXa-activity (r=0,96, 95%-KI 0,95–0,97, p<0,001) bis 200 ng/mL (n=131). Bei Schwellenwerten 30, 50, 100 ng/mL: Sensitivität MedicQuant 0,94–0,97, Spezifität 0,79–0,93 versus FXa-activity 0,95–0,97 bzw. 0,88–1,00. Erste Studie mit vergleichbaren Point-of-Care-Ergebnissen zu FXa-activity.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43198017",
+  "journal": "Neurol Neuroimmunol Neuroinflamm",
+  "year": "2026",
+  "author": "Ladopoulos T et al.",
+  "pubdate": "16.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.1212/NXI.0000000000200687",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, Ruhr-Universität Bochum, vergleichbare MS-Kohorten verfügbar.",
+  "title": "Regulatorische T-Zellen vorhersagen Behinderungsprogression bei schubförmiger MS",
+  "sum": "Längzeitstudie bei 47 Patienten mit schubförmig-remittierender MS zur Assoziation von Treg-Frequenzen mit Bildmarkern und funktionellem Outcome.",
+  "result": "Höhere Treg-Frequenzen assoziiert mit größerem Normal-Appearing-White-Matter-Volumen (r=0,42, p=0,004) und niedrigeren EDSS-Scores (r=-0,33, p=0,022). Positive Korrelationen mit Myelin-Volumen-Fraktion (r=0,53, p<0,001), R1 (r=0,52, p<0,001) und R2 (r=0,39, p=0,008). Niedrige Baseline-Tregs assoziiert mit 2-Jahres-EDSS-Verschlechterung (r=-0,55, p<0,001), AUC 0,87 (95%-KI 0,73–1,00). Keine Effekte bei sekundär-progredienter MS.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
   "pmid": "43226802",
   "journal": "Womens Health (Lond)",
   "year": "2026",
