@@ -1,35 +1,35 @@
 {
  "hub": "Knowledge-Hub Neurologie",
  "domain": "neuro.m-vf.de",
- "datum": "2026-12-24",
+ "datum": "2026-12-25",
  "stand": "terminiert",
- "titel": "MVF Neurologie-Newsletter 24.12.2026",
- "betreff": "Neueste Studien - Neurologie – 24. Dezember 2026",
+ "titel": "MVF Neurologie-Newsletter 25.12.2026",
+ "betreff": "Neueste Studien - Neurologie – 25. Dezember 2026",
  "anzahl": 6,
  "pmids": [
-  "43231500",
-  "43224302",
-  "43212610",
-  "43204734",
-  "43202158",
-  "43198017"
+  "43237360",
+  "43237353",
+  "43236593",
+  "43236048",
+  "43235282",
+  "43222659"
  ],
- "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100816",
- "termin_utc": "2026-12-24T09:00:00+00:00",
+ "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100836",
+ "termin_utc": "2026-12-25T09:00:00+00:00",
  "empfaenger": 3,
  "listengroesse": 5840,
  "beanstandungen": [],
  "aussortiert": [],
  "pool": {
   "geholt": 220,
-  "bekannt": 41,
-  "pool": 55,
+  "bekannt": 34,
+  "pool": 51,
   "gewaehlt": 6,
   "neu": 6
  },
  "rubriken": {
   "news": "426c6a5a2868429b",
   "radar": "b557192d3b0dadf2",
-  "zulassungen": "b3409074e4d46121"
+  "zulassungen": "faaa774caf4d9a66"
  }
 }

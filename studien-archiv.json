@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43237360",
+  "journal": "Swiss Med Wkly",
+  "year": "2026",
+  "author": "Horváth G et al.",
+  "pubdate": "12.11.2026",
+  "added": "24.12.2026",
+  "doi": "10.57187/4747",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Schweizer Registry mit vergleichbarem Versicherungssystem; Trend zur medizinischen Supervision nachvollziehbar.",
+  "title": "Cannabis-Produkte bei MS: 14 % berichten Gebrauch, häufiger bei Spastik und Behinderung",
+  "sum": "In der Schweizer MS-Registry wurden 2.193 Patienten mit selbstberichteter Cannabisprodukt-Nutzung untersucht; die Prävalenz stieg von 12,2 % (2016) auf 25,6 % (2022).",
+  "result": "14,4 % der Teilnehmer berichteten aktuelle Cannabisprodukt-Nutzung bei Baseline. Positive Assoziationen fanden sich mit ≥5 Symptomen (OR 2,41), Dysphagia (OR 2,02), Spastik (OR 1,59), Schmerz (OR 1,48) und Gehbehinderung (OR 2,05–2,76). Männliches Geschlecht war mit höherer Nutzung assoziiert (OR 1,44), während älter Alter (OR 0,98/Jahr) und verlaufsmodifizierende Therapie (OR 0,68) mit niedrigerer Nutzung assoziiert waren. Die Nutzung von Nabiximols nahm zu (von 20 % 2018 auf 30 % 2023), während Cannabidiol abnahm. Verschreibungsrate und Kostenübernahme stiegen von ~30 % bzw. 76 % auf 40 % bzw. 93 %.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43237353",
+  "journal": "CNS Neurosci Ther",
+  "year": "2026",
+  "author": "Zhang W et al.",
+  "pubdate": "Dez. 2026",
+  "added": "24.12.2026",
+  "doi": "10.1002/cns.71349",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, Single-Center; symptomatische Profile bei CVT relevant, aber externe Validierung erforderlich.",
+  "title": "Zerebrale Venenthrombose: 26,8 % entwickeln Depression; Alter und Kopfschmerz-Historie sind Risikofaktoren",
+  "sum": "Prospektive Single-Center-Kohortenstudie von 365 CVT-Patienten mit Bestimmung von Depression (PHQ-9 ≥10 UND HAM-D ≥18) bei Last Follow-up (Median 7 Monate).",
+  "result": "98 von 365 Patienten (26,8 %) zeigten residuelle Depression. Unabhängige Risikofaktoren im multivariaten Modell: Alter (OR 1,022, 95%-KI 1,005–1,040; p=0,010), Chronische Kopfschmerz-Vorgeschichte (OR 3,13, 95%-KI 1,76–5,57; p<0,001), Gedächtnisverlust (OR 22,71, 95%-KI 2,68–192,14; p=0,004), Beteiligung der geraden Sinus (OR 2,08, 95%-KI 1,16–3,71; p=0,014). Bei Patienten mit günstiger Funktion (mRS 0–2) ähnliche Muster.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43236593",
+  "journal": "Front Neurol",
+  "year": "2026",
+  "author": "Kannan S et al.",
+  "pubdate": "09.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.3389/fneur.2026.1865985",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "errata": [],
+  "transfer": "Internationale RCTs, Methode unabhängig vom Versorgungssystem; Aussage zur Praxis gültig.",
+  "title": "Bilaterale versus unilaterale rTMS nach Schlaganfall: kein Vorteil für Motor-Erholung nachweisbar",
+  "sum": "Metaanalyse von 7 randomisierten Studien zur kombinierten bilateral-rTMS (HFS+LFS) versus unilateral hochfrequente/niederfrequente oder Scheinstimulation für motorische Erholung (FMA-UE).",
+  "result": "Bilateral rTMS war nicht signifikant besser als HF-real (MD 6,33 FMA-UE-Punkte, 95%-KI −21,12 bis 33,78; I²=98,3 %) oder LF-real (MD 4,97, 95%-KI −4,04 bis 13,98; I²=98,0 %). Versus Sham zeigte bilateral rTMS Vorteil (MD 8,87 FMA-UE-Punkte, 95%-KI 1,53–16,21; p=0,025), aber diese Effekte waren gering und von hoher Heterogenität begleitet. Leave-one-out-Analyse zeigte Instabilität der Schätzungen.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43236048",
+  "journal": "Front Neurol",
+  "year": "2026",
+  "author": "Šaňák D et al.",
+  "pubdate": "09.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.3389/fneur.2026.2020148",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Tschechische Registerkohorte, europäisches Versicherungssystem, Ergebnisse auf Deutschland übertragbar.",
+  "title": "Rezidivschlaganfall bei Jungen: 5,2 % in 8,5 Jahren, höchstes Risiko bei Großgefäß-Atherose",
+  "sum": "Prospektive tschechische Kohortenstudie mit 459 jungen Schlaganfall-Patienten (18–49 Jahre) aus zwei Registern (HISTORY, FRAILTY), Follow-up 8,5 Jahre Median.",
+  "result": "24 Rezidive (5,2 %) bei 459 Patienten; Rezidiv-Inzidenz 0,72/100-Personenjahre (95%-KI 0,46–1,07). Stark erhöht bei Großgefäß-Atherose: 5,94/100-Personenjahre (95%-KI 1,62–15,22) versus kardioembolisch 1,13, kryptogenetisch 0,59. Unabhängige Risikofaktoren: höheres Alter (HR 1,123), Diabetes (HR 3,87), ischämische Herzerkrankung (HR 5,56), Karotis-/Vertebralis-Plaque (HR 3,13), Großgefäß-Ätiologie (HR 7,56). Für Dissektion und andere Ätiologien: Rezidiv-Rate 0 %.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43235282",
+  "journal": "BMC Cardiovasc Disord",
+  "year": "2026",
+  "author": "Amez-Droz M et al.",
+  "pubdate": "06.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12872-026-06755-z",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Schweizer Stroke Unit mit detaillierter Dokumentation; deutsche Stroke Units vergleichbar.",
+  "title": "Schlaganfall-Versorgung in der COVID-Lockdown: weniger TEE, mehr Telefonbetreuung",
+  "sum": "Schweizer Register verglich Schlaganfall-Patienten mit Reperfusionstherapie während Lockdown (März–April 2020, n=66) mit Post-Lockdown-Periode (n=236) und historischem Referenzjahr 2015 (n=319).",
+  "result": "Behandlungsrate während Lockdown 11,0 Patienten/Woche versus 25,4 post-Lockdown (RR 0,43, 95%-KI 0,33–0,57). TEE-Durchführung sank während Lockdown (20,0 % vs. 39,1 %, p=0,004), Telefonbetreuung stieg (40,9 % vs. 26,7 %, p=0,016). 3-Monats-mRS zeigte keine signifikanten Unterschiede zwischen Lockdown und Post-Lockdown. Versus 2015 waren 2020er Patienten älter, mit niedrigerem Admission-NIHSS und besserem mRS (65,5 % vs. 31,3 % mRS 0). Reperfusionserfolg verbesserte sich (mTICI 3: 77,3 % vs. 42,0 %), Krankenhausaufenthalt verkürzte sich (3,03 vs. 3,93 Tage).",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43222659",
+  "journal": "Int J Qual Stud Health Well-being",
+  "year": "2026",
+  "author": "Holmgren Celander E et al.",
+  "pubdate": "31.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1080/17482631.2026.2781098",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Schwedische Studie zu Disparitäten in europäischen Vierteln; Befunde zur sozialen Determinanten für deutschsprachige Versorgung relevant.",
+  "title": "Schlaganfall-Prävention in benachteiligten Vierteln: Geschlecht, Nachbarschaftssicherheit und Migration blockieren Gesundheitsmaßnahmen",
+  "sum": "Qualitative Studie mit 18 semi-strukturierten Interviews (11 Frauen, 7 Männer, 45–64 Jahre, ≥3 Schlaganfall-Risikofaktoren) in sozioökonomisch benachteiligten Stockholmer Bezirken; reflexive thematische Analyse mit intersektionalem Zugang.",
+  "result": "Drei Themenkomplexe erschwerten Gesundheitsmaßnahmen: Im Außenraum – Sorgen um Nachbarschaftssicherheit und finanzielle Engpässe; im Haushalt – geschlechtsspezifische Erwartungen und ungleiche Haushaltsverantwortung schränkten Frauen ein; im Übergangbereich – Personen mit Migrationshintergrund mental und emotional von Herkunftsland-Sorgen belastet, was aktuelle Gesundheit gefährdete. Intersektionen von Ort, Kultur, Klasse und Geschlecht zeigten, wie Machtstrukturen Möglichkeiten zu Gesundheitsförderung prägen.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
   "pmid": "43231500",
   "journal": "JMIR Form Res",
   "year": "2026",
