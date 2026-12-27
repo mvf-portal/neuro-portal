@@ -2417,78 +2417,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "26. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "27. Dez. 2026, 05:02 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"BMJ Med", year:"2026", pmid:"43241113",
-    author:"Bager MD et al.", pubdate:"24.12.2026",
-    added:"24.12.2026", doi:"10.1136/bmjmed-2025-002451",
+    journal:"Open Heart", year:"2026", pmid:"43241953",
+    author:"Kadhim H et al.", pubdate:"25.12.2026",
+    added:"25.12.2026", doi:"10.1136/openhrt-2026-004634",
+    pubtype:["Journal Article", "Observational Study", "Multicenter Study"], errata:[],
+    title:"Orale Antikoagulation bei Vorhofflimmern: Absetzen erhöht Mortalität und Schlaganfallrisiko deutlich",
+    sum:"Schwedische Registerauswertung von 68.277 Patienten mit Vorhofflimmern, die Antikoagulation abgesetzt haben – untersucht wurden Sterblichkeit, Schlaganfall und Blutungsrisiken während und nach Therapiepause.",
+    result:"In den ersten 28 Tagen nach Absetzen der Antikoagulation: Mortalität 156,3 vs. 86,2 pro 100 Behandlungsjahre (bei vorhergehenden klinischen Ereignissen vs. ohne), Schlaganfall 9,6 vs. 5,0, schwere Blutung 23,6 vs. 8,9 pro 100 Behandlungsjahre. Auch bei längerfristiger Unterbrechung blieben die Raten erhöht. Cancer, intrakranielle Blutung und neu aufgetretene Anämie vor Absetzen sagten längerfristiges Absetzen voraus.",
+    transfer:"Schweden mit vergleichbarem Gesundheitssystem und Dokumentationspflichten; Ergebnisse übertragbar auf deutsches Versorgungssetting."
+  },
+  {
+    journal:"BMJ Open Qual", year:"2026", pmid:"43241134",
+    author:"Persson S et al.", pubdate:"24.12.2026",
+    added:"24.12.2026", doi:"10.1136/bmjoq-2026-004726",
     pubtype:["Journal Article"], errata:[],
-    title:"Hormonale Kontrazeption bei Migräne: Lücke zwischen Leitlinie und Praxis",
-    sum:"Registeranalyse Dänemarks (1996–2023) bei 235.182 Frauen mit neu aufgetretener Migräne zur Nutzung hormonaler Kontrazeptiva; Ergebnis: 68% nutzten Hormonale Kontrazeption, davon 54% mit Migräne mit Aura kombinierte östrogen-Gestagen-Präparate trotz erhöhtem Schlaganfallrisiko.",
-    result:"Von 235.182 Frauen mit Migräne nutzten 159.601 (68%) hormonale Kontrazeption. Bei 7.974 Frauen mit Migräne mit Aura: 4.335 (54%) verwendeten kombinierte Östrogen-Gestagen-Präparate. Bei Migräne mit Aura prädiagnose: 63% setzten kombinierte Präparate fort, 17% wechselten zu Gestagen-only, 20% stopp­ten. Klare Lücke zwischen klinischer Empfehlung und Verschreibungspraxis.",
-    transfer:"Dänische Nationaldaten, Registerstudie, direkter Transfer auf deutsches Gesundheitswesen"
+    title:"Dokumentierte Vereinbarungen in der MS-Versorgung: Zwischen Intention und klinischer Realität",
+    sum:"Schwedische Mischstudie mit 83 MS-Patienten und qualitativen Interviews: Untersucht, ob dokumentierte gemeinsame Entscheidungen (DSA) die beabsichtigte person-zentrierte und koordinierte Versorgung erreichen.",
+    result:"608 Vereinbarungen wurden für 83 Patienten dokumentiert (2021: 0, 2023: 418). Patienten waren aber überwiegend nicht über die Existenz dieser Vereinbarungen informiert. Dokumentierte Inhalte waren oft standardisiert und vage, ohne benannte Ansprechpersonen oder Koordinationspläne. Fachleute berichteten von Zeitmangel, Systembarrieren und unsicheren Rollen. Trotz umfangreicher Dokumentation fehlte die beabsichtigte Patientenpartizipation.",
+    transfer:"Schwedens nationales Versorgungsmodell; Problem der Umsetzung person-zentrierter Koordination relevant für deutsche Schnittstellen."
   },
   {
-    journal:"Front Neurol", year:"2026", pmid:"43236003",
-    author:"Markhorst B et al.", pubdate:"09.12.2026",
-    added:"24.12.2026", doi:"10.3389/fneur.2026.2042741",
+    journal:"J Dev Orig Health Dis", year:"2026", pmid:"43226054",
+    author:"Christensen SH et al.", pubdate:"22.12.2026",
+    added:"22.12.2026", doi:"10.1017/S2040174426101081",
     pubtype:["Journal Article"], errata:[],
-    title:"Mobile Stroke Unit: optimale Stationierung und Einsatzradius für bessere Outcomes",
-    sum:"Algorithmus-Studie zur gemeinsamen Optimierung von Stationierungsort und Einsatzradius einer mobilen Stroke Unit (MSU) in Großraum Oslo unter Berücksichtigung von Verfügbarkeit und Wartezeiten; Outcome: Wahrscheinlichkeit exzellenter funktioneller Erholung (mRS 0-1 bei Entlassung).",
-    result:"BRAIN-Algorithmus wählt Postleitzahl 0481 mit 55-min-Radius: 686,9 erwartete exzellente Outcomes/Jahr vs. 674,2 für Maximal-Coverage-Modell und 651,7 konventionelle Versorgung. Bei 1,5–3× höherer Call-Volume optimal 40–50 min Radius. Gemeinsame Optimierung übertrifft reine Flächenabdeckung um ~2%.",
-    transfer:"Norwegen (Oslo), vergleichbares europäisches Sanitätssystem, Logistik-Modell übertragbar"
+    title:"Stilldauer und Schlaganfallrisiko im Erwachsenenalter: Assoziation durch Confounding erklärt",
+    sum:"Dänische Kohortenstudie mit 7.191 Personen geb. 1959–61: Untersucht, ob längeres Stillen in der Säuglingszeit das Risiko für koronare Herzerkrankung und Schlaganfall im Alter ≥25 Jahre senkt.",
+    result:"Rohzahlen: &gt;4 Monate gestillt vs. ≤0,5 Monate – KHK-Reduktion 29% (HR 0,72; 95% CI 0,54–0,95), Schlaganfall-Reduktion 31% (HR 0,69; 0,47–1,02). Nach Anpassung an bekannte Risikofaktoren: KHK HR 0,85 (0,64–1,14), Schlaganfall HR 0,89 (0,59–1,33) – nicht mehr signifikant. Inverse Assoziationen waren durch andere Schwangerschafts- und Geburtsmerkmale erklärbar.",
+    transfer:"Dänemark, vergleichbares skandinavisches Versicherungssystem; Befund zeigt, dass Assoziation confoundering ist, keine klinische Konsequenz."
   },
   {
-    journal:"Eur Stroke J", year:"2026", pmid:"43197948",
-    author:"Zhang Y et al.", pubdate:"08.12.2026",
-    added:"16.12.2026", doi:"10.1093/esj/aakag157",
-    pubtype:["Journal Article", "Clinical Trial Protocol"], errata:[],
-    title:"PCSK9-Hemmer vor Thrombektomie bei Hirninfarkt: EAST-LDL-Studienprotokoll",
-    sum:"Randomisierte, placebokontrollierte Studie zu Recaticimab (PCSK9-Inhibitor) vor endovaskulärer Therapie bei akutem Hirninfarkt mit großgefäßverschluss; primärer Endpunkt günstiges funktionelles Outcome (mRS 0-2) nach 90 Tagen bei geplant 978 Teilnehmern.",
-    result:"Studienprotokoll; Zielrekrutierung auf 978 Patienten erhöht (ursprünglich 652). Primärer Endpunkt: mRS 0-2 nach 90 Tagen. Sekundäre Endpunkte: ordinale mRS, neurologische Erholung, Lipid- und Entzündungsmarker, Rezidive.",
-    transfer:"Internationale RCT an europäischen Zentren, multinationales Design, Sicherheit bei akutem Hirninfarkt im Fokus"
-  },
-  {
-    journal:"CNS Neurosci Ther", year:"2026", pmid:"43237261",
-    author:"Zhang Y et al.", pubdate:"Dez. 2026",
-    added:"24.12.2026", doi:"10.1002/cns.71350",
-    pubtype:["Journal Article", "Multicenter Study"], errata:[],
-    title:"Autoimmune Enzephalitis: 90% akute symptomatische Anfälle, nur 10% chronisches Anfallsleiden",
-    sum:"Retrospektive Kohortenstudie bei 453 Patienten mit Antikörper-assoziierter Autoimmun-Enzephalitis (NMDAR, LGI1, GAD65) zur Unterscheidung akuter symptomatischer Anfälle (ASS) von persistentem/rezidivierendem Anfallsleiden (AEAE ≥24 Monate); Prädiktoren für AEAE identifiziert.",
-    result:"Von 294 Patienten mit Anfällen entwickelten 25 (9,9%) AEAE nach 24 Monaten. AEAE assoziiert mit: Anfälle als Erstsymptom (72% vs. 39%), fokal (52% vs. 22%), GAD65-AK (12% vs. 2,6%), MRI-Auffälligkeiten (96% vs. 72%). Multivariate Prädiktoren: Anfälle bei Onset (aOR 3,88), fokale Semiologie (aOR 3,35), baseline-MRI abnorm (aOR 5,98).",
-    transfer:"Drei chinesische Zentren, internationale Klassifikation (ILAE), Mechanismus unabhängig vom System"
-  },
-  {
-    journal:"CNS Neurosci Ther", year:"2026", pmid:"43237175",
-    author:"Pei YF et al.", pubdate:"Dez. 2026",
-    added:"24.12.2026", doi:"10.1002/cns.71344",
-    pubtype:["Journal Article", "Review"], errata:[],
-    title:"Intravenöse Thrombolyse bei Hirninfarkt: Von starrer Zeit zu Physiomarker-gesteuerter Reperfusion",
-    sum:"Narratives Review (1990–2026) zur Entwicklung der IVT-Strategie: Alteplase innerhalb 4,5h Standard, Tissue-window-Selection erweitert Fenster (WAKE-UP, EXTEND, HOPE), Tenecteplase 0,25mg/kg nicht-unterlegene Alternative mit praktischen Vorteilen, Extended-window-Thrombektomie bei LVO heterogene Effekte.",
-    result:"Alteplase bleibt Standard ≤4,5h. Tenecteplase 0,25mg/kg vergleichbar (AcT, TRACE-2, TASTE, ATTEST-2), effektiv bei basilarer Okklusionbis 24h (TRACE-5), bei Non-LVO (OPTION). AHA/ASA-2026-Leitlinie: Tenecteplase neben Alteplase, Dual-Antiplatelet für non-disabling deficits. Thrombus-Platelets und Neutrophil-Extracellular-Traps medieren Alteplase-Resistenz.",
-    transfer:"Internationale Leitlinien, Evidenz-Synthese unabhängig von System, Transfer für deutsche Stroke Units"
-  },
-  {
-    journal:"BMC Neurol", year:"2026", pmid:"43235092",
-    author:"Zhang H et al.", pubdate:"06.10.2026",
-    added:"23.12.2026", doi:"10.1186/s12883-026-05412-4",
+    journal:"Brain Behav", year:"2026", pmid:"43235516",
+    author:"Su B et al.", pubdate:"Dez. 2026",
+    added:"24.12.2026", doi:"10.1002/brb3.72040",
     pubtype:["Journal Article"], errata:[],
-    title:"Neutrophile und Lymphozyten treiben MCI-zu-Demenz-Progression: SystemicImmune-Inflammation-Index zergliedert",
-    sum:"Sekundäranalyse von 517 MCI-Patienten aus ADNI mit Blutbildern und CSF-Biomarkern zur Vorhersage von Demenz-Konversion über median 31 Monate; Systemischer Immune-Inflammation-Index (SII) und seine Einzelkomponenten analysiert.",
-    result:"190/517 (37%) konvertierten zu Demenz. High-SII: HR 1,5 (95%-KI 1,1–2,0). Log2-Neutrophile (HR 1,7, p=0,002) und log2-Lymphozyten (HR 0,7, p=0,035) waren unabhängig assoziiert; Thrombozyten nicht. Zerlegte Komponenten: bessere Diskrimination (C-Index 0,76 vs. 0,75). Nicht-lineare Effekte identifiziert (p=0,006).",
-    transfer:"ADNI-Daten (internationale Kohorte), CSF-Biomarker, Blutbild-Routine verfügbar in Deutschland"
+    title:"Teekonsum und Migräneerstvorkommen: Schwache Assoziation in Langzeitstudie",
+    sum:"UK-Biobank-Kohort mit 198.340 Teilnehmern ohne frühere Migräne: Untersucht Assoziation von fünf Getränken mit erstem Migräneereignis über 10,95 Jahre Nachverfolgung.",
+    result:"2.213 Ereignisse. Tee zeigte nach Benjamini-Hochberg-Korrektur eine Assoziation (p = 0,001, q = 0,011), aber schwache Evidenz für Nichtlinearität (p = 0,015, q = 0,074). Hazard Ratio für &gt;3 vs. 0 Portionen/Tag: 1,12 (95% CI 0,98–1,29). Zehnjährige kumulative Inzidenz: 0,94–1,03% über Teegruppen. Keine Evidenz für Zucker-, Süßstoff-, Saft- oder Kaffeekonsum.",
+    transfer:"UK-Biobank mit populationsbasiertem Screening; Befund bedarf unabhängiger Replikation, geringe Praxisrelevanz."
   },
   {
-    journal:"Nutr J", year:"2026", pmid:"43235214",
-    author:"Lei J et al.", pubdate:"05.10.2026",
-    added:"23.12.2026", doi:"10.1186/s12937-026-01401-y",
-    pubtype:["Journal Article"], errata:[],
-    title:"Antioxidantien in der Ernährung nach Schlaganfall: 44% Sterblichkeitsreduktion",
-    sum:"Prospektive Kohortenstudie von 1.376 Schlaganfall-Überlebenden aus NHANES (1999–2018) mit medianer Nachverfolgung 86,4 Monate zur Assoziation des Composite Dietary Antioxidant Index (CDAI) mit Gesamt- und kardiovaskulärer Mortalität.",
-    result:"587 Todesfälle (Gesamtmortalität). Pro 1-Punkt CDAI-Anstieg: HR 0,94 (95%-KI 0,91–0,98) für Gesamtmortalität, HR 0,91 (0,86–0,97) für kardiovaskuläre Mortalität. Quartil 4 vs. 1: 44% reduziertes Sterblichkeitsrisiko (HR 0,56, 95%-KI 0,41–0,76), 62% reduziertes CVD-Sterblichkeitsrisiko (HR 0,38, 0,21–0,70).",
-    transfer:"USA (NHANES), direkt anwendbare Ernährungsempfehlungen, Mechanismus unabhängig vom System"
+    journal:"Brain Behav", year:"2026", pmid:"43218847",
+    author:"Qi X et al.", pubdate:"Dez. 2026",
+    added:"21.12.2026", doi:"10.1002/brb3.71947",
+    pubtype:["Journal Article", "Validation Study"], errata:[],
+    title:"Metabolom-Risikoscore für Hirninfarkt verbessert Vorhersage über klinische Faktoren hinaus",
+    sum:"UK-Biobank-Entwicklungs- und Validierungsstudie mit 449.332 Teilnehmern: Entwickelt einen parsimonischen metabolomischen Risikoscore (MRS) für Hirninfarkt und bewertet seinen Nutzen allein und kombiniert mit Polygenic-Risk-Score (PRS).",
+    result:"Trainings-, Test- und Validierungskohorte mit 6.535, 2.802 und 329 Hirninfarkt-Ereignissen. Höchster vs. niedrigster MRS-Quartil: HR 1,55 (95% CI 1,36–1,78) im Test-Set, HR 1,58 (1,08–2,29) in Validierung. MRS allein verbesserte AUC von 0,720 auf 0,748; kombiniert mit PRS auf 0,752. Kurzfristige MRS-Änderung zeigte nur bescheidene zusätzliche Verbesserung.",
+    transfer:"UK-Biobank mit populationsbasiertem Screening; metabolomische Markierung als Prognose-Tool im Validierungsstadium, noch nicht klinisches Routine-Setting."
+  },
+  {
+    journal:"Adv Gerontol", year:"2026", pmid:"43227117",
+    author:"Bezuglyy TA et al.", pubdate:"2026",
+    added:"22.12.2026", doi:"10.34922/AE.2026.39.5.011",
+    pubtype:["English Abstract", "Journal Article"], errata:[],
+    title:"Gemeinsame geriatrische Bewertung in kognitiver Verhaltenstherapie: Reduziert Angst und Stress von Demenzbetreuer*innen",
+    sum:"Russische explorative Fallserie mit 5 Angehörigen von Patienten mit schwerer Demenz: Untersuchte, ob kognitiv-behaviorale Psychotherapie mit integrierten geriatrischen Assessments zwischen den Sitzungen Angst und Stress bessert als Standardbehandlung.",
+    result:"State-Angst sank von 61 auf 35 Punkte zum 2. Termin (Δ=42,6%, Bayes-Faktor 63,41 – sehr starke Evidenz). Trait-Angst reduziert bis 4. Termin (50→40, BF=17,02). Stress zeigt nachhaltigste Verbesserung: 33→20 Punkte (Δ=39,4%, BF=77,20). Qualitativ: bessere Akzeptanz der Diagnose, weniger Unsicherheit, strukturierter Handlungsplan.",
+    transfer:"Kleine russische Serie; Konzept der Angstreduktion durch Assessment relevant, aber externe Validierung erforderlich."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2513,7 +2503,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "26.12.2026";
+const NEWS_STAND = "27.12.2026";
 const NEWS = [
   {titel:"Zehn Alzheimer-Anzeichen an Weihnachten", datum:"2026-12-16", url:"https://www.monitor-versorgungsforschung.de/news/zehn-alzheimer-anzeichen-an-weihnachten/"},
   {titel:"Demenzregister digiDEM Bayern bis 2029 durch Freistaat gesichert", datum:"2026-12-11", url:"https://www.monitor-versorgungsforschung.de/news/demenzregister-digidem-bayern-bis-2029-durch-freistaat-gesichert/"},
