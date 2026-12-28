@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43240983",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Tumaini B et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1136/bmjopen-2026-127725",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Tansania, Low-Resource-Setting; Validität in Deutschland ungewiss, aber NIHSS-Risikostratifizierung prinzipiell relevant",
+  "title": "Prädiktoren für schwere Behinderung oder Tod 30 Tage nach Schlaganfall",
+  "sum": "Prospektive Kohortenstudie bei 306 erwachsenen Patienten mit erstem Schlaganfall in Dar es Salaam, Entwicklung eines Vorhersage-Scores für Outcome bei Aufnahme.",
+  "result": "249 von 306 Patienten (81,4 %) erlitten das Outcome (schwere Behinderung/Tod), davon 131 Todesfälle. Unabhängige Prädiktoren: höheres Alter (aRR pro Jahrzehnt 1,039; 95%-KI 1,002–1,077), Diabetes (1,10; 1,01–1,19), höherer NIHSS-Kategorie (aRR 3,85–4,76 vs. minor stroke). Der NID-65-Score (NIHSS, Entzündung/Leukozytose, Diabetes, Alter ≥65) zeigte ereignisgestratifizierte Raten von 20,0 %, 76,7 % und 97,8 % mit optimismus-korrigierter AUC 0,830 (95%-KI 0,775–0,881).",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43240971",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Eroglu HS et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1136/bmjopen-2026-122941",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "Großbritannien, internationale Cochrane-Methodik, auf deutsches Assessment übertragbar",
+  "title": "Messinstrumente für Fazialisparese nach Schlaganfall: systematische Bewertung",
+  "sum": "Systematische Übersichtsarbeit zu 22 Studien mit 1.051 Patienten mit zentraler Fazialisparese nach Schlaganfall; Bewertung von 19 Messinstrumenten auf psychometrische Qualität und klinische Nutzbarkeit.",
+  "result": "Nur die Sunnybrook Facial Grading Scale und die House-Brackmann Grading Scale hatten Zuverlässigkeitsdaten im Schlaganfall-Setting. Sunnybrook zeigte gute bis exzellente Interrater- und Intrarater-Reliabilität (geringe Evidenzqualität); House-Brackmann zeigte schlechte Interrater-Reliabilität (sehr geringe Qualität). Die übrigen 17 Instrumente fehlten schlaganfallspezifische psychometrische Daten. Keine einzelne Skala erfasste alle drei Domänen des empfohlenen Core Outcome Set.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43218514",
+  "journal": "Fluids Barriers CNS",
+  "year": "2026",
+  "author": "Kleftogiannis D et al.",
+  "pubdate": "29.09.2026",
+  "added": "20.12.2026",
+  "doi": "10.1186/s12987-026-00886-3",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "Norwegen, europäisches Gesundheitssystem, vergleichbare klinische Netzwerke",
+  "title": "Intrathekal injizierte Stammzellen bei progressiver MS: Blut- und Liquor-Proteomic",
+  "sum": "Randomisierte placebokontrollierte Crossover-Studie bei 18 Patienten mit progressiver MS, die eine intrathekale Injektion mesenchymaler Stammzellen erhielten; Multi-Omics-Analyse von Blut und Nervenwasser.",
+  "result": "Primärer Endpunkt (neuroregeneratives Signal) nicht erreicht. Intrathekale MSC-Exposition war assoziiert mit koordinierten Veränderungen extrazellulär-matrix-assoziierter Proteine im Liquor (fibrilläre Kollagene, Matrix-Regulatoren, angeborene/vaskuläre/metabolische Marker), nicht aber mit breiter Umgestaltung peripherer Immunzellen. Heterogene lokale Responsivität deutete sich in Subfenotypen an.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43197976",
+  "journal": "Neurology",
+  "year": "2027",
+  "author": "Jung Y et al.",
+  "pubdate": "09.02.2027",
+  "added": "16.12.2026",
+  "doi": "10.1212/WNL.0000000000218772",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, Gesundheitssystem mit erheblich anderen Ressourcen; übertragbar sind geografische Disparitäten und Geschlechtsdiskrepanzen",
+  "title": "MS-Last in den USA: Prävalenz, DALYs und Mortalität 1990–2021",
+  "sum": "Auswertung der Global Burden of Disease Study 2021 zur MS-Krankheitslast in allen 50 US-Bundesstaaten mit Fokus auf Trends, geografische Unterschiede und Disparitäten.",
+  "result": "Die altersstandardisierte DALY-Rate stieg um 11,35 % (1990–2021). Die Prävalenz erreichte 2021 100 pro 100.000 (+5,02 % seit 1990), die Sterblichkeit stieg um 43,84 % auf 0,81 pro 100.000. Höchste Lasten in nördlichen und Berg-Bundesstaaten (Montana, Utah, Wyoming: >70 DALYs/100.000). Frauenanteil durchgehend 2:1. Hochentwickelte Bundesstaaten trugen absolute Last, aber niedrig entwickelte zeigten steilste relative Zuwächse.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43193972",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Delord M et al.",
+  "pubdate": "26.09.2026",
+  "added": "15.12.2026",
+  "doi": "10.1186/s12889-026-29557-6",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Großbritannien, elektronische Routinedaten, vergleichbar mit deutschen GKV-Datenbeständen",
+  "title": "Ethnizität und Schlaganfallrisiko bei Hypertonie, Diabetes oder Hypercholesterinämie",
+  "sum": "Elektronische Gesundheitsakten von 651.888 Patienten in London wurden analysiert, um zu prüfen, ob ethnische Zugehörigkeit das Schlaganfallrisiko bei bestehenden Risikofaktoren verändert.",
+  "result": "Bei schwarzen Patienten lag die Schlaganfallprävalenz höher als bei weißen oder asiatischen Patienten (2,1 % vs. 1,0–1,2 %). Allerdings zeigte sich, dass Ethnizität nach Kontrolle für Risikofaktoren das Übergangsrisiko zu Schlaganfall nicht erhöhte – außer bei Hypercholesterinämie, wo schwarze Patienten ein signifikant höheres Risiko trugen.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43193943",
+  "journal": "BMC Geriatr",
+  "year": "2026",
+  "author": "Peranovic S et al.",
+  "pubdate": "15.12.2026",
+  "added": "15.12.2026",
+  "doi": "10.1186/s12877-026-08832-6",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, Klinikdaten aus Ruhrgebiet, vergleichbare Versorgungsstruktur",
+  "title": "Schluckstörungsmuster bei Alzheimer- und verwandten Demenzen",
+  "sum": "158 ältere Patienten mit Schluckstörung wurden mittels flexibler endoskopischer Schluckevaluation untersucht; 98 hatten eine Demenz; es wurden charakteristische Schluckmuster verglichen.",
+  "result": "Patienten mit Demenz zeigten häufiger verzögerte pharyngeale Schluckinitiation (34 % vs. 13 %, p=0,009), wiederholtes Schlucken (66 % vs. 33 %), prolongierten präpharyngealen Bolustransit (34 % vs. 7 %) und Residuen in den Sinus piriformis (58 % vs. 37 %). Penetration-Aspiration unterschied sich nicht signifikant. Fünf Merkmale (inkl. dieser vier) zeigten einen angepassten Rand-Index von 0,25 mit drei Clustern mit Demenz-Prävalenzen von 29 %, 70 % und 85 %.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
   "pmid": "43241953",
   "journal": "Open Heart",
   "year": "2026",
