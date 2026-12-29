@@ -1,12 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- erzeugt von hub-scripts/studienseiten.py -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://neuro.m-vf.de/</loc><lastmod>2026-12-28</lastmod></url>
-<url><loc>https://neuro.m-vf.de/studie/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://neuro.m-vf.de/</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://neuro.m-vf.de/studie/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://neuro.m-vf.de/neue-studien.html</loc></url>
 <url><loc>https://neuro.m-vf.de/newsletter.html</loc></url>
 <url><loc>https://neuro.m-vf.de/studienfinder.html</loc></url>
 <url><loc>https://neuro.m-vf.de/themen-quellen.html</loc></url>
+<url><loc>https://neuro.m-vf.de/studie/43250227/</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://neuro.m-vf.de/studie/43249491/</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://neuro.m-vf.de/studie/43249459/</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://neuro.m-vf.de/studie/43247432/</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://neuro.m-vf.de/studie/43246914/</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://neuro.m-vf.de/studie/43245028/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://neuro.m-vf.de/studie/43240983/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://neuro.m-vf.de/studie/43240971/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://neuro.m-vf.de/studie/43218514/</loc><lastmod>2026-12-28</lastmod></url>

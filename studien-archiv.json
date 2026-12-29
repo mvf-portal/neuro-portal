@@ -1,5 +1,118 @@
 [
  {
+  "pmid": "43250227",
+  "journal": "Neurol Clin Pract",
+  "year": "2026",
+  "author": "Slenders JPL et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1212/CPJ.0000000000200695",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Niederlande, vergleichbare Sozialversicherungsstruktur und dokumentierte Stroke-Unit-Versorgung.",
+  "title": "Screening auf emotionale und kognitive Probleme nach Schlaganfall kosteneffektiv",
+  "sum": "Cluster-randomisierte Studie zu einer Screening- und Versorgungsintervention für emotionale und kognitive Probleme nach leichtem ischämischem Schlaganfall in niederländischen Kliniken ohne Rehabilitationspflicht (n=531).",
+  "result": "Die ECO-stroke-Intervention führte zu höheren QALYs (MD 0,046, 95%-KI 0,017–0,074) nach 1 Jahr, ohne signifikante Kostendifferenzen (MD -634 €, 95%-KI -5547 bis 4009 €) oder Unterschiede in der Partizipation. Bei einer Zahlungsbereitschaft von 50.000 € betrug die Wahrscheinlichkeit der Kosteneffektivität 87 %.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43249491",
+  "journal": "Front Neurol",
+  "year": "2026",
+  "author": "Liu H et al.",
+  "pubdate": "14.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fneur.2026.1957252",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, aber Screening-Algorithmus kulturübergreifend für ressourcenlimitierte Einstellungen anwendbar.",
+  "title": "Ultraschall-Nomogramm erkennt Schluckstörung bei Parkinson frühzeitig",
+  "sum": "Einzelzentrum-Fall-Kontroll-Studie mit 102 Parkinson-Patienten (51 mit, 51 ohne Dysphagie im Stadium Hoehn-Yahr 2.5), entwickelt Nomogramm mit Ultraschall-Parametern zur nicht-invasiven Früherkennung.",
+  "result": "Fünf unabhängige Prädiktoren identifiziert: Geniohyoid-Muskelauschlag, Zungenmuskeldicke in Ruhe, maximale Hyoid-Thyroid-Distanz, Geschlecht, Speichel-Schlucktest. Nomogramm zeigte gute Diskriminierung (AUC 0,911, 95%-KI 0,851–0,970; optimismuskorrigiert 0,892). Kalibrierung war imperfekt (cross-validierte Steigung 0,713). Entscheidungskurvenanalyse zeigte Netto-Nutzen bei Schwellwertwahrscheinlichkeiten 0,1–0,5.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43249459",
+  "journal": "Front Neurol",
+  "year": "2026",
+  "author": "Wang S et al.",
+  "pubdate": "14.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fneur.2026.1938256",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "China, aber Blutmarker unabhängig von Gesundheitssystem übertragbar.",
+  "title": "Entzündungsmarker nach Thrombolyse: HALP, NLR, SII vorhersagbar für Outcome",
+  "sum": "Retrospektive Kohortenstudie zu 526 Patienten mit akutem ischämischem Schlaganfall nach intravenöser Thrombolyse, vergleicht fünf Entzündungsindizes (HALP, NLR, SII, SIRI, PIV) für Vorhersage des 90-Tage-Outcomes.",
+  "result": "Patienten ohne exzellentes Outcome (mRS 2–6, n=195) waren älter, hatten höhere NIHSS und mehr Vorhofflimmern (alle p<0,01). In ROC: HALP AUC 0,615 (höchst), NLR 0,597, SII 0,576. Nach multivariater Anpassung: niedrigeres HALP (OR 1,112 pro 10er-Einheit, p=0,012), höheres SII (OR 1,043 pro 100er-Einheit, p=0,002) und höheres NLR (OR 1,082 pro Einheit, p=0,007) assoziiert mit nicht-exzellentem Outcome. Zusätzliche AUC-Verbesserung durch Marker klein.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43247432",
+  "journal": "Front Neurol",
+  "year": "2026",
+  "author": "Velarde-García JF et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fneur.2026.2023466",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Spanien, südeuropäisches Gesundheitssystem mit dokumentierten Koordinationsproblemen.",
+  "title": "Versorgungsfragmentierung belastet Familien mit Kindern und Epilepsie",
+  "sum": "Qualitative Studie mit 21 Interviews von Eltern von Kindern mit genetischen Epilepsie-Enzephalopathien in Spanien zur Erfahrung von Versorgungszugang und Koordination zwischen Gesundheit, Bildung und Sozialleistungen.",
+  "result": "Drei zentrale Barrieren identifiziert: administrative Komplexität und fehlende Information, fragmentierte und ungleich verteilte Versorgung mit mangelnder Spezialistenanbindung; unzureichende schulische Unterstützung und fehlende Koordination zwischen Bildungs- und Gesundheitswesen; wirtschaftliche Belastung durch Eigenleistungen und regionale Unterschiede in Leistungen. Diese Barrieren beeinträchtigen Entwicklung und Bildungserfolg der Kinder.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43246914",
+  "journal": "Front Neurol",
+  "year": "2026",
+  "author": "Friedrich I et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fneur.2026.1995364",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, Universitätsklinik Leipzig mit vergleichbarer Neurorehabilitations-Infrastruktur.",
+  "title": "Kognitive Beeinträchtigung hindert nicht an Benefit von Parkinson-Rehabilitation",
+  "sum": "Prospektive Kohortenstudie zu 53 Parkinson-Patienten, untersucht ob Baseline-Kognition (MoCA) die Wirksamkeit einer multimodalen Komplexbehandlung auf Mobilitäts- und Sturzrisiko-Maße (TUG, Tinetti, FRT) mindert.",
+  "result": "24 kognitiv beeinträchtigte und 29 unbeeinträchtigte Patienten. Nach PD-MCT zeigten sich keine signifikanten Unterschiede zwischen kognitiven Gruppen bei TUG (p=0,997), Tinetti (p=0,667) oder FRT (p=0,667). Multivariate Analyse zeigte kein signifikantes Assoziationsmuster (F(3,44)=1,09, p=0,362). Ergebnis: Kognitive Beeinträchtigung war nicht mit schlechteren Outcomes nach Rehabilitation assoziiert.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43245028",
+  "journal": "Neurol Clin Pract",
+  "year": "2026",
+  "author": "Flamand-Roze C et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1212/CPJ.0000000000200702",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study",
+   "Validation Study"
+  ],
+  "errata": [],
+  "transfer": "Frankreich, europäische Stroke-Unit-Standards; kurze Testdauer und hohe Genauigkeit übertragbar.",
+  "title": "Drei-Minuten-Test erkennt Kommunikationsstörungen nach rechts-hemisphärischem Schlaganfall",
+  "sum": "Prospektive multizentrische Validierungsstudie zum Right Language Screening Test (R-LAST) in 300 akuten Patienten mit rechts-hemisphärischem Schlaganfall (Frankreich, 2020–2024), externe Validierung in 94 postakuten Patienten.",
+  "result": "R-LAST Intra-Validität mit eindimensionaler Struktur, moderate interne Konsistenz (Cronbach α 0,62), exzellente Interrater-Reliabilität (ICC 0,993, 95%-KI 0,991–0,995). Externe Validierung: Korrelation mit MEC-B r=0,66, ROC-AUC 0,88 (95%-KI 0,80–0,94), Cutoff ≤11/12 Punkte mit Sensitivität 0,84 (95%-KI 0,72–0,92) und Spezifität 0,82 (95%-KI 0,68–0,91). Administrationsdauer 3:49 min.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
   "pmid": "43240983",
   "journal": "BMJ Open",
   "year": "2026",
