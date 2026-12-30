@@ -1,5 +1,121 @@
 [
  {
+  "pmid": "43253004",
+  "journal": "Eur Stroke J",
+  "year": "2026",
+  "author": "Freiherr von Seckendorff A et al.",
+  "pubdate": "08.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.1093/esj/aakag160",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "errata": [],
+  "transfer": "Europäisches Studienkollektiv, Metaanalyse internationaler Daten, Generalisierbarkeit gegeben.",
+  "title": "GFAP als Biomarker zur Unterscheidung von Hirnblutung und Hirninfarkt",
+  "sum": "Systematische Übersicht und Metaanalyse von Blutbiomarkern zur frühen Differenzierung von intrazerebralen Blutungen und akuten ischämischen Schlaganfällen innerhalb von 6 und 24 Stunden nach Symptombeginn.",
+  "result": "GFAP zeigte die stärkste Assoziation mit intrazerebralen Blutungen (standardisierte Mittelwertdifferenz 1,09; 95%-KI 0,85–1,32). Innerhalb von 6 Stunden: gepoolte AUC 0,89 mit Sensitivität 0,71 (95%-KI 0,61–0,80) und Spezifität 0,93 (95%-KI 0,87–0,96). GFAP war der am konsistentesten unterstützte Biomarker, kein einzelner Marker kann Notfall-Neuroimaging ersetzen.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43252855",
+  "journal": "Eur J Neurol",
+  "year": "2027",
+  "author": "Lindgren E et al.",
+  "pubdate": "Jan. 2027",
+  "added": "29.12.2026",
+  "doi": "10.1111/ene.70857",
+  "pubtype": [
+   "Journal Article",
+   "Validation Study",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Internationale Multizenterstudie mit europäischen Zentren, externe Validierung erforderlich.",
+  "title": "DIAS3-Score sagt Post-CVT-Epilepsie zuverlässig voraus (AUC 0,75–0,81)",
+  "sum": "Prospektive internationale Validierungsstudie des DIAS3-Scores zur Vorhersage von Epilepsie nach zerebraler Venenthrombose (CVT) in 614 Patienten, einschließlich Länder mit mittlerem Einkommen.",
+  "result": "5% Post-CVT-Epilepsie, Medianer Zeitraum bis erste späte Anfälle 92 Tage (IQR 24–188 Tage). C-Statistik Gesamtkohorte AUC 0,75 (95%-KI 0,65–0,84); Länder mit mittlerem Einkommen AUC 0,81 (95%-KI 0,65–0,95). Adequate Kalibrierung mit bescheidener Risikoüberschätzung bestätigt.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43252740",
+  "journal": "Br J Hosp Med (Lond)",
+  "year": "2026",
+  "author": "Maung MKL et al.",
+  "pubdate": "22.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.31083/BJHM58267",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "UK-NHS-System, vergleichbar mit deutschem Versicherungssystem, Leitlinienbewertung.",
+  "title": "CYP2C19-Genotyp-gesteuertes Clopidogrel kann Rezidivrisiko senken (Leitlinienreview)",
+  "sum": "Fachreview zur Clopidogrel-Resistenz nach ischämischem Schlaganfall und TIA, fokussiert auf CYP2C19-Polymorphismen, Genotyp-gesteuerter Antiplatelet-Therapie und NHS-Wirtschaftlichkeit in UK-Stroke-Versorgung.",
+  "result": "CYP2C19-Loss-of-Function-Träger unter Clopidogrel haben erhöhtes Rezidiv-Risiko. Ticagrelor-basierte Therapie zeigte größere Effizienz als Clopidogrel bei CYP2C19-LoF-Trägern mit minorem Hirninfarkt oder TIA. NICE-Leitlinien unterstützen CYP2C19-Tests nach IS/TIA, priorisiert für Hochrisiko-Patienten. UK-Gesundheitsökonomische Analysen deuten auf Kosteneffektivität in NHS-Settings hin.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43252608",
+  "journal": "J Integr Neurosci",
+  "year": "2026",
+  "author": "Xu Z et al.",
+  "pubdate": "11.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.31083/JIN55880",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "Randomisierte kontrollierte Studie, internationale Zentren (China, USA), Rehabilitation Phase C.",
+  "title": "Beta-tACS verbessert Beinmotorik und Balance nach Schlaganfall (FMA-LE +3,92 Punkte)",
+  "sum": "Sekundäranalyse einer randomisierten, doppelblinden, Sham-kontrollierten Studie zu 20-Hz-Transkranieller-Wechselstromstimulation (β-tACS) kombiniert mit Rehabilitation bei 50 Patienten mit subakutem Schlaganfall, Fokus auf untere Extremität.",
+  "result": "Primäre Analyse: Baseline-adjustierte aktiv-minus-Sham-Differenzen FMA-LE 3,92 Punkte (95%-KI 1,54–6,30; p=0,002) und Berg Balance Scale 4,39 Punkte (95%-KI 0,97–7,80; p=0,013). Active Stimulation mit höherer relativer Beta-Leistung im ipsiläsionalen Motor-ROI assoziiert (FDR-adjusted p=0,042).",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43249424",
+  "journal": "Front Neurol",
+  "year": "2026",
+  "author": "Dai M et al.",
+  "pubdate": "14.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fneur.2026.1958054",
+  "pubtype": [
+   "Journal Article",
+   "Meta-Analysis",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "Internationale Metaanalyse, überwiegend europäische und asiatische Zentren.",
+  "title": "Systolische Blutdruckvariabilität erhöht Risiko für ungünstiges Outcome nach Thrombolyse",
+  "sum": "Systematische Übersicht und Metaanalyse von 18 Studien zu Blutdruckvariabilität (BPV) und klinischen Outcomes nach intravenöser Thrombolyse bei akutem ischämischen Schlaganfall.",
+  "result": "Höhere systolische BPV assoziiert mit ungünstigem funktionellem Outcome (OR 1,11; 95%-KI 1,03–1,19), erhöhtem Risiko für frühe hämorrhagische Transformation (OR 1,23; 95%-KI 1,02–1,49) und erhöhter Mortalität (OR 1,90; 95%-KI 1,02–3,56). Diastolische BPV zeigte keine signifikanten Assoziationen.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43188722",
+  "journal": "Alzheimers Dement",
+  "year": "2026",
+  "author": "Duits FH et al.",
+  "pubdate": "Dez. 2026",
+  "added": "15.12.2026",
+  "doi": "10.1002/alz.72051",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Niederländisches Versicherungssystem, vergleichbare Versorgungsstrukturen mit Deutschland.",
+  "title": "YOD-COHORT: Nationale niederländische Kohorte für Jungdemenz mit 245 Teilnehmern",
+  "sum": "Prospektive nationale Kohortenstudie zur Erfassung von Patienten mit Jungdemenz (Young-Onset Dementia) in den Niederlanden, unabhängig vom Erkrankungsstadium, mit optionalen biobank- und fragebogenmodulen.",
+  "result": "Bisher 245 Personen mit Jungdemenz und 156 Betreuer registriert. Medianes Erkrankungsalter 60 Jahre (IQR 55–64). Alzheimer-Erkrankung 62%, Frontotemporale Demenz 23%. Baselinefragebogen: 66% der Patienten und 85% der Betreuer abgeschlossen. 62% in mindestens ein Zusatzmodul aufgenommen.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
   "pmid": "43250227",
   "journal": "Neurol Clin Pract",
   "year": "2026",
