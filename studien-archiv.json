@@ -1,5 +1,117 @@
 [
  {
+  "pmid": "43256210",
+  "journal": "Front Neurol",
+  "year": "2026",
+  "author": "Lei S et al.",
+  "pubdate": "15.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.3389/fneur.2026.1971756",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Clinical Trial"
+  ],
+  "errata": [],
+  "transfer": "Kleine exploratorische Studie mit direkter Anwendbarkeit auf klinische Neurorehabilitation in Deutschland.",
+  "title": "Bilaterale Suspensionstraining normalisiert Muskelaktivierung nach Schlaganfall sofort messbar",
+  "sum": "Randomisierte Crossover-Studie mit 10 Schlaganfallpatienten und 8 Kontrollen, die Oberarmmuskelaktivierungsmuster während vier verschiedener Schulterbewegungsaufgaben mit Oberflächenelektromyographie verglich.",
+  "result": "Schlaganfallpatienten zeigten exzessive Trapezius-superior-Aktivierung (p=0,029) und verzögerte Latissimus-dorsi-Aktivierung (309,0 ms, p=0,019). Bilaterale Suspensionstraining reduzierte abnorm erhöhte Deltoid- (p=0,030) und Trapezius-superior-Aktivierung signifikant stärker als Einzelmodus-Interventionen (p=0,040), verschob Muster näher an Normalpersonen hin, obgleich statistisch signifikante Unterschiede zu Kontrollen bestehen blieben (p=0,004).",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43255632",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Xiao M et al.",
+  "pubdate": "15.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.3389/fpubh.2026.1958839",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "Deutsche, österreichische und schweizerische Leitlinien waren Teil der Synthese; Rahmen direkt auf deutsches Versorgungssystem übertragbar.",
+  "title": "Fünf-Säulen-Rahmen zur Demenzprävention bei leichter kognitiver Beeinträchtigung",
+  "sum": "Systematischer Überblick über 21 Leitlinien und Evidence-Synthesen zur Demenzprävention bei älteren Erwachsenen mit mild cognitive impairment, mit hierarchischer Evidenzbewertung nach 6S-Pyramid-Modell.",
+  "result": "Fünf Themenbereiche mit zusammengefasster Evidenz: (1) Standardisierte kognitive Früherkennung und Langzeitüberwachung, (2) Stratifiziertes Risikofaktormanagement, (3) Kognitives Training und kombinierte Neuromodulation, (4) Individualisierte Ernährungsmuster, (5) Gestaffelte Bewegungsprogramme. Von 9 Leitlinien erreichten 5 AGREE-II-Scores ≥60% (Grad A). Evidenz reichte von Level 1 (hochwertige Metaanalysen) bis Level 5 (Expertenmeinung); Prävalenz niedriger bis moderater Qualität unterstreicht Bedarf für rigorose multimodale Interventionsstudien.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43255241",
+  "journal": "Nurs Open",
+  "year": "2027",
+  "author": "Tadi ME et al.",
+  "pubdate": "Jan. 2027",
+  "added": "30.12.2026",
+  "doi": "10.1002/nop2.71169",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "Iranisches Studiensetting; strukturiertes Modell der Patientenschulung mit deutschem Pflegesystem kompatibel.",
+  "title": "Kontinuierliche Pflege-Intervention reduziert Müdigkeit und verbessert Lebensqualität bei Parkinson",
+  "sum": "Randomisierte kontrollierte Studie an 79 Patienten mit Parkinsonerkrankung (39 Intervention, 40 Kontrolle), die Effekt eines vierstufigen Continuous-Care-Model-Programms (Familiarisierung, Sensibilisierung, Kontrolle, Evaluierung) auf Müdigkeit (Fatigue Severity Scale) und Lebensqualität (PDQ-39) über 6 Wochen plus 1 Monat Follow-up beurteilte.",
+  "result": "Unmittelbar nach Intervention: Müdigkeit signifikant niedriger in Interventionsgruppe (MD=-12,44, 95%-KI -17,24 bis -7,64, p<0,001, Cohen's d=-1,16), Effekt bei 1-Monat-Folgeuntersuchung erhalten (MD=-12,54, p<0,001, d=-1,19). Lebensqualität unmittelbar besser (MD=-8,40, 95%-KI -16,25 bis -0,55, p=0,04, d=-0,48), bei Folgeuntersuchung (MD=-9,30, p=0,02, d=-0,54). Kontrollgruppe zeigte keine signifikanten Veränderungen. Effekte zeigen nachhaltigen Nutzen strukturierter Pflege-Intervention.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43253569",
+  "journal": "Neurol Clin Pract",
+  "year": "2026",
+  "author": "Ma G et al.",
+  "pubdate": "29.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.1212/CPJ.0000000000200677",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Chinesische Multicenter-Daten mit Validierung; methodisch auf deutsches Schlaganfall-Versorgungssystem übertragbar.",
+  "title": "ANGEL PREDICTS: Individualisierte Vorhersage des Thrombektomie-Nutzens bei großem Hirninfarkt",
+  "sum": "Entwicklung und externe Validierung eines multivariablen Vorhersagemodells für endovaskuläre Therapie-Nutzen bei 441 Schlaganfallpatienten mit großem Infarkt-Core aus der ANGEL-ASPECT-Studie, mit Validierung in 3 Registern (N=125).",
+  "result": "ANGEL-PREDICTS-Score basierend auf Alter, Geschlecht, initialer NIHSS, systolischem Blutdruck, Glukose, Diabetes, Alberta Stroke Program Early CT Score und Okklusionslage. C-Statistik 0,82 (95%-KI 0,76–0,86) in Derivation, extern validiert 0,79 (0,71–0,87). 56,8% der Patienten (83/146) hatten niedriges/moderates EVT-Benefit (<10%), deutend auf mögliches Fehlen Therapieeffekt. Tool unterstützt Kliniker bei personalisierten Behandlungsentscheidungen.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43252769",
+  "journal": "Rev Neurol",
+  "year": "2026",
+  "author": "Gu L et al.",
+  "pubdate": "23.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.31083/RN58546",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Chinesische Prospektiv-Daten; Thrombus-Phänotyp-Screening bei Thrombektomie in deutschen Zentren anwendbar.",
+  "title": "Thrombus-Zusammensetzung beeinflusst Thrombektomie-Erfolg und funktionelles Outcome",
+  "sum": "Prospektive Studie an 86 konsekutiven Schlaganfallpatienten mit großgefäßiger Okklusion, die sich einer Thrombektomie unterzogen; Vergleich der Thrombus-Histopathologie zwischen anteriorer (n=62) und posteriorer (n=24) Zirkulation und Assoziation mit Rekanalisierungs- und 90-Tage-Outcomes.",
+  "result": "Posteriore Zirkulation-Thrombi zeigten höher Erythrozyten-Anteil (61,8% ± 19,2% vs. 52,3% ± 17,6%, p=0,035) und niedrigerer Fibrin/Plättchen-Anteil (33,5% ± 18,7% vs. 43,2% ± 16,9%, p=0,027). Erythrozyten-reiche Thrombi erforderten weniger Passes (1,6 ± 0,7 vs. 2,3 ± 0,9, p=0,001). Günstiges 90-Tage-Outcome (mRS 0–2) in erythrozyten-rich/gemischten/fibrin-reich: 71,0%/59,4%/39,1% (p=0,020). Unabhängig assoziiert mit schlechtem Outcome: höhere NIHSS (OR=1,214), längere Onset-to-Puncture-Zeit (OR=1,012), fibrin/plättchen-reiche Thrombi (OR=3,572), fehlende Rekanalisation (OR=5,842).",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43223215",
+  "journal": "Lancet Healthy Longev",
+  "year": "2026",
+  "author": "Wang C et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1016/j.lanhl.2026.100959",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK-Langzeitkohorte mit standardisierter neuropsychologischer Testung und MRI; Methodik übertragbar auf deutsches Versorgungssetting.",
+  "title": "Cerebrovaskuläre Reaktivität verbindet Demenzrisiko mit kognitiver Leistung im Alter",
+  "sum": "Retrospektive Längsschnittstudie an 148 britischen Zivilbediensteten, die den Zusammenhang zwischen Demenzrisikofaktoren im mittleren Alter und kognitiver Leistung 24 Jahre später über die cerebrovaskuläre Reaktivität (CVR) untersuchte.",
+  "result": "Höheres Demenzrisiko im mittleren Alter war mit verminderter CVR im medialen präfrontalen Kortex und bilateralen Hippokampi assoziiert (β=-0,017, p=0,037). CVR vermittelte indirekt die Assoziation zwischen Demenzrisiko und Hippokampusvolumen (β=-0,018, p=0,045). CVR war ihrerseits indirekt mit episodischen (β=4,491, p=0,028) und visuospatialem Gedächtnis (β=8,603, p=0,016) verknüpft. Die Ergebnisse weisen auf cerebrovaskuläre Reserve als Mechanismus hin, über den Midlife-Risikofaktoren späte kognitive Dekline vermitteln.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
   "pmid": "43253004",
   "journal": "Eur Stroke J",
   "year": "2026",
