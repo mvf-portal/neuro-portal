@@ -1,5 +1,117 @@
 [
  {
+  "pmid": "43262536",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Mehta V et al.",
+  "pubdate": "31.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.1371/journal.pone.0364630",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Englisches NHS-System, qualitative Erkenntnisse zu Implementierungshürden übertragbar",
+  "title": "Barrieren und Förderfaktoren für Schlafinterventionen bei Demenz im NHS",
+  "sum": "Qualitative Studie mit 19 NHS-Fachkräften zu Implementierungshemmnissen und -chancen für die nicht-pharmakologische Schlafintervention DREAMS:START in der britischen Demenzversorgung.",
+  "result": "Fünf zentrale Themen: wahrgenommener Bedarf (hohes Interesse, aber unterversorgte Post-Diagnose-Pfade), Evidenz und Kosteneffizienz (RCT-Evidenz vorhanden, aber unklar Rentabilität), Managementhaltung (abhängig von Ressourcen und konkurrierenden Zielen), Interprofessionalität (Training hilfreich, aber Personalfluktuation limitierend), Kapazität und Bereitschaft zum Wandel (begrenzt durch Workforce-Druck).",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43260707",
+  "journal": "Front Neurol",
+  "year": "2026",
+  "author": "Eaves DL et al.",
+  "pubdate": "16.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.3389/fneur.2026.1863830",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "UK-Stroke-Guidelines, vergleichbare Rehabilitationspraxis in Europa",
+  "title": "Mental Practice Variants für Armrehabilitation nach Schlaganfall: Neurophysiologische Grundlagen",
+  "sum": "Systematischer Review zur Integration von motorischer Vorstellung und Aktionsbeobachtung als unified framework für Neurorehabilitation nach Schlaganfall, mit Empfehlungen zur klinischen Umsetzung.",
+  "result": "Vier Mental-Practice-Varianten werden auf einem Kontinuum kognitiver Anforderungen organisiert; die Kombination von Aktionsbeobachtung und motorischer Vorstellung zeigt synergistische Vorteile für sensomotorische Engagement, bleibt aber in der Schlaganfall-Neurorehabilitation untergenutzt.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43260217",
+  "journal": "Front Neurol",
+  "year": "2026",
+  "author": "Stępień A et al.",
+  "pubdate": "16.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.3389/fneur.2026.2020586",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Polen, europäische MS-Versorgung, ähnliche Dokumentation wie Deutschland",
+  "title": "Ofatumumab bei MS: 3-Jahre-Daten zu Progression und Rückfallkontrolle",
+  "sum": "Multizentrische Beobachtungsstudie zur klinischen Wirksamkeit von Ofatumumab (B-Zell-Therapie) in polnischen MS-Zentren über bis zu 36 Monate mit Fokus auf progressionsunabhängige Verschlechterung.",
+  "result": "Annualisierte Rückfallrate fiel von 0,50 vor Therapie auf 0,09–0,10 in den Jahren 1–3 (p<0,0001); NEDA-3 (keine Rückfälle, keine EDSS-Verschlechterung, keine neuen MRT-Läsionen) erreichten 76,7%, 80,9% und 75,4% in Jahren 1–3; Therapiepersistenz 93,3%.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43260024",
+  "journal": "Front Neurol",
+  "year": "2026",
+  "author": "Hu M et al.",
+  "pubdate": "16.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.3389/fneur.2026.1973794",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, retrospektiv, validierungsbedürftig, Biomarker-Prinzip prinzipiell übertragbar",
+  "title": "Biomarker für Blutungsrisiko nach Thrombolyse: Stress-Hyperglykämie und Fibrinogen",
+  "sum": "Retrospektive Kohortenstudie mit 543 Schlaganfallpatienten nach intravenöser Thrombolyse zur Vorhersage intrakranieller Blutungen innerhalb 36 Stunden mittels Stress-Hyperglykämie-Ratio und Fibrinogen-zu-Albumin-Ratio.",
+  "result": "Höhere Stress-Hyperglykämie-Ratio (OR=3,88, 95%-KI 1,58–9,50) und höhere Fibrinogen-zu-Albumin-Ratio (OR=1,11, 95%-KI 1,02–1,21) waren unabhängig mit Blutungen assoziiert; kombiniert (high-SHR/high-FAR): 29,6% Blutungsrate vs. Baseline ~11%; AUC-Verbesserung durch beide Marker bescheiden (0,773→0,798, p=0,122).",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43256066",
+  "journal": "Front Neurol",
+  "year": "2026",
+  "author": "Przybyła M et al.",
+  "pubdate": "15.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.3389/fneur.2026.1996754",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Internationale Forschungskollaboration, mechanistische Grundlagen übertragbar",
+  "title": "Neuroimaging-Signaturen nicht-motorischer Parkinson-Phänotypen",
+  "sum": "Systematischer Review zur neurobiologischen Basis nicht-motorischer Symptom-Profile bei Parkinson (noradrenerg, cholinerg, serotonerg) mittels PET/SPECT und struktureller MRT.",
+  "result": "RBD assoziiert mit reduzierter Locus-coeruleus-Aktivität und Noradrenalin-Transporter-Bindung; serotonerg-assoziierte Schlafstörungen zeigen reduzierte Serotonin-Transporter-Bindung in Striatum, Thalamus und Raphe; stabile bildgebungsbasierte Subtypen noch nicht etabliert.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43251648",
+  "journal": "Aging Cell",
+  "year": "2027",
+  "author": "Tang B et al.",
+  "pubdate": "Jan. 2027",
+  "added": "29.12.2026",
+  "doi": "10.1111/acel.70922",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Nordeuropa, bevölkerungsbasierte Kohorten, Biomarker-Grundlagen prinzipiell übertragbar",
+  "title": "IgG-Glykosylierungsmuster und Sterblichkeit bei älteren Menschen",
+  "sum": "Multikohorten-Studie mit 2679 älteren Erwachsenen (50–100 Jahre) aus Schweden, Schottland und Kroatien zur Assoziation von IgG-Glykosylierungs-Mustern mit Mortalität und Demenz.",
+  "result": "GlycoAge (zusammengesetzter Glykosylierungsindex) zeigte Assoziation mit Mortalität in logistischer Regression (OR=1,16 pro 10-Punkte-Anstieg, 95%-KI 1,04–1,29); Cox-Modelle mit gepoolter HR=1,11 (95%-KI 1,01–1,22); Demenz-Analysen ohne klare statistische Evidenz; Agalactosylierung und Digalactosylierung zeigten stärkste Mortalitäts-Assoziation.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
   "pmid": "43256210",
   "journal": "Front Neurol",
   "year": "2026",
